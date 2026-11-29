@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T18:20:43.410Z",
-  "totalConfirmed": 42,
+  "updatedAt": "2026-11-29T16:59:36.637Z",
+  "totalConfirmed": 48,
   "campaigns": {
     "shine-v": {
       "confirmedCount": 0,
@@ -26,10 +26,10 @@
       "platform": "Shining"
     },
     "pg-pop": {
-      "confirmedCount": 7,
-      "lastAttemptAt": "2026-11-27T18:20:03.841Z",
-      "lastConfirmedAt": "2026-11-27T18:20:10.868Z",
-      "lastReceipt": "certificados/pg-pop/2026-11-27T18-20-03-841Z.jpg",
+      "confirmedCount": 8,
+      "lastAttemptAt": "2026-11-29T16:58:58.552Z",
+      "lastConfirmedAt": "2026-11-29T16:59:04.991Z",
+      "lastReceipt": "certificados/pg-pop/2026-11-29T16-58-58-552Z.jpg",
       "lastStatus": "confirmado",
       "endsAt": "2026-12-11T00:00:00Z",
       "enabled": true,
@@ -48,10 +48,10 @@
       "platform": "Pop Golden"
     },
     "pg-group": {
-      "confirmedCount": 7,
-      "lastAttemptAt": "2026-11-27T18:20:10.880Z",
-      "lastConfirmedAt": "2026-11-27T18:20:17.517Z",
-      "lastReceipt": "certificados/pg-group/2026-11-27T18-20-10-880Z.jpg",
+      "confirmedCount": 8,
+      "lastAttemptAt": "2026-11-29T16:59:05.000Z",
+      "lastConfirmedAt": "2026-11-29T16:59:11.524Z",
+      "lastReceipt": "certificados/pg-group/2026-11-29T16-59-05-000Z.jpg",
       "lastStatus": "confirmado",
       "endsAt": "2026-12-11T00:00:00Z",
       "enabled": true,
@@ -59,10 +59,10 @@
       "platform": "Pop Golden"
     },
     "pg-song": {
-      "confirmedCount": 7,
-      "lastAttemptAt": "2026-11-27T18:20:17.524Z",
-      "lastConfirmedAt": "2026-11-27T18:20:23.933Z",
-      "lastReceipt": "certificados/pg-song/2026-11-27T18-20-17-524Z.jpg",
+      "confirmedCount": 8,
+      "lastAttemptAt": "2026-11-29T16:59:11.530Z",
+      "lastConfirmedAt": "2026-11-29T16:59:18.022Z",
+      "lastReceipt": "certificados/pg-song/2026-11-29T16-59-11-530Z.jpg",
       "lastStatus": "confirmado",
       "endsAt": "2026-12-11T00:00:00Z",
       "enabled": true,
@@ -70,10 +70,10 @@
       "platform": "Pop Golden"
     },
     "pg-mv": {
-      "confirmedCount": 7,
-      "lastAttemptAt": "2026-11-27T18:20:23.941Z",
-      "lastConfirmedAt": "2026-11-27T18:20:30.433Z",
-      "lastReceipt": "certificados/pg-mv/2026-11-27T18-20-23-941Z.jpg",
+      "confirmedCount": 8,
+      "lastAttemptAt": "2026-11-29T16:59:18.031Z",
+      "lastConfirmedAt": "2026-11-29T16:59:24.206Z",
+      "lastReceipt": "certificados/pg-mv/2026-11-29T16-59-18-031Z.jpg",
       "lastStatus": "confirmado",
       "endsAt": "2026-12-11T00:00:00Z",
       "enabled": true,
@@ -81,10 +81,10 @@
       "platform": "Pop Golden"
     },
     "pg-record": {
-      "confirmedCount": 7,
-      "lastAttemptAt": "2026-11-27T18:20:30.442Z",
-      "lastConfirmedAt": "2026-11-27T18:20:36.900Z",
-      "lastReceipt": "certificados/pg-record/2026-11-27T18-20-30-442Z.jpg",
+      "confirmedCount": 8,
+      "lastAttemptAt": "2026-11-29T16:59:24.214Z",
+      "lastConfirmedAt": "2026-11-29T16:59:30.407Z",
+      "lastReceipt": "certificados/pg-record/2026-11-29T16-59-24-214Z.jpg",
       "lastStatus": "confirmado",
       "endsAt": "2026-12-11T00:00:00Z",
       "enabled": true,
@@ -92,10 +92,10 @@
       "platform": "Pop Golden"
     },
     "pg-hiphop": {
-      "confirmedCount": 7,
-      "lastAttemptAt": "2026-11-27T18:20:36.910Z",
-      "lastConfirmedAt": "2026-11-27T18:20:43.232Z",
-      "lastReceipt": "certificados/pg-hiphop/2026-11-27T18-20-36-910Z.jpg",
+      "confirmedCount": 8,
+      "lastAttemptAt": "2026-11-29T16:59:30.416Z",
+      "lastConfirmedAt": "2026-11-29T16:59:36.456Z",
+      "lastReceipt": "certificados/pg-hiphop/2026-11-29T16-59-30-416Z.jpg",
       "lastStatus": "confirmado",
       "endsAt": "2026-12-11T00:00:00Z",
       "enabled": true,
@@ -104,6 +104,54 @@
     }
   },
   "recentRuns": [
+    {
+      "id": "pg-hiphop",
+      "status": "confirmado",
+      "at": "2026-11-29T16:59:30.416Z",
+      "confirmation": "VOTE SUBMITTED",
+      "receipt": "certificados/pg-hiphop/2026-11-29T16-59-30-416Z.jpg",
+      "runId": "46286613505"
+    },
+    {
+      "id": "pg-record",
+      "status": "confirmado",
+      "at": "2026-11-29T16:59:24.214Z",
+      "confirmation": "VOTE SUBMITTED",
+      "receipt": "certificados/pg-record/2026-11-29T16-59-24-214Z.jpg",
+      "runId": "46286613505"
+    },
+    {
+      "id": "pg-mv",
+      "status": "confirmado",
+      "at": "2026-11-29T16:59:18.031Z",
+      "confirmation": "VOTE SUBMITTED",
+      "receipt": "certificados/pg-mv/2026-11-29T16-59-18-031Z.jpg",
+      "runId": "46286613505"
+    },
+    {
+      "id": "pg-song",
+      "status": "confirmado",
+      "at": "2026-11-29T16:59:11.530Z",
+      "confirmation": "VOTE SUBMITTED",
+      "receipt": "certificados/pg-song/2026-11-29T16-59-11-530Z.jpg",
+      "runId": "46286613505"
+    },
+    {
+      "id": "pg-group",
+      "status": "confirmado",
+      "at": "2026-11-29T16:59:05.000Z",
+      "confirmation": "VOTE SUBMITTED",
+      "receipt": "certificados/pg-group/2026-11-29T16-59-05-000Z.jpg",
+      "runId": "46286613505"
+    },
+    {
+      "id": "pg-pop",
+      "status": "confirmado",
+      "at": "2026-11-29T16:58:58.552Z",
+      "confirmation": "VOTE SUBMITTED",
+      "receipt": "certificados/pg-pop/2026-11-29T16-58-58-552Z.jpg",
+      "runId": "46286613505"
+    },
     {
       "id": "pg-hiphop",
       "status": "confirmado",
