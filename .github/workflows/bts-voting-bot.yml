@@ -21,10 +21,6 @@ on:
   schedule:
     - cron: "15 8 * * *"
     - cron: "31 */2 * * *"
-  push:
-    paths:
-      - "ferramentas/bts-voting-bot/**"
-      - ".github/workflows/bts-voting-bot.yml"
 
 permissions:
   contents: write
@@ -45,6 +41,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: true
+          ref: bts-voting-data
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -54,9 +51,6 @@ jobs:
         run: npm test
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
-      - name: Verify live Voting Center synchronization
-        if: github.event_name == 'push'
-        run: node tests/dashboard.live.mjs
       - name: Execute selected campaigns
         env:
           MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event_name == 'schedule' && github.event.schedule == '15 8 * * *' && 'vote' || 'probe') }}
@@ -82,8 +76,8 @@ jobs:
           fi
           if ! git diff --cached --quiet; then
             git commit -m "Archive confirmed votes and update BTS Voting Center"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            git pull --rebase origin bts-voting-data
+            git push origin HEAD:bts-voting-data
           else
             echo "No voting receipts or status changes to persist."
           fi

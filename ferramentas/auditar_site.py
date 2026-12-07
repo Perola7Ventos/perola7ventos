@@ -15,13 +15,24 @@ BASE = "https://perola7ventos.github.io/perola7ventos/"
 HOST = urlsplit(BASE).hostname
 PREFIX = urlsplit(BASE).path
 ROUTES = [
-    "", "ctrl-chaos/", "art-unbound/", "echos-of-ink/",
-    "echos-of-ink/ink-fiction/", "echos-of-ink/ink-fiction/one-shots/",
-    "echos-of-ink/ink-fiction/longfics/", "curiosity-cabinet/",
-    "warehouse-0613/", "warehouse-0613/bts/fasciculos/",
-    "korean-corner/", "7-purple-seas-loja/", "sobre/",
-    "a-lenda-da-perola-dos-sete-ventos/",
-    "assets/style.css", "assets/site.js", "assets/banner-v3.webp",
+    "",
+    "echos-of-ink/ink-fiction/one-shots/",
+    "echos-of-ink/ink-fiction/one-shots/fanfics/",
+    "echos-of-ink/ink-fiction/one-shots/genfics/",
+    "echos-of-ink/ink-fiction/one-shots/cracfics/",
+    "echos-of-ink/ink-fiction/one-shots/fusionfics/",
+    "echos-of-ink/ink-fiction/one-shots/hybridfics/",
+    "echos-of-ink/ink-fiction/one-shots/crossovers/",
+    "echos-of-ink/ink-fiction/longfics/",
+    "echos-of-ink/ink-fiction/longfics/fanfics/",
+    "echos-of-ink/ink-fiction/longfics/genfics/",
+    "echos-of-ink/ink-fiction/longfics/cracfics/",
+    "echos-of-ink/ink-fiction/longfics/fusionfics/",
+    "echos-of-ink/ink-fiction/longfics/hybridfics/",
+    "echos-of-ink/ink-fiction/longfics/crossovers/",
+    "assets/style.css",
+    "assets/banner-v3.webp",
+    "sitemap.xml"
 ]
 
 class Page(HTMLParser):

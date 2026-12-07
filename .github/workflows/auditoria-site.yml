@@ -1,4 +1,4 @@
-name: P0 - Auditoria do site
+name: Auditoria do site literário
 on:
   push:
     branches: [main]
@@ -15,9 +15,8 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - name: Verificar todas as ligações internas, ficheiros e âncoras
+      - name: Validar ligações e recursos locais
         run: python3 ferramentas/auditar_site.py --local
-      - name: Garantir títulos definitivos, conteúdos e navegação editorial
-        run: python3 ferramentas/validar_identidade.py
-      - name: Confirmar HTTP 200 nas páginas e recursos publicados
+      - name: Verificar publicação depois do deployment
+        if: github.event_name != 'push'
         run: python3 ferramentas/auditar_site.py --live

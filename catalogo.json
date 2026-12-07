@@ -1,0 +1,31 @@
+{
+  "updated": "2026-12-07",
+  "oneshots": [],
+  "longfics": [],
+  "categories": [
+    {
+      "slug": "fanfics",
+      "title": "FanFics"
+    },
+    {
+      "slug": "genfics",
+      "title": "GenFics"
+    },
+    {
+      "slug": "cracfics",
+      "title": "CracFics"
+    },
+    {
+      "slug": "fusionfics",
+      "title": "FusionFics"
+    },
+    {
+      "slug": "hybridfics",
+      "title": "HybridFics"
+    },
+    {
+      "slug": "crossovers",
+      "title": "Crossovers"
+    }
+  ]
+}
