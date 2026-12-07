@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "site": "A Pérola dos Sete Ventos",
   "sections": [
     {
@@ -33,8 +33,6 @@
     }
   ],
   "fiction": {
-    "canonical_title": "Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?",
-    "canonical_url": "ficcao/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins/",
     "single_category_per_fic": true,
     "one_shot_categories": [
       "fanfics",

@@ -1,5 +1,9 @@
 # A Pérola dos Sete Ventos — GitHub Pages
 
+## Nova etapa editorial — 07/12/2026
+
+As ficções anteriores (manuscritos, fichas, capítulos, capas, inventários e versões históricas) foram arquivadas no [ramo de segurança](https://github.com/Perola7Ventos/perola7ventos/tree/arquivo-historias-2026-12-07), fora da publicação GitHub Pages. O catálogo de INK FICTION reinicia vazio. Os números abaixo descrevem o histórico anterior à retirada. A lenda fundadora e as restantes áreas do portal mantêm-se.
+
 Migração de `perola7ventos.wordpress.com`, cujo acesso aos conteúdos foi bloqueado pela suspensão da plataforma em 14/11/2026.
 
 ## Material original recuperado
@@ -8,7 +12,7 @@ Migração de `perola7ventos.wordpress.com`, cujo acesso aos conteúdos foi bloq
 - Texto recuperado dos fascículos: [transcrição do DOCX](arquivo/fontes-editaveis/fasciculos-bts-army-transcricao-docx.txt) e [extração do PDF](arquivo/fontes-editaveis/colecao-documental-bts-army-36-paginas-texto-pdf.txt).
 - 13 imagens originais da discografia e ficheiros visuais (no pacote de fontes).
 - Cópias HTML de [coleção de fascículos](arquivo/versoes-visuais/previa_colecao_fasciculos_bts.html) e [menu dos Sete Ventos](arquivo/versoes-visuais/previa-menu-sete-ventos.html).
-- Inventário verificado: [75 páginas](arquivo/inventario/75-paginas.json) e [81 artigos](arquivo/inventario/81-artigos.json), incluindo 65 capítulos distribuídos por quatro longfics e 16 outras publicações.
+- Inventário verificado: [75 páginas](arquivo/inventario/75-paginas.json) e [81 artigos](https://github.com/Perola7Ventos/perola7ventos/tree/arquivo-historias-2026-12-07/arquivo/inventario/81-artigos.json), incluindo 65 capítulos distribuídos por quatro longfics e 16 outras publicações.
 
 ## Manuscritos
 
@@ -31,7 +35,7 @@ Está disponível a ferramenta [recuperar_wordpress_de_chats.py](ferramentas/rec
 
 - Portal HTML/CSS/JS com sete botões navegáveis, banner V3, ornamentos e tipografia responsiva.
 - **75 páginas** do inventário e **81 publicações** do inventário acessíveis por caminhos estáticos.
-- Dois manuscritos recuperados integralmente a partir das conversas: [Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?](ficcao/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins/) e [A Lenda da Pérola dos Sete Ventos](a-lenda-da-perola-dos-sete-ventos/). Não foi possível comparar as versões com o WordPress suspenso. O manuscrito e a ficha da Reunião Pré-Tour estão consolidados numa única página com o título definitivo; os endereços históricos redirecionam para ela.
+- Dois manuscritos recuperados integralmente a partir das conversas: [Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?](https://github.com/Perola7Ventos/perola7ventos/tree/arquivo-historias-2026-12-07/ficcao/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins/) e [A Lenda da Pérola dos Sete Ventos](a-lenda-da-perola-dos-sete-ventos/). Não foi possível comparar as versões com o WordPress suspenso. O manuscrito e a ficha da Reunião Pré-Tour estão consolidados numa única página com o título definitivo; os endereços históricos redirecionam para ela.
 - O texto integral de outras páginas e artigos **continua indisponível** por suspensão do WordPress; nenhum capítulo foi inventado para preencher lacunas.
 - Imagens e documentos binários previamente arquivados foram preservados, bem como o [relatório de resgate](arquivo/resgate-wordpress/estado_resgate.json).
 - Sem WordPress no código de execução: o site GitHub Pages funciona apenas com HTML, CSS e JavaScript.
@@ -44,12 +48,12 @@ A [página dos nove fascículos](warehouse-0613/bts/fasciculos/) reconstitui no 
 
 ## Título definitivo da crackfic
 
-O título único é **Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?**. A [página canónica](ficcao/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins/) contém o manuscrito integral; as ligações antigas redirecionam para ela. O texto narrativo não foi reescrito.
+O título único é **Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?**. A [página canónica](https://github.com/Perola7Ventos/perola7ventos/tree/arquivo-historias-2026-12-07/ficcao/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins/) contém o manuscrito integral; as ligações antigas redirecionam para ela. O texto narrativo não foi reescrito.
 
 ## Estado atualizado da recuperação de ficções — 15/11/2026
 
-- [Inventário canónico](arquivo/inventario/ficcao-canonica.json): **22 One-Shots** e **4 Longfics**.
-- [Relatório verificável](arquivo/inventario/estado-recuperacao-fics.json): **7 One-Shots com manuscrito integral**, incluindo Reunião Pré-Tour e seis textos de publicações anteriores em conversa.
+- [Inventário canónico](https://github.com/Perola7Ventos/perola7ventos/tree/arquivo-historias-2026-12-07/arquivo/inventario/ficcao-canonica.json): **22 One-Shots** e **4 Longfics**.
+- [Relatório verificável](https://github.com/Perola7Ventos/perola7ventos/tree/arquivo-historias-2026-12-07/arquivo/inventario/estado-recuperacao-fics.json): **7 One-Shots com manuscrito integral**, incluindo Reunião Pré-Tour e seis textos de publicações anteriores em conversa.
 - **A Rua das Duas Horas**: capítulos **6–20** recuperados integralmente; capítulos **1–5** com texto original ainda indisponível.
 - As restantes longfics mantêm índices históricos sem textos substitutos. Cada fic aparece numa só categoria conhecida.
 - **10 One-Shots e 2 Longfics** mantidas na secção de classificação original por verificar, para evitar falsos géneros ou duplicação.

@@ -21,7 +21,6 @@ ROUTES = [
     "warehouse-0613/", "warehouse-0613/bts/fasciculos/",
     "korean-corner/", "7-purple-seas-loja/", "sobre/",
     "a-lenda-da-perola-dos-sete-ventos/",
-    "ficcao/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins/",
     "assets/style.css", "assets/site.js", "assets/banner-v3.webp",
 ]
 
