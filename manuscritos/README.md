@@ -12,3 +12,7 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 - [A Estação das Marés Invertidas](one-shots/fusionfics/a-estacao-das-mares-invertidas.md) — fusionfics; aguarda leitura e aval.
 - [A Coreografia do Vento](one-shots/hybridfics/a-coreografia-do-vento.md) — hybridfics; aguarda leitura e aval.
 - [Alice e a Porta Número Sete](one-shots/crossovers/alice-e-a-porta-numero-sete.md) — crossovers; aguarda leitura e aval.
+
+## Obra original recuperada
+
+- [Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?](one-shots/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins.md) — primeira fic, anteriormente publicada; texto original preservado integralmente. Republicação sujeita a aval explícito.
