@@ -2,7 +2,7 @@
 
 **Categoria:** FanFics · One-Shot
 
-**Estado:** Rascunho integral, versão 3. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Rascunho integral, versão 4. A aguardar leitura e aval. Não autorizado para publicação.
 
 **Sinopse:** Uma fã portuguesa chega ao seu lugar antes de um concerto dos BTS e descobre que o assento vizinho está reservado para um misterioso pato. O desaparecimento da criatura desencadeia uma investigação internacional absolutamente desproporcionada.
 
@@ -36,7 +36,7 @@ No assento vinte e oito havia uma folha dobrada, presa com fita-cola. Não dizia
 
 Abaixo, alguém desenhara um pato com uma gravata.
 
-Tirei uma fotografia e enviei-a à Cris.
+Tirei uma fotografia e enviei-a à Maria.
 
 *Cheguei. Aparentemente, tenho um pato como vizinho.*
 
@@ -446,7 +446,7 @@ Abraçou a Pilar, examinou o pato e começou a rir quando viu o crachá.
 
 Tirámos uma fotografia. Desta vez, com a autorização de todas as pessoas que nela apareciam. Depois trocámos contactos e seguimos em direcções diferentes.
 
-Já no hotel, enviei a fotografia à Cris.
+Já no hotel, enviei a fotografia à Maria.
 
 *O vizinho do lado acabou por ser um presidente.*
 
