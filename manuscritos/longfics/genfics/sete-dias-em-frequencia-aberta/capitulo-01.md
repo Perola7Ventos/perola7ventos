@@ -34,7 +34,7 @@ Jin aproximou a fotografia.
 
 Jin assentiu, como se acabasse de receber a informação que faltava para aceitar o projecto.
 
-A Rádio Andorinha ocupava o primeiro andar de um edifício estreito, numa rua comercial de Seul. Tinha dois estúdios, uma pequena redacção e uma licença de emissão local dentro do universo daquela história. O seu alcance não era extraordinário. Os ouvintes distribuíam-se pelo bairro e por outras zonas da cidade, graças à transmissão através da Internet.
+A Rádio Andorinha ocupava o primeiro andar de um edifício estreito, numa rua comercial de Seul. Tinha dois estúdios, uma pequena redacção e uma autorização para emitir localmente. O seu alcance não era extraordinário. Os ouvintes distribuíam-se pelo bairro e por outras zonas da cidade, graças à transmissão através da Internet.
 
 Taehyung descobrira-a meses antes. Entrara numa loja de discos, ouvira uma entrevista a um fotógrafo e perguntara ao empregado de onde vinha a emissão. O homem indicara-lhe o edifício.
 
@@ -274,4 +274,4 @@ Do outro lado da janela, o relógio avançou um segundo.
 
 A Rádio Andorinha continuava em emissão.
 
-E nós, anunciou Jin, ainda não tínhamos almoçado.
+— E nós — anunciou Jin — ainda não almoçámos.

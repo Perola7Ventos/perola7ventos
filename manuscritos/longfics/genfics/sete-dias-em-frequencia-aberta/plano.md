@@ -6,9 +6,9 @@ Documento de trabalho. Não constitui texto final nem autorização de publicaç
 
 02. **O primeiro minuto** — O primeiro directo obriga-os a improvisar e revela a diferença entre palco e rádio. (Texto escrito)
 
-03. **A cidade que telefonou** — Uma ouvinte desencadeia uma investigação sobre um campeonato de receitas desaparecido. (Por escrever)
+03. **A cidade que telefonou** — Uma ouvinte desencadeia uma investigação sobre um campeonato de receitas desaparecido. (Texto escrito)
 
-04. **O proprietário das três panelas** — Jin e Jimin investigam o concurso gastronómico do bairro e descobrem interesses incompatíveis. (Por escrever)
+04. **O proprietário das três panelas** — Jin e Jimin investigam o concurso gastronómico do bairro e descobrem interesses incompatíveis. (Texto escrito)
 
 05. **A guerra dos trinta segundos** — Uma rádio concorrente desafia a equipa a criar o melhor anúncio sonoro sem orçamento. (Por escrever)
 

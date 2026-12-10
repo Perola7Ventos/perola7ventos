@@ -40,4 +40,4 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 
 ## Lote 004 — Longfics
 
-- [Sete Dias em Frequência Aberta](longfics/genfics/sete-dias-em-frequencia-aberta/README.md) — GenFics; 2/20 capítulos integrais; em desenvolvimento, não autorizada para publicação.
+- [Sete Dias em Frequência Aberta](longfics/genfics/sete-dias-em-frequencia-aberta/README.md) — GenFics; 4/20 capítulos integrais; em desenvolvimento, não autorizada para publicação.

@@ -245,20 +245,32 @@
       "status": "in_development",
       "complete": false,
       "planned_chapters": 20,
-      "chapter_count": 2,
-      "words": 2974,
+      "chapter_count": 4,
+      "words": 6405,
       "chapters": [
         {
           "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-01.md",
           "title": "Uma proposta sem câmaras",
           "number": 1,
-          "words": 1463
+          "words": 1460
         },
         {
           "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-02.md",
           "title": "O primeiro minuto",
           "number": 2,
           "words": 1511
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-03.md",
+          "title": "A cidade que telefonou",
+          "number": 3,
+          "words": 1655
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-04.md",
+          "title": "O proprietário das três panelas",
+          "number": 4,
+          "words": 1779
         }
       ],
       "outline_path": "longfics/genfics/sete-dias-em-frequencia-aberta/plano.md",
