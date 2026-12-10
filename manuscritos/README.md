@@ -15,4 +15,4 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 
 ## Obra original recuperada
 
-- [Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?](one-shots/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins.md) — primeira fic, anteriormente publicada; texto original preservado integralmente. Republicação sujeita a aval explícito.
+- [Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?](one-shots/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins.md) — primeira fic, anteriormente publicada; texto original preservado integralmente. Republicação autorizada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/cracfics/reuniao-pre-tour-dragoes-raizes-ramen-e-pinguins/).
