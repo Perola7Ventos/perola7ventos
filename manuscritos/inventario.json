@@ -128,6 +128,24 @@
       "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/a-vizinha-do-outro-lado-do-armario/",
       "published_revision": 2,
       "published_source_blob_sha": "d75000e7e693fa1c568948a2c3aaf80a3b3a0bd3"
+    },
+    {
+      "title": "A Banca dos Negócios Impossíveis",
+      "category": "fanfics",
+      "path": "one-shots/fanfics/a-banca-dos-negocios-impossiveis.md",
+      "status": "pending_author_review",
+      "words": 2100,
+      "revision": 1,
+      "batch": "002"
+    },
+    {
+      "title": "O Último Plano da Noite",
+      "category": "genfics",
+      "path": "one-shots/genfics/o-ultimo-plano-da-noite.md",
+      "status": "pending_author_review",
+      "words": 2343,
+      "revision": 1,
+      "batch": "002"
     }
   ],
   "longfics": [

@@ -22,3 +22,8 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 ## Obra fundadora recuperada
 
 - [A Lenda da Pérola dos Sete Ventos](obras-originais/a-lenda-da-perola-dos-sete-ventos.md) — texto original recuperado integralmente do ramo de arquivo; obra fundadora autónoma; Longfic · FusionFic, completa (prólogo, 9 capítulos e epílogo); publicação autorizada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/).
+
+## Lote 002 — 10/12/2026
+
+- [A Banca dos Negócios Impossíveis](one-shots/fanfics/a-banca-dos-negocios-impossiveis.md) — aguarda leitura e aval.
+- [O Último Plano da Noite](one-shots/genfics/o-ultimo-plano-da-noite.md) — aguarda leitura e aval.
