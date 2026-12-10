@@ -2,11 +2,11 @@
 
 **Categoria:** Crossovers · One-Shot
 
-**Estado:** Rascunho integral, versão 1. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Rascunho integral, versão 2. A aguardar leitura e aval. Não autorizado para publicação.
 
-**Sinopse:** Taehyung comprou uma casa em Nárnia e esqueceu-se de contar aos restantes membros. Quando a sua vizinha Lara descobre que a propriedade anda a mudar de lugar, os sete atravessam o armário e encontram um reino cujas estradas começaram a desaparecer.
+**Sinopse:** Taehyung comprou uma casa em Nárnia e esqueceu-se de contar aos restantes membros. Quando a sua vizinha Lala descobre que a propriedade anda a mudar de lugar, os sete atravessam o armário e encontram um reino cujas estradas começaram a desaparecer.
 
-**Nota:** Crossover original, não oficial, inspirado no universo de As Crónicas de Nárnia, de C. S. Lewis. A personagem Lara e os acontecimentos são ficcionais.
+**Nota:** Crossover original, não oficial, inspirado no universo de As Crónicas de Nárnia, de C. S. Lewis. A personagem Lala e os acontecimentos são ficcionais.
 
 ---
 
@@ -44,7 +44,7 @@ O líder dobrou a factura com cuidado.
 
 — Vamos começar pelo princípio.
 
-— É uma casa pequena. Duas divisões, uma cozinha e um jardim. A vizinha chama-se Lara. Tem uma horta.
+— É uma casa pequena. Duas divisões, uma cozinha e um jardim. A vizinha chama-se Lala. Tem uma horta.
 
 — Em Nárnia.
 
@@ -134,7 +134,7 @@ Saiu uma mulher de botas, calças escuras e uma camisola de lã, com uma cháven
 
 Taehyung sorriu.
 
-— Olá, Lara.
+— Olá, Lala.
 
 — A tua casa desapareceu.
 
@@ -160,7 +160,7 @@ Jin virou-se para Namjoon.
 
 — Eu ouvi.
 
-Lara pousou a chávena no muro.
+Lala pousou a chávena no muro.
 
 — E os teus amigos?
 
@@ -190,7 +190,7 @@ Yoongi inclinou-se sobre a caixa.
 
 — Quero saber como funciona.
 
-Lara entrou com um cesto.
+Lala entrou com um cesto.
 
 — Não desmontes o pássaro. O último homem que tentou ficou três dias a falar em notas musicais.
 
@@ -218,7 +218,7 @@ Hoseok olhou pela janela.
 
 — A horta está a mudar de lugar.
 
-Lara fechou os olhos.
+Lala fechou os olhos.
 
 — Outra vez não.
 
@@ -242,7 +242,7 @@ Taehyung abriu a porta.
 
 — Nunca tinha vindo aqui.
 
-Lara aproximou-se.
+Lala aproximou-se.
 
 — Ainda bem que trouxeste os teus amigos. Pelo menos temos mão-de-obra.
 
@@ -268,11 +268,11 @@ Tumnus hesitou.
 
 Nos últimos dias, viajantes tinham desaparecido entre aldeias vizinhas. Uma família de texugos saíra de casa para comprar pão e reaparecera num bosque a três dias de distância. Uma carroça de maçãs surgira dentro de um salão de baile em Cair Paravel. O moinho perdera o caminho que o ligava ao rio e, por consequência, a roda deixara de receber água.
 
-As casas de Taehyung e Lara situavam-se sobre a antiga fronteira de uma floresta encantada. A primeira fora construída num cruzamento de caminhos que remontavam ao reinado da Bruxa Branca.
+As casas de Taehyung e Lala situavam-se sobre a antiga fronteira de uma floresta encantada. A primeira fora construída num cruzamento de caminhos que remontavam ao reinado da Bruxa Branca.
 
 Enquanto o mapa ia perdendo esses caminhos, a casa seguia o último percurso que ainda reconhecia.
 
-— Então porque é que a minha fica quieta? — perguntou Lara.
+— Então porque é que a minha fica quieta? — perguntou Lala.
 
 — Porque a tua foi construída sobre rocha.
 
@@ -312,7 +312,7 @@ Tumnus ajoelhou-se.
 
 — Uma pega.
 
-Lara olhou para o fauno.
+Lala olhou para o fauno.
 
 — Aquele pássaro que andava a roubar as minhas colheres?
 
@@ -344,7 +344,7 @@ Hoseok recuou.
 
 A fita estremeceu nas mãos de Taehyung.
 
-Lara examinou os ganchos da parede. Alguns tinham etiquetas antigas, numeradas. Num deles pendia um fio escuro, semelhante a uma pena.
+Lala examinou os ganchos da parede. Alguns tinham etiquetas antigas, numeradas. Num deles pendia um fio escuro, semelhante a uma pena.
 
 Tumnus olhou pela janela.
 
@@ -392,7 +392,7 @@ A casa de Taehyung voltou a estremecer.
 
 Desta vez, desapareceu à vista deles.
 
-Lara ficou a olhar para o espaço vazio.
+Lala ficou a olhar para o espaço vazio.
 
 — Ele vai pagar-me as couves.
 
@@ -404,11 +404,11 @@ As árvores cresciam inclinadas umas para as outras, formando arcos escuros. Ent
 
 O grupo avançou pela estrada que Taehyung recuperara.
 
-Jungkook caminhava à frente, atento aos ruídos. Hoseok mantinha todos juntos. Jin distribuía frutos secos que Lara trouxera no cesto. Yoongi levava o mapa, Namjoon comparava as suas alterações com os marcos da paisagem e Jimin ajudava Tumnus, que começara a coxear depois da descida da torre.
+Jungkook caminhava à frente, atento aos ruídos. Hoseok mantinha todos juntos. Jin distribuía frutos secos que Lala trouxera no cesto. Yoongi levava o mapa, Namjoon comparava as suas alterações com os marcos da paisagem e Jimin ajudava Tumnus, que começara a coxear depois da descida da torre.
 
 Taehyung parava de vez em quando para observar uma árvore, uma pedra ou uma forma estranha entre os arbustos.
 
-Lara puxou-o pelo casaco.
+Lala puxou-o pelo casaco.
 
 — Depois admiras a floresta.
 
@@ -430,7 +430,7 @@ Não eram os lobos que tinham servido a Bruxa Branca. Usavam arreios com pequena
 
 — A propriedade é privada — disse o primeiro.
 
-Lara olhou para as estradas.
+Lala olhou para as estradas.
 
 — Desde quando?
 
@@ -448,7 +448,7 @@ Uma voz feminina veio dos ramos.
 
 A pega desceu.
 
-Era grande, quase da altura de Jungkook, com plumagem negra e branca, um brilho azul nas asas e um colar de pequenas chaves. Levava no bico uma colher que Lara reconheceu imediatamente.
+Era grande, quase da altura de Jungkook, com plumagem negra e branca, um brilho azul nas asas e um colar de pequenas chaves. Levava no bico uma colher que Lala reconheceu imediatamente.
 
 — Essa é minha.
 
@@ -552,7 +552,7 @@ Hoseok estudou a distância até ao tronco seguinte.
 
 — Nós conseguimos. Não és um esquilo.
 
-Tumnus mostrou-lhes uma rede de pequenos percursos entre as raízes, utilizados por animais de menor porte. Lara encontrou um tronco caído que permitia alcançar a primeira árvore sem tocar no chão onde o mapa desaparecera.
+Tumnus mostrou-lhes uma rede de pequenos percursos entre as raízes, utilizados por animais de menor porte. Lala encontrou um tronco caído que permitia alcançar a primeira árvore sem tocar no chão onde o mapa desaparecera.
 
 Jin retirou o casaco.
 
@@ -572,7 +572,7 @@ Quando Tumnus pronunciava o nome de uma aldeia, uma delas vibrava.
 
 — Conseguimos identificar os caminhos — disse.
 
-Lara abriu o cesto, que agora continha pouco mais do que uma toalha e dois pedaços de pão.
+Lala abriu o cesto, que agora continha pouco mais do que uma toalha e dois pedaços de pão.
 
 — Então começamos pelos que têm gente.
 
@@ -600,7 +600,7 @@ Jin abriu lentamente o saco de frutos secos.
 
 — Alguém sabe o que uma pega gosta de comer?
 
-Lara olhou para as chaves que a ave tinha penduradas ao pescoço.
+Lala olhou para as chaves que a ave tinha penduradas ao pescoço.
 
 Depois tirou a sua própria chave de ferro.
 
@@ -608,7 +608,7 @@ Depois tirou a sua própria chave de ferro.
 
 ***
 
-A pega apareceu à entrada do ninho quando ouviu Lara discutir com Jin.
+A pega apareceu à entrada do ninho quando ouviu Lala discutir com Jin.
 
 — Não vou trocar uma chave destas por um punhado de frutos secos!
 
@@ -620,7 +620,7 @@ Varka ficou imóvel.
 
 — O quê?
 
-Lara levantou a chave.
+Lala levantou a chave.
 
 — A minha casa. Posso entrar em Nárnia e sair para Portugal.
 
@@ -670,7 +670,7 @@ Taehyung olhou para Varka, que continuava a discutir a aquisição da chave.
 
 — Isso pode ser difícil.
 
-Lá em baixo, Lara exigiu que a pega lhe mostrasse como funcionava a bússola antes de aceitar o negócio.
+Lá em baixo, Lala exigiu que a pega lhe mostrasse como funcionava a bússola antes de aceitar o negócio.
 
 Varka, vaidosa, não resistiu.
 
@@ -702,7 +702,7 @@ Depois a pega virou-se.
 
 — LADRÕES!
 
-Lara soltou uma gargalhada.
+Lala soltou uma gargalhada.
 
 — A sério?
 
@@ -730,11 +730,11 @@ Yoongi entregou-a a Hoseok, que estava num ramo inferior.
 
 A pega mudou de direcção.
 
-Jin tirou a colher que Lara recuperara durante a negociação e lançou-a para o lado oposto.
+Jin tirou a colher que Lala recuperara durante a negociação e lançou-a para o lado oposto.
 
 Varka seguiu-a instintivamente.
 
-Lara olhou para Jin.
+Lala olhou para Jin.
 
 — Era uma colher de prata!
 
@@ -790,7 +790,7 @@ A casa não podia ser devolvida a um sítio cujo caminho ainda não existia.
 
 — Tae! A tua casa precisa do caminho da horta!
 
-Lara encontrou uma fita curta, presa ao último ramo da árvore.
+Lala encontrou uma fita curta, presa ao último ramo da árvore.
 
 Reconheceu nela as três couves esmagadas.
 
@@ -824,7 +824,7 @@ Varka recolheu as asas.
 
 — Aslan — murmurou.
 
-Lara estendeu a mão.
+Lala estendeu a mão.
 
 — A colher.
 
@@ -848,7 +848,7 @@ Taehyung, entretanto, tinha encontrado a sua casa.
 
 A porta azul estava diante do riacho, exactamente onde devia estar.
 
-Lara saiu da sua própria cozinha com um balde, uma pá e duas chávenas.
+Lala saiu da sua própria cozinha com um balde, uma pá e duas chávenas.
 
 — Fundações.
 
@@ -878,7 +878,7 @@ Hoseok levantou-se imediatamente.
 
 Jungkook ainda queria conhecer Cair Paravel. Jimin queria visitar a hospedaria. Yoongi queria saber como funcionava o pássaro musical. Jin queria as três coisas, desde que a hospedaria viesse primeiro.
 
-Lara apontou para o armário dentro da casa azul.
+Lala apontou para o armário dentro da casa azul.
 
 — O caminho está livre. Podem regressar quando quiserem.
 
@@ -888,7 +888,7 @@ Taehyung olhou para os amigos.
 
 — Podemos? — perguntou Jimin.
 
-Lara suspirou.
+Lala suspirou.
 
 — Desde que ninguém estacione uma casa na minha horta.
 
@@ -964,7 +964,7 @@ Taehyung abriu a porta.
 
 Uma rajada de vento trouxe o cheiro a café, lenha e terra molhada.
 
-Do outro lado, Lara gritou:
+Do outro lado, Lala gritou:
 
 — TAE! A TUA MACIEIRA ESTÁ A FALAR COM A MINHA HORTÊNSIA!
 
