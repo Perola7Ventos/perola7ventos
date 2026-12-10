@@ -199,14 +199,16 @@
       "published_source_blob_sha": "829db70fca159b80ba7c7c2e276decd823b5fa51"
     },
     {
-      "title": "A Mala que Chegou a Busan",
+      "title": "A Estrada de Regresso",
       "category": "fanfics",
-      "path": "one-shots/fanfics/a-mala-que-chegou-a-busan.md",
+      "path": "one-shots/fanfics/a-estrada-de-regresso.md",
       "status": "pending_author_review",
-      "words": 5570,
+      "words": 5565,
       "revision": 1,
       "batch": "003",
-      "editorial_note": "One-Shot longa, em primeira pessoa, protagonista fã sem nome. Narrativa integral com desenvolvimento das personagens, conflito de autoria e resolução, sem BTS como protagonistas."
+      "replaces_rejected_title": "A Mala que Chegou a Busan",
+      "rejected_source_blob_sha": "dc169c1d037b9a2d1bfef97efd877d6c588ae63a",
+      "editorial_note": "Substituição integral da história rejeitada. FanFic realista, adulta, sem magia, em primeira pessoa, protagonista fã sem nome; o concerto é o contexto e não o centro da narrativa."
     }
   ],
   "longfics": [

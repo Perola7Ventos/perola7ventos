@@ -34,6 +34,6 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 
 ## Lote 003 — 10/12/2026
 
-- [A Mala que Chegou a Busan](one-shots/fanfics/a-mala-que-chegou-a-busan.md) — One-Shot longa; aguarda leitura e aval.
+- [A Estrada de Regresso](one-shots/fanfics/a-estrada-de-regresso.md) — One-Shot longa; aguarda leitura e aval. Substitui integralmente o manuscrito rejeitado.
 
 **Orientação editorial actualizada:** mesmo as One-Shots devem ter uma narrativa completa, substancial e desenvolvida, com espaço para personagens, conflitos, consequências e resolução. Privilegiar profundidade em vez da quantidade por lote. Não impor extensão artificial nem alterar obras já aprovadas.
