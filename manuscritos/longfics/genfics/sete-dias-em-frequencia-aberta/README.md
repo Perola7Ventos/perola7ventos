@@ -2,7 +2,7 @@
 
 **Categoria:** GenFics · Longfic
 
-**Estado:** Em desenvolvimento. 8 de 20 capítulos integrais escritos; sem autorização para publicação.
+**Estado:** Em desenvolvimento. 12 de 20 capítulos integrais escritos; sem autorização para publicação.
 
 **Sinopse:** Os BTS aceitam dirigir durante uma semana uma pequena rádio de bairro em Seul, sem utilizar a fama do grupo como atalho. Quando um concurso entre rádios independentes ameaça transformar a experiência numa disputa de audiências, os sete descobrem que fazer rádio significa muito mais do que escolher música. Entre telefonemas inesperados, reportagens de rua, rivalidades, programas nocturnos e um festival transmitido em directo, cada um terá de encontrar a sua própria voz.
 
@@ -18,6 +18,10 @@
 - [6. A voz do décimo andar](capitulo-06.md)
 - [7. O programa que não tinha música](capitulo-07.md)
 - [8. Jungkook contra o relógio](capitulo-08.md)
+- [9. As regras de Hoseok](capitulo-09.md)
+- [10. O convidado que trouxe quarenta pessoas](capitulo-10.md)
+- [11. A entrevista que mudou de assunto](capitulo-11.md)
+- [12. O mapa das coisas que se ouvem](capitulo-12.md)
 
 ## Estado editorial
 

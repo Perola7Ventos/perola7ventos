@@ -18,13 +18,13 @@ Documento de trabalho. Não constitui texto final nem autorização de publicaç
 
 08. **Jungkook contra o relógio** — Uma emissão desportiva de bairro torna-se uma competição inesperada. (Texto escrito)
 
-09. **As regras de Hoseok** — Hoseok reorganiza a programação e descobre que um horário impecável pode ser impossível. (Por escrever)
+09. **As regras de Hoseok** — Hoseok reorganiza a programação e descobre que um horário impecável pode ser impossível. (Texto escrito)
 
-10. **O convidado que trouxe quarenta pessoas** — Um convite aparentemente pequeno coloca em causa a capacidade da rádio. (Por escrever)
+10. **O convidado que trouxe quarenta pessoas** — Um convite aparentemente pequeno coloca em causa a capacidade da rádio. (Texto escrito)
 
-11. **A entrevista que mudou de assunto** — Jimin conduz um directo em que o entrevistado recusa a narrativa preparada. (Por escrever)
+11. **A entrevista que mudou de assunto** — Jimin conduz um directo em que o entrevistado recusa a narrativa preparada. (Texto escrito)
 
-12. **O mapa das coisas que se ouvem** — As reportagens dos sete convergem num projecto sonoro colectivo. (Por escrever)
+12. **O mapa das coisas que se ouvem** — As reportagens dos sete convergem num projecto sonoro colectivo. (Texto escrito)
 
 13. **O patrocinador e a cláusula** — Uma proposta de financiamento exige a alteração da identidade do programa. (Por escrever)
 
