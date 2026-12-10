@@ -2,7 +2,7 @@
 
 **Categoria:** FusionFics · One-Shot
 
-**Estado:** Rascunho integral, versão 4. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Rascunho integral, versão 5. A aguardar leitura e aval. Não autorizado para publicação.
 
 **Sinopse:** No planeta Nerea, os habitantes respiram numa atmosfera líquida e vivem dentro de cidades-bolha terraformadas. Quando uma tempestade magnética inverte as marés e dobra o espaço de Guryong sobre si próprio, sete exploradores têm de atravessar uma cidade impossível, aprender a nadar com as correntes e sincronizar as torres que mantêm o seu mundo unido.
 
@@ -95,6 +95,8 @@ Hoseok surgiu na abertura da porta, preso por um cabo de segurança ao corredor.
 — Está bem. Mas vamos resolver o fim do mundo de estômago vazio.
 
 Yoongi já estava na sala central, diante de uma projecção do campo magnético de Nerea. Jimin encontrava-se ao lado dele, a comparar duas cartas de correntes que pareciam representar planetas diferentes.
+
+Ao contrário de quase todos os colegas da estação, Yoongi detestava nadar. Viver num planeta rodeado por uma atmosfera líquida não o obrigava, na sua opinião, a desenvolver qualquer entusiasmo pela experiência. Tinha escolhido um apartamento num bairro seco, trabalhava em compartimentos secos e utilizava uma pequena cápsula de inspecção pressurizada sempre que precisava de se deslocar através das regiões líquidas. Conhecia as correntes de Nerea melhor do que muitos nadadores profissionais. Preferia simplesmente estudá-las do lado de cá de um vidro.
 
 Taehyung estava encostado à janela.
 
@@ -320,7 +322,17 @@ Jin pegou na última caixa de alimentos que conseguira salvar.
 
 — Portanto, vamos nadar atrás de peixes que não têm olhos, numa cidade que está a fazer origami consigo própria.
 
-— Basicamente — respondeu Namjoon.
+— Vocês vão nadar — corrigiu Yoongi.
+
+Abriu o compartimento de manutenção. Dentro estava a sua cápsula de inspecção, um veículo individual pouco maior do que uma pessoa de braços estendidos. Tinha propulsores direccionais, uma cabine seca, autonomia para navegação profunda e um braço articulado para operar equipamentos no exterior. Podia ainda acoplar-se às entradas de serviço das torres sem inundar a cabine.
+
+Jungkook espreitou para dentro.
+
+— Hyung, um dia ainda te convenço a nadar.
+
+— Hoje não é esse dia.
+
+— Basicamente — respondeu Namjoon, retomando a descrição de Jin.
 
 — Magnífico.
 
@@ -338,7 +350,7 @@ Jimin entrou atrás dele, seguido de Taehyung.
 
 Hoseok verificou os sete comunicadores.
 
-Yoongi levava o dispositivo que reproduzia os sinais dos peixes-de-luz. Namjoon transportava o módulo de sincronização. Jin carregava o material de emergência e as provisões.
+Yoongi instalou o dispositivo que reproduzia os sinais dos peixes-de-luz na consola da cápsula e saiu pelo acesso de manutenção, completamente seco. Namjoon transportava o módulo de sincronização. Jin carregava o material de emergência e as provisões.
 
 — Ainda podemos voltar? — perguntou Jin.
 
@@ -348,7 +360,7 @@ A porta da estação desapareceu atrás de uma sebe.
 
 — Pergunta retórica.
 
-Nadaram.
+Os seis nadaram, acompanhados pela cápsula de Yoongi.
 
 O jardim estendia-se diante deles como uma floresta invertida. As raízes apontavam para a cidade, as folhas cresciam em direcção a uma falsa superfície e pequenas criaturas transparentes atravessavam os ramos.
 
@@ -438,7 +450,7 @@ Jimin apontou para um edifício cuja geometria se mantinha relativamente estáve
 
 Namjoon concordou.
 
-Durante os minutos seguintes, os sete fizeram percursos curtos entre as fachadas. Encontraram pessoas escondidas em lojas, duas famílias presas num elevador que se abrira para uma parede e um vendedor de fruta que insistia em não abandonar o seu carrinho.
+Durante os minutos seguintes, os seis nadadores fizeram percursos curtos entre as fachadas, guiados pelos sensores da cápsula de Yoongi, que identificava os sinais de emergência e lhes indicava as aberturas disponíveis. Encontraram pessoas escondidas em lojas, duas famílias presas num elevador que se abrira para uma parede e um vendedor de fruta que insistia em não abandonar o seu carrinho.
 
 Jin acabou por convencer o homem a entregar a fruta aos refugiados.
 
@@ -470,7 +482,7 @@ A primeira torre parecia intacta.
 
 Por dentro, porém, estava organizada de cabeça para baixo. Os corredores estendiam-se em direcção ao ponto onde deveria ficar o núcleo e terminavam em portas que davam para as próprias salas de onde tinham partido.
 
-Yoongi encontrou o painel de sincronização numa parede que tinha começado a transformar-se em chão.
+Yoongi acoplou a cápsula à entrada de serviço da primeira torre e entrou no compartimento seco. Encontrou o painel de sincronização numa parede que tinha começado a transformar-se em chão.
 
 Ligou o dispositivo.
 
@@ -492,7 +504,7 @@ Taehyung apontou para uma janela.
 
 Do outro lado do vidro, a torre estava tão próxima que parecia possível tocar-lhe.
 
-Nadaram até lá.
+Os seis nadaram até lá. Yoongi regressou à cápsula pela entrada de serviço e acompanhou-os, mantendo uma distância prudente do vidro.
 
 O vidro, contudo, era uma fronteira entre dois espaços. Jungkook tentou passar e apareceu atrás do próprio grupo.
 
@@ -670,7 +682,7 @@ A quarta torre estava suspensa no exterior da bolha.
 
 Entre ela e os sete estendia-se uma fronteira de pressão que ninguém deveria atravessar sem equipamento apropriado.
 
-A engenheira Mira conseguiu abrir remotamente um compartimento de exploração junto à biblioteca. Dentro, encontraram sete fatos de navegação profunda, reservas de gases e pequenos propulsores.
+A engenheira Mira conseguiu abrir remotamente um compartimento de exploração junto à biblioteca. Dentro, encontraram seis fatos de navegação profunda, reservas de gases e pequenos propulsores. Yoongi permaneceu na cabine seca enquanto a engenheira confirmava a integridade da cápsula e lhe indicava a reserva de energia compatível com o veículo. A cápsula fora concebida para suportar a pressão exterior, pelo que não precisava de a abandonar durante o percurso.
 
 Jin examinou o tamanho do capacete.
 
@@ -746,7 +758,7 @@ Jungkook calculou a distância.
 
 Hoseok marcou o novo percurso.
 
-Nadaram de lado em relação à corrente. Durante vários minutos, a torre pareceu afastar-se. Depois o fluxo mudou e começou a transportá-los em arco.
+Os seis nadadores deslocaram-se de lado em relação à corrente. Yoongi ajustou os propulsores da cápsula para acompanhar a trajectória. Durante vários minutos, a torre pareceu afastar-se. Depois o fluxo mudou e começou a transportá-los em arco.
 
 Jungkook deixou de lutar contra a água.
 
@@ -754,7 +766,7 @@ A velocidade aumentou.
 
 Chegaram à torre quase sem utilizar os propulsores.
 
-Yoongi fixou o quarto módulo.
+Yoongi utilizou o braço articulado da cápsula para fixar o quarto módulo no conector exterior da torre.
 
 Uma linha de luz atravessou a bolha.
 
@@ -796,7 +808,7 @@ Estava no fundo de uma pequena fonte ornamental.
 
 Mergulhou.
 
-A água da fonte conduzia a uma sala imensa, suspensa sobre a cidade.
+A água da fonte conduzia a uma sala imensa, suspensa sobre a cidade. A abertura espacial era maior do que a fonte fazia supor; Yoongi conseguiu passar com a cápsula, recolhendo os apêndices exteriores. A sala conservava uma bolsa de ar junto ao painel de controlo, mas o trajecto de regresso era inteiramente líquido.
 
 Doze pessoas estavam reunidas junto ao painel.
 
@@ -810,7 +822,7 @@ Hoseok dividiu o grupo em pares.
 
 Jungkook levou os primeiros dois. Jin recebeu-os do outro lado. Jimin acompanhou uma pessoa que tinha dificuldade em nadar. Taehyung voltou para procurar os restantes.
 
-Yoongi permaneceu junto ao painel, tentando impedir que as janelas se fechassem antes do último percurso.
+Yoongi posicionou a cápsula junto ao painel e ligou-lhe o braço de manutenção, tentando impedir que as janelas se fechassem antes do último percurso.
 
 A mulher da planta foi a última a sair.
 
@@ -830,13 +842,19 @@ Taehyung atravessou.
 
 Jimin atravessou.
 
-Yoongi ligou o módulo.
+Yoongi ligou o módulo e recolheu o braço de manutenção.
 
-A sala começou a rodar.
+A sala começou a rodar. A corrente empurrou a cápsula para longe da abertura.
 
-Jungkook estendeu o braço.
+Jungkook estendeu o braço, agarrou a pega de reboque do veículo e puxou-o para a trajectória certa. Yoongi accionou os propulsores durante o último instante de abertura. A cápsula atravessou a fronteira.
 
-Agarrou Yoongi pela mão e puxou-o através da fronteira.
+— Estás bem? — perguntou Jungkook pelo comunicador.
+
+— Seco.
+
+— Não foi isso que perguntei.
+
+— É a informação relevante.
 
 A fonte desapareceu.
 
@@ -874,7 +892,7 @@ Nenhum seguia naquela direcção.
 
 Jimin verificou os níveis de energia.
 
-Os comunicadores estavam a perder potência. Os propulsores tinham reservas limitadas. A temperatura dos fatos começava a cair.
+Os comunicadores estavam a perder potência. Os propulsores tinham reservas limitadas, incluindo os da cápsula de Yoongi. A temperatura dos seis fatos começava a cair.
 
 Namjoon olhou para a linha vazia do mapa.
 
@@ -958,7 +976,7 @@ Estava vazia.
 
 No interior, as máquinas continuavam a trabalhar para uma cidade que já não existia.
 
-Yoongi ligou o módulo.
+Yoongi acoplou a cápsula à entrada de manutenção da torre e passou para a sala seca de controlo. Ligou o módulo.
 
 A torre resistiu.
 
@@ -1028,7 +1046,7 @@ Jungkook soltou o ar.
 
 — Conseguimos.
 
-Yoongi guardou o dispositivo.
+Yoongi guardou o dispositivo e regressou à cápsula antes de os restantes voltarem à região líquida.
 
 — Ainda falta uma.
 
@@ -1090,7 +1108,7 @@ Hoseok começou a distribuir os módulos.
 
 Cada um transportaria uma referência. Cada um teria de atravessar uma camada diferente e manter o seu sinal activo até ao núcleo.
 
-Yoongi ajustaria a frequência em função das respostas dos outros.
+Yoongi ajustaria a frequência em função das respostas dos outros, a partir da cabine da cápsula. Utilizaria os propulsores para atravessar a sua camada e manter o sinal estável.
 
 Jimin acompanharia as mudanças de corrente.
 
@@ -1178,13 +1196,13 @@ Ajustou o ritmo.
 
 A sequência tornou-se legível.
 
-A sexta camada envolveu Yoongi.
+A sexta camada envolveu a cápsula de Yoongi.
 
-O dispositivo começou a reproduzir frequências contraditórias. Cada correcção eliminava um erro e criava outro.
+O dispositivo começou a reproduzir frequências contraditórias. Cada correcção eliminava um erro e criava outro. O veículo rodou lentamente, mas a cabine conservou a pressão e permaneceu seca.
 
 Yoongi retirou os auscultadores durante alguns segundos.
 
-Escutou o som da própria atmosfera.
+Escutou o som da atmosfera transmitido pelo casco. Activou depois o microfone exterior, isolando as vibrações que não pertenciam aos propulsores.
 
 Entre os ruídos da tempestade havia uma frequência baixa, quase constante, proveniente dos seis módulos.
 
@@ -1370,9 +1388,15 @@ Jimin abraçou-o.
 
 Hoseok chamou os restantes.
 
-Yoongi verificou o aparelho.
+Na cápsula, Yoongi verificou o aparelho.
 
 As sete luzes estavam acesas.
+
+Jungkook aproximou-se do vidro e fez-lhe sinal para sair e celebrar com os outros.
+
+Yoongi apontou para a água, depois para a sua cabine seca, e abanou a cabeça.
+
+Jungkook riu-se. Encostou a mão ao vidro. Do outro lado, Yoongi correspondeu ao gesto.
 
 Namjoon olhou para a cidade.
 
