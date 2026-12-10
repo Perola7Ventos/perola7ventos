@@ -2,7 +2,7 @@
 
 **Categoria:** Crossovers · One-Shot
 
-**Estado:** Rascunho integral, versão 1. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 1 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/o-violino-que-tocava-depois-da-meia-noite/).
 
 **Sinopse:** Uma gravação antiga conduz os BTS a uma investigação em Londres, no tempo de Sherlock Holmes. Um violino desapareceu de uma sala fechada, embora todos os presentes garantam tê-lo ouvido tocar. A solução exige distinguir aquilo que as pessoas ouviram daquilo que realmente aconteceu.
 

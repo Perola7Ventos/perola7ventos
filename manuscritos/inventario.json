@@ -133,10 +133,15 @@
       "title": "A Banca dos Negócios Impossíveis",
       "category": "fanfics",
       "path": "one-shots/fanfics/a-banca-dos-negocios-impossiveis.md",
-      "status": "pending_author_review",
+      "status": "approved_publication_committed",
       "words": 2100,
       "revision": 1,
-      "batch": "002"
+      "batch": "002",
+      "approval_date": "2026-12-10",
+      "publication_commit": "90f28bda480c82abd0672751e71322d53b8838d6",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fanfics/a-banca-dos-negocios-impossiveis/",
+      "published_revision": 1,
+      "published_source_blob_sha": "314a0898a5daa01a1733a999aae2a7a944426281"
     },
     {
       "title": "O Último Plano da Noite",
@@ -151,10 +156,15 @@
       "title": "Sete Homens e Um Fotomatão",
       "category": "cracfics",
       "path": "one-shots/cracfics/sete-homens-e-um-fotomatao.md",
-      "status": "pending_author_review",
+      "status": "approved_publication_committed",
       "words": 1548,
       "revision": 1,
-      "batch": "002"
+      "batch": "002",
+      "approval_date": "2026-12-10",
+      "publication_commit": "90f28bda480c82abd0672751e71322d53b8838d6",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/cracfics/sete-homens-e-um-fotomatao/",
+      "published_revision": 1,
+      "published_source_blob_sha": "29f1940fa9bfa1059828be4cdc71de110d37f2e1"
     },
     {
       "title": "O Museu das Coisas que Ainda Não Aconteceram",
@@ -178,10 +188,15 @@
       "title": "O Violino que Tocava Depois da Meia-Noite",
       "category": "crossovers",
       "path": "one-shots/crossovers/o-violino-que-tocava-depois-da-meia-noite.md",
-      "status": "pending_author_review",
+      "status": "approved_publication_committed",
       "words": 2795,
       "revision": 1,
-      "batch": "002"
+      "batch": "002",
+      "approval_date": "2026-12-10",
+      "publication_commit": "90f28bda480c82abd0672751e71322d53b8838d6",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/o-violino-que-tocava-depois-da-meia-noite/",
+      "published_revision": 1,
+      "published_source_blob_sha": "829db70fca159b80ba7c7c2e276decd823b5fa51"
     }
   ],
   "longfics": [

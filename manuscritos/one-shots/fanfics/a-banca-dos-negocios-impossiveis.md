@@ -2,7 +2,7 @@
 
 **Categoria:** FanFics · One-Shot
 
-**Estado:** Rascunho integral, versão 1. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 1 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fanfics/a-banca-dos-negocios-impossiveis/).
 
 **Sinopse:** Numa feira de fãs no Porto, uma ARMY aceita trocar um pequeno postal por um objecto melhor. O desafio depressa se transforma numa sucessão de negócios absurdos, com um objectivo inesperado: conseguir um expositor antes do fecho da feira.
 

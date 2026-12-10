@@ -2,7 +2,7 @@
 
 **Categoria:** CracFics · One-Shot
 
-**Estado:** Rascunho integral, versão 1. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 1 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/cracfics/sete-homens-e-um-fotomatao/).
 
 **Sinopse:** Uma máquina de fotografias promete quatro retratos perfeitos em trinta segundos. Os BTS descobrem que a matemática, a anatomia e a inteligência artificial têm opiniões bastante diferentes sobre o significado de perfeito.
 
