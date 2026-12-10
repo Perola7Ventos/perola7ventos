@@ -237,6 +237,33 @@
       "publication_commit": "6c240de26f56ca7a0dcf0bb37c7fe8cce7fd1398",
       "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/",
       "editorial_exception": "Obra fundadora publicada integralmente com 9 capítulos, prólogo e epílogo, por classificação explícita da autora. Não se aplica o mínimo de 20 capítulos a esta obra recuperada."
+    },
+    {
+      "title": "Sete Dias em Frequência Aberta",
+      "category": "genfics",
+      "path": "longfics/genfics/sete-dias-em-frequencia-aberta/README.md",
+      "status": "in_development",
+      "complete": false,
+      "planned_chapters": 20,
+      "chapter_count": 2,
+      "words": 2974,
+      "chapters": [
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-01.md",
+          "title": "Uma proposta sem câmaras",
+          "number": 1,
+          "words": 1463
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-02.md",
+          "title": "O primeiro minuto",
+          "number": 2,
+          "words": 1511
+        }
+      ],
+      "outline_path": "longfics/genfics/sete-dias-em-frequencia-aberta/plano.md",
+      "publication_policy": "explicit_author_approval_required",
+      "synopsis": "Os BTS aceitam dirigir durante uma semana uma pequena rádio de bairro em Seul, sem utilizar a fama do grupo como atalho. Quando um concurso entre rádios independentes ameaça transformar a experiência numa disputa de audiências, os sete descobrem que fazer rádio significa muito mais do que escolher música. Entre telefonemas inesperados, reportagens de rua, rivalidades, programas nocturnos e um festival transmitido em directo, cada um terá de encontrar a sua própria voz."
     }
   ],
   "editorial_guidelines": {

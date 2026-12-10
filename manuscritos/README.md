@@ -37,3 +37,7 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 - [Uma Mesa para Três](one-shots/fanfics/uma-mesa-para-tres.md) — V2 aprovada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fanfics/uma-mesa-para-tres/).
 
 **Orientação editorial actualizada:** mesmo as One-Shots devem ter uma narrativa completa, substancial e desenvolvida, com espaço para personagens, conflitos, consequências e resolução. Privilegiar profundidade em vez da quantidade por lote. Não impor extensão artificial nem alterar obras já aprovadas.
+
+## Lote 004 — Longfics
+
+- [Sete Dias em Frequência Aberta](longfics/genfics/sete-dias-em-frequencia-aberta/README.md) — GenFics; 2/20 capítulos integrais; em desenvolvimento, não autorizada para publicação.
