@@ -27,3 +27,5 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 
 - [A Banca dos Negócios Impossíveis](one-shots/fanfics/a-banca-dos-negocios-impossiveis.md) — aguarda leitura e aval.
 - [O Último Plano da Noite](one-shots/genfics/o-ultimo-plano-da-noite.md) — aguarda leitura e aval.
+- [Sete Homens e Um Fotomatão](one-shots/cracfics/sete-homens-e-um-fotomatao.md) — aguarda leitura e aval.
+- [O Museu das Coisas que Ainda Não Aconteceram](one-shots/fusionfics/o-museu-das-coisas-que-ainda-nao-aconteceram.md) — aguarda leitura e aval.

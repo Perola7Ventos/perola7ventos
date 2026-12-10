@@ -143,7 +143,25 @@
       "category": "genfics",
       "path": "one-shots/genfics/o-ultimo-plano-da-noite.md",
       "status": "pending_author_review",
-      "words": 2343,
+      "words": 2380,
+      "revision": 1,
+      "batch": "002"
+    },
+    {
+      "title": "Sete Homens e Um Fotomatão",
+      "category": "cracfics",
+      "path": "one-shots/cracfics/sete-homens-e-um-fotomatao.md",
+      "status": "pending_author_review",
+      "words": 1548,
+      "revision": 1,
+      "batch": "002"
+    },
+    {
+      "title": "O Museu das Coisas que Ainda Não Aconteceram",
+      "category": "fusionfics",
+      "path": "one-shots/fusionfics/o-museu-das-coisas-que-ainda-nao-aconteceram.md",
+      "status": "pending_author_review",
+      "words": 2621,
       "revision": 1,
       "batch": "002"
     }

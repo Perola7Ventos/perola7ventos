@@ -404,6 +404,8 @@ A quinta saiu.
 
 ***
 
+Quando regressaram à bilheteira, o senhor Kang encontrou a chave da porta lateral dentro de uma gaveta. Desceram pelo corredor de manutenção, abriram a porta pelo interior e verificaram que a passagem para a plateia estava livre.
+
 Às dez e meia, tinham um novo plano.
 
 Jin interpretaria o funcionário de uma bilheteira pintada. Jungkook atravessaria o espaço dos cenários. Jimin apareceria diante dos espelhos, movendo-se como se a imagem reflectida fosse outra personagem. Hoseok surgiria na abertura do palco superior, atravessando a luz.
