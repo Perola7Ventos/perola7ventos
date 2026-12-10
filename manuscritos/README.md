@@ -10,5 +10,5 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 - [O Metro Quadrado de Silêncio](one-shots/genfics/o-metro-quadrado-de-silencio.md) — genfics; aguarda leitura e aval.
 - [A Soberania do Último Mandu](one-shots/cracfics/a-soberania-do-ultimo-mandu.md) — cracfics; aguarda leitura e aval.
 - [A Estação das Marés Invertidas](one-shots/fusionfics/a-estacao-das-mares-invertidas.md) — fusionfics; aguarda leitura e aval.
-- [O Inverno dos Ossos de Ave](one-shots/hybridfics/o-inverno-dos-ossos-de-ave.md) — hybridfics; aguarda leitura e aval.
+- [A Coreografia do Vento](one-shots/hybridfics/a-coreografia-do-vento.md) — hybridfics; aguarda leitura e aval.
 - [Alice e a Porta Número Sete](one-shots/crossovers/alice-e-a-porta-numero-sete.md) — crossovers; aguarda leitura e aval.

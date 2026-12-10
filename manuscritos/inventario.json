@@ -45,11 +45,14 @@
       "previous_revision": "779aeb910dd5691ff4b865cb05a64ca407172631"
     },
     {
-      "title": "O Inverno dos Ossos de Ave",
+      "title": "A Coreografia do Vento",
       "category": "hybridfics",
-      "path": "one-shots/hybridfics/o-inverno-dos-ossos-de-ave.md",
+      "path": "one-shots/hybridfics/a-coreografia-do-vento.md",
       "status": "pending_author_review",
-      "words": 714
+      "words": 2966,
+      "revision": 2,
+      "previous_revision": "da80abf24c70916cf34072489d6e78a2406ae29e",
+      "previous_title": "O Inverno dos Ossos de Ave"
     },
     {
       "title": "Alice e a Porta Número Sete",
