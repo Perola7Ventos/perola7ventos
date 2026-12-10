@@ -1,6 +1,6 @@
 # Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?
 
-*Uma tragédia geopolítica em sete idiotas e um porta-chaves.*
+*Uma crise diplomática, sete suspeitos e um porta-chaves*
 
 A reunião já ia na terceira hora. Namjoon tinha deixado de contar quantas vezes a equipa de produção alterara a disposição dos ecrãs LED. O diretor de palco defendia uma transição de vinte e três segundos entre dois segmentos do espetáculo. A equipa de iluminação insistia em vinte e sete. Nicole queria saber se alguém tinha finalmente aprovado as imagens de fundo. Bang PD estava convencido de que a questão podia ser resolvida com uma última revisão. Era sempre uma última revisão.
 
