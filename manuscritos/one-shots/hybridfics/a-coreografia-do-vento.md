@@ -2,15 +2,15 @@
 
 **Categoria:** HybridFics · One-Shot
 
-**Estado:** Rascunho integral, versão 3. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Rascunho integral, versão 4. A aguardar leitura e aval. Não autorizado para publicação.
 
 **Sinopse:** Num mundo onde humanos e híbridos partilham a mesma cidade, uma lesão impede Hoseok, um híbrido de esquilo-voador, de planar. Quando a produção propõe substituir a sua presença por uma projecção, ele e os restantes membros têm de reinventar uma coreografia que parecia inseparável da sua capacidade de atravessar o ar.
 
 ---
 
-O estúdio tinha sete cadeiras e apenas cinco eram iguais.
+O estúdio tinha sete cadeiras e apenas quatro eram iguais.
 
-Não era falta de orçamento. Jin, híbrido de lama, tinha orelhas compridas e erectas, uma pequena cauda e uma predilecção por cadeiras suficientemente altas para não ter de dobrar as pernas de maneira pouco digna. Hoseok, híbrido de esquilo-voador, precisava de espaço para acomodar a cauda larga e felpuda. Entre os pulsos e os tornozelos tinha uma membrana flexível de pele coberta de pêlo fino, o patágio, que lhe permitia planar. Jimin, híbrido de pinto, acomodava a curta cauda coberta de penugem na cadeira que Jin lhe cedera junto à janela.
+Não era falta de orçamento. Jin, híbrido de lama, tinha orelhas compridas e erectas, uma pequena cauda e uma predilecção por cadeiras suficientemente altas para não ter de dobrar as pernas de maneira pouco digna. Hoseok, híbrido de esquilo-voador, precisava de espaço para acomodar a cauda larga e felpuda. Entre os pulsos e os tornozelos tinha uma membrana flexível de pele coberta de pêlo fino, o patágio, que lhe permitia planar. Jimin, híbrido de cisne adulto, tinha duas asas de penas brancas, longas e elegantes. A sua cadeira, junto à janela, permitia-lhe recolhê-las sem comprimir as penas contra o encosto.
 
 Naquele inverno, porém, Hoseok mantinha os braços junto ao corpo, evitando estender a membrana esquerda.
 
@@ -24,7 +24,7 @@ O primeiro pensamento que teve, ainda no chão, foi que teria de repetir a tomad
 
 O segundo foi que não conseguia levantar-se.
 
-Jimin acabara de saltar de uma plataforma baixa a poucos metros dele. Lembrava-se de lhe ouvir a voz, de ver Jungkook correr na sua direcção e de alguém pedir a interrupção das máquinas de ventilação. Lembrava-se especialmente da expressão de Hoseok no momento em que tentara estender o braço e abrir o patágio.
+Jimin aterrara a poucos metros dele. Lembrava-se de lhe ouvir a voz, de ver Jungkook correr na sua direcção e de alguém pedir a interrupção das máquinas de ventilação. Lembrava-se especialmente da expressão de Hoseok no momento em que tentara estender o braço e abrir o patágio.
 
 Não era a dor que mais o assustava. Era a ausência de resposta.
 
@@ -48,7 +48,7 @@ A piscina do edifício era outro assunto. Yoongi não gostava de nadar, nem da s
 
 O terraço, porém, era território de Hoseok e Jimin.
 
-Desde os primeiros anos de formação, Hoseok e Jimin subiam ali quando precisavam de espaço. No verão, Hoseok praticava planagens entre os níveis do terraço desportivo, equipado com zonas de recepção protegidas. Jimin acompanhava-o pelas plataformas, saltando os pequenos desníveis com a ajuda das suas asas curtas de pinto, incapazes de o manter em voo. Tinham inventado desafios de ritmo: Hoseok atravessava o ar, Jimin percorria a formação equivalente por terra. No inverno, ficavam junto ao muro a observar os percursos dos transportes aéreos entre as torres.
+Desde os primeiros anos de formação, Hoseok e Jimin subiam ali quando precisavam de espaço. No verão, Hoseok praticava planagens entre os níveis do terraço desportivo, equipado com zonas de recepção protegidas. Jimin acompanhava-o no ar, alternando o bater das asas brancas com movimentos de voo planado. Tinham inventado desafios de ritmo: Hoseok deslizava de uma plataforma elevada para outra, enquanto Jimin desenhava curvas largas em redor do percurso. As diferenças entre o voo do cisne e a planagem do esquilo eram precisamente aquilo que tornava as duas trajectórias interessantes. No inverno, ficavam junto ao muro a observar os percursos dos transportes aéreos entre as torres.
 
 Na primeira semana depois do acidente, Hoseok continuou a carregar no botão do último andar por hábito.
 
@@ -56,7 +56,7 @@ Sempre que as portas do elevador se abriam, regressava ao piso do estúdio.
 
 Não queria ver o terraço.
 
-Na quarta-feira, encontrou Jimin sentado no corredor, com a penugem amarela dos braços aconchegada sob um casaco e um saco de comida no colo.
+Na quarta-feira, encontrou Jimin sentado no corredor, com as asas brancas recolhidas nas costas e um saco de comida no colo.
 
 — Porque estás aqui?
 
@@ -74,15 +74,15 @@ Jimin levantou-se.
 
 Hoseok olhou para o elevador, depois para o saco.
 
-— Não quero que deixes de ir ao terraço nem de ensaiar por minha causa.
+— Não quero que deixes de voar por minha causa.
 
-— Não deixei. Estive lá esta manhã. Fizemos a sequência das plataformas.
+— Não deixei. Voei esta manhã.
 
 A resposta incomodou-o mais do que devia. Era exactamente o que tinha pedido e, mesmo assim, durante um segundo desejou que Jimin tivesse mentido.
 
 Entraram no estúdio e comeram no chão.
 
-Jimin falou-lhe de uma corrente estranha junto ao rio, de um híbrido de coruja que quase perdera uma luva e de um restaurante novo que servia sopa até à meia-noite. Hoseok fez perguntas, riu-se nos momentos certos e conseguiu não perguntar uma única vez como tinha corrido a sequência das plataformas. Invejava a liberdade de Jimin saltar, girar e ensaiar sem pensar primeiro em tudo aquilo que o corpo lhe permitia fazer.
+Jimin falou-lhe de uma corrente estranha junto ao rio, de um híbrido de coruja que quase perdera uma luva e de um restaurante novo que servia sopa até à meia-noite. Hoseok fez perguntas, riu-se nos momentos certos e conseguiu não perguntar uma única vez como tinha corrido o voo. Invejava a liberdade de Jimin atravessar o ar sem pensar primeiro em tudo aquilo que o corpo lhe permitia fazer.
 
 Quando Jimin foi embora, deixou metade da sobremesa sobre a mesa.
 
@@ -100,11 +100,11 @@ Namjoon, cujas orelhas redondas e felpudas de coala denunciavam a sua preocupaç
 
 O espectáculo fora concebido em torno de movimentos aéreos. Cada membro tinha características físicas diferentes, e a coreógrafa, Sora, utilizara-as como parte do desenho cénico. A membrana de Hoseok tornava-se visível no final de uma sequência que dependia da extensão completa dos braços e das pernas.
 
-Jimin iniciava o movimento do lado direito, saltando entre plataformas baixas e agitando as pequenas asas de pinto para acentuar a rotação. Hoseok partia de uma plataforma elevada do lado oposto e planava até à zona de recepção. As duas trajectórias encontravam-se no centro, antes de os restantes cinco entrarem na formação seguinte.
+Jimin iniciava o movimento do lado direito, descrevendo uma curva aérea com as asas brancas estendidas. A elegância da sua descida contrastava com a velocidade da planagem de Hoseok. Hoseok partia de uma plataforma elevada do lado oposto e planava até à zona de recepção. As duas trajectórias encontravam-se no centro, antes de os restantes cinco entrarem na formação seguinte.
 
 Era a imagem escolhida para promover o espectáculo.
 
-Tinham gasto semanas a ensaiá-la. Hoseok conhecia de cor o intervalo entre as duas mudanças de luz, a inclinação do palco e o ponto exacto em que Jimin precisava de saltar da última plataforma.
+Tinham gasto semanas a ensaiá-la. Hoseok conhecia de cor o intervalo entre as duas mudanças de luz, a inclinação do palco e o ponto exacto em que Jimin precisava de iniciar a descida.
 
 Abriu as folhas.
 
@@ -242,7 +242,7 @@ Hoseok apontou para os pés.
 
 Durante o primeiro ensaio, a ideia falhou.
 
-O movimento passava de Jin para Namjoon demasiado depressa. Jin, com as pernas firmes de híbrido de lama, precisava de um passo mais largo do que Namjoon previra; o híbrido de coala entrava na formação antes de ele terminar. Jungkook chegava à posição seguinte antes de Taehyung terminar a rotação. Jimin agitava involuntariamente as pequenas asas cobertas de penugem sempre que perdia o equilíbrio.
+O movimento passava de Jin para Namjoon demasiado depressa. Jin, com as pernas firmes de híbrido de lama, precisava de um passo mais largo do que Namjoon previra; o híbrido de coala entrava na formação antes de ele terminar. Jungkook chegava à posição seguinte antes de Taehyung terminar a rotação. Jimin abria involuntariamente uma das grandes asas brancas sempre que perdia o equilíbrio, obrigando os mais próximos a afastarem-se.
 
 O resultado parecia uma discussão entre animais dentro de um elevador.
 
@@ -252,7 +252,7 @@ Hoseok soltou uma gargalhada, apesar de si próprio.
 
 Taehyung, híbrido de urso de orelhas arredondadas e postura sólida, experimentou trajectórias alternativas, utilizando a estabilidade dos seus passos para marcar o eixo das rotações.
 
-Jimin experimentou reduzir os movimentos das pequenas asas, deixando que a linguagem do corpo prevalecesse sobre a penugem. Yoongi, de equilíbrio felino e passos silenciosos, testou as mudanças de direcção junto às marcas menos iluminadas. Jungkook adaptou o jogo de pés do boxe à transição seguinte.
+Jimin experimentou recolher as asas de modo a prolongar nos braços a linha elegante que habitualmente desenhava com as penas. O movimento lembrava a fluidez de um cisne sobre a água, sem exigir que ninguém saísse do chão. Yoongi, de equilíbrio felino e passos silenciosos, testou as mudanças de direcção junto às marcas menos iluminadas. Jungkook adaptou o jogo de pés do boxe à transição seguinte.
 
 Jin pediu que ninguém lhe roçasse nas compridas orelhas de lama durante uma passagem em que Namjoon precisava de levantar os braços. Namjoon acabou por lhe tocar numa orelha durante a primeira tentativa.
 
@@ -342,7 +342,7 @@ Hoseok testou o movimento com a fisioterapeuta presente. Estava aprovado dentro 
 
 Ao fim do ensaio, pediu a Jimin que o acompanhasse ao terraço.
 
-O ar de Dezembro estava gelado. Jimin levantou o capuz para proteger a penugem da cabeça de uma rajada. Hoseok ficou junto ao muro, com as mãos nos bolsos.
+O ar de Dezembro estava gelado. Jimin abriu uma das asas brancas para proteger ambos de uma rajada. Hoseok ficou junto ao muro, com as mãos nos bolsos.
 
 Durante algum tempo observaram as luzes da cidade.
 
@@ -364,7 +364,7 @@ Jimin encolheu os ombros.
 
 — Ainda não acabei.
 
-Jimin aconchegou os braços junto ao corpo.
+Jimin recolheu a asa.
 
 — Continuar a funcionar não é a mesma coisa que não sentir a tua falta.
 
@@ -434,7 +434,7 @@ Jin levou uma cadeira com encosto.
 
 Hoseok riu-se.
 
-Observou a corrente de ar junto à plataforma de partida. Jimin esperou ao seu lado, pronto para o acompanhar pelo percurso terrestre até à zona de recepção.
+Observou a corrente de ar junto à plataforma de partida. Jimin esperou ao seu lado, com as asas recolhidas, pronto para o acompanhar no ar assim que Hoseok partisse.
 
 — Preparado?
 
@@ -446,7 +446,7 @@ Não havia música, luzes ou câmaras. Ninguém lhe pedira uma curva perfeita, u
 
 Escolheu o momento em que a corrente se tornou mais suave e lançou-se da plataforma elevada. A membrana estendeu-se entre os membros, a cauda ajustou-lhe a direcção e, por alguns segundos, Hoseok voltou a planar. Aterrou na plataforma inferior, sobre a zona de recepção preparada para o exercício.
 
-Jimin chegou ao lado dele pela escada, com a penugem da cabeça toda despenteada.
+Jimin aterrou ao lado dele, recolhendo as longas asas brancas num único movimento fluido.
 
 — Outra vez?
 
