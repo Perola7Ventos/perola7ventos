@@ -90,6 +90,40 @@
       "status": "published",
       "revision": 5,
       "source_blob_sha": "3b446d51e22146dad4f4afcc51d323e1d320352e"
+    },
+    {
+      "title": "A Banca dos Negócios Impossíveis",
+      "category": "fanfics",
+      "slug": "a-banca-dos-negocios-impossiveis",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/a-banca-dos-negocios-impossiveis/",
+      "synopsis": "Numa feira de fãs no Porto, uma ARMY aceita trocar um pequeno postal por um objecto melhor. O desafio depressa se transforma numa sucessão de negócios absurdos, com um objectivo inesperado: conseguir um expositor antes do fecho da feira.",
+      "publication_date": "2026-12-10",
+      "status": "published",
+      "revision": 1,
+      "source_blob_sha": "314a0898a5daa01a1733a999aae2a7a944426281"
+    },
+    {
+      "title": "Sete Homens e Um Fotomatão",
+      "category": "cracfics",
+      "slug": "sete-homens-e-um-fotomatao",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/sete-homens-e-um-fotomatao/",
+      "synopsis": "Uma máquina de fotografias promete quatro retratos perfeitos em trinta segundos. Os BTS descobrem que a matemática, a anatomia e a inteligência artificial têm opiniões bastante diferentes sobre o significado de perfeito.",
+      "publication_date": "2026-12-10",
+      "status": "published",
+      "revision": 1,
+      "source_blob_sha": "29f1940fa9bfa1059828be4cdc71de110d37f2e1"
+    },
+    {
+      "title": "O Violino que Tocava Depois da Meia-Noite",
+      "category": "crossovers",
+      "slug": "o-violino-que-tocava-depois-da-meia-noite",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/o-violino-que-tocava-depois-da-meia-noite/",
+      "synopsis": "Uma gravação antiga conduz os BTS a uma investigação em Londres, no tempo de Sherlock Holmes. Um violino desapareceu de uma sala fechada, embora todos os presentes garantam tê-lo ouvido tocar. A solução exige distinguir aquilo que as pessoas ouviram daquilo que realmente aconteceu.",
+      "note": "Crossover original inspirado no universo literário de Sherlock Holmes, de Arthur Conan Doyle. A investigação e os acontecimentos são ficcionais.",
+      "publication_date": "2026-12-10",
+      "status": "published",
+      "revision": 1,
+      "source_blob_sha": "829db70fca159b80ba7c7c2e276decd823b5fa51"
     }
   ],
   "longfics": [
