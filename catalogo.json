@@ -92,7 +92,67 @@
       "source_blob_sha": "3b446d51e22146dad4f4afcc51d323e1d320352e"
     }
   ],
-  "longfics": [],
+  "longfics": [
+    {
+      "title": "A Lenda da Pérola dos Sete Ventos",
+      "subtitle": "Crónicas de um mundo que aprendeu a sentir outra vez",
+      "category": "fusionfics",
+      "slug": "a-lenda-da-perola-dos-sete-ventos",
+      "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/",
+      "publication_date": "2026-12-10",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 9,
+      "sections": [
+        {
+          "title": "Prólogo — Aquilo que o mar guardou",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#prologo"
+        },
+        {
+          "title": "I — O Kirin e o lugar onde nada existia",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#capitulo-1"
+        },
+        {
+          "title": "II — Seis companheiros, um Dragão e uma paciência limitada",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#capitulo-2"
+        },
+        {
+          "title": "III — A luz que se apagou",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#capitulo-3"
+        },
+        {
+          "title": "IV — O segredo de um coração cansado",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#capitulo-4"
+        },
+        {
+          "title": "V — As coisas que não se reparam",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#capitulo-5"
+        },
+        {
+          "title": "VI — Sete maneiras de permanecer",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#capitulo-6"
+        },
+        {
+          "title": "VII — A fissura que deixou entrar o mundo",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#capitulo-7"
+        },
+        {
+          "title": "VIII — Quando os sete ventos aprenderam a cantar",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#capitulo-8"
+        },
+        {
+          "title": "IX — As sete formas de uma mesma promessa",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#capitulo-9"
+        },
+        {
+          "title": "Epílogo — ARMY",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/#epilogo"
+        }
+      ],
+      "original_blob_sha": "a14326b46ec4daa204337b3b6c1b069957c3acb2",
+      "editorial_exception": "Obra original preservada; 9 capítulos, prólogo e epílogo, por classificação explícita da autora."
+    }
+  ],
   "categories": [
     {
       "slug": "fanfics",
