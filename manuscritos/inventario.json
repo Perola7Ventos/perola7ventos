@@ -1,0 +1,55 @@
+{
+  "updated": "2026-12-10",
+  "publication_policy": "explicit_author_approval_required",
+  "publication_status": "unpublished",
+  "goals": {
+    "oneshots_per_category": 35,
+    "longfics_per_category": 10,
+    "min_chapters_per_longfic": 20
+  },
+  "oneshots": [
+    {
+      "title": "A Cadeira Vazia do Sector 114",
+      "category": "fanfics",
+      "path": "one-shots/fanfics/a-cadeira-vazia-do-sector-114.md",
+      "status": "pending_author_review",
+      "words": 694
+    },
+    {
+      "title": "O Metro Quadrado de Silêncio",
+      "category": "genfics",
+      "path": "one-shots/genfics/o-metro-quadrado-de-silencio.md",
+      "status": "pending_author_review",
+      "words": 626
+    },
+    {
+      "title": "A Soberania do Último Mandu",
+      "category": "cracfics",
+      "path": "one-shots/cracfics/a-soberania-do-ultimo-mandu.md",
+      "status": "pending_author_review",
+      "words": 667
+    },
+    {
+      "title": "A Estação das Marés Invertidas",
+      "category": "fusionfics",
+      "path": "one-shots/fusionfics/a-estacao-das-mares-invertidas.md",
+      "status": "pending_author_review",
+      "words": 658
+    },
+    {
+      "title": "O Inverno dos Ossos de Ave",
+      "category": "hybridfics",
+      "path": "one-shots/hybridfics/o-inverno-dos-ossos-de-ave.md",
+      "status": "pending_author_review",
+      "words": 714
+    },
+    {
+      "title": "Alice e a Porta Número Sete",
+      "category": "crossovers",
+      "path": "one-shots/crossovers/alice-e-a-porta-numero-sete.md",
+      "status": "pending_author_review",
+      "words": 680
+    }
+  ],
+  "longfics": []
+}
