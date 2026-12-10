@@ -78,11 +78,15 @@
       "published_source_blob_sha": "d0b07f4f736b77f4eb0eff334a45b9b2828d126f"
     },
     {
-      "title": "Alice e a Porta Número Sete",
+      "title": "Alice e o Espelho Número Sete",
       "category": "crossovers",
-      "path": "one-shots/crossovers/alice-e-a-porta-numero-sete.md",
+      "path": "one-shots/crossovers/alice-e-o-espelho-numero-sete.md",
       "status": "pending_author_review",
-      "words": 680
+      "words": 3470,
+      "previous_title": "Alice e a Porta Número Sete",
+      "revision": 2,
+      "previous_revision": "ea0a269dba8bf038f78de9a75bb3150e127f7f93",
+      "editorial_note": "Alice adulta atravessa o espelho, não um armário; versão de fantasia sombria com terror e personagens dos dois livros de Carroll. Mantida a ideia dos quatro segundos de silêncio."
     },
     {
       "title": "Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?",
