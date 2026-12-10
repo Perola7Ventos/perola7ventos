@@ -13,7 +13,7 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 - [A Coreografia do Vento](one-shots/hybridfics/a-coreografia-do-vento.md) — hybridfics; V5 aprovada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/hybridfics/a-coreografia-do-vento/).
 - [Alice e o Espelho Número Sete](one-shots/crossovers/alice-e-o-espelho-numero-sete.md) — crossovers; V2 aprovada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/alice-e-o-espelho-numero-sete/).
 
-- [A Vizinha do Outro Lado do Armário](one-shots/crossovers/a-vizinha-do-outro-lado-do-armario.md) — crossovers; aguarda leitura e aval.
+- [A Vizinha do Outro Lado do Armário](one-shots/crossovers/a-vizinha-do-outro-lado-do-armario.md) — crossovers; V2 aprovada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/a-vizinha-do-outro-lado-do-armario/).
 
 ## Obra original recuperada
 

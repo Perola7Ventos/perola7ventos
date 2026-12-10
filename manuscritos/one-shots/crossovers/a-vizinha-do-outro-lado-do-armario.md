@@ -2,7 +2,7 @@
 
 **Categoria:** Crossovers · One-Shot
 
-**Estado:** Rascunho integral, versão 2. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 2 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/a-vizinha-do-outro-lado-do-armario/).
 
 **Sinopse:** Taehyung comprou uma casa em Nárnia e esqueceu-se de contar aos restantes membros. Quando a sua vizinha Lala descobre que a propriedade anda a mudar de lugar, os sete atravessam o armário e encontram um reino cujas estradas começaram a desaparecer.
 

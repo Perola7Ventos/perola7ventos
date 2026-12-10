@@ -112,11 +112,16 @@
       "title": "A Vizinha do Outro Lado do Armário",
       "category": "crossovers",
       "path": "one-shots/crossovers/a-vizinha-do-outro-lado-do-armario.md",
-      "status": "pending_author_review",
+      "status": "approved_publication_committed",
       "words": 4186,
       "revision": 2,
       "editorial_note": "Crossover independente com As Crónicas de Nárnia; passagem pelo armário, Taehyung como proprietário de uma casa e Lala como vizinha ficcional. Aventura e humor, sem romance.",
-      "previous_revision": "b8d5b2263b8c6bbc889279da64d722d68b8a037c"
+      "previous_revision": "b8d5b2263b8c6bbc889279da64d722d68b8a037c",
+      "approval_date": "2026-12-10",
+      "publication_commit": "c31d545aea022b2307013e0bfba34921719cfbb4",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/a-vizinha-do-outro-lado-do-armario/",
+      "published_revision": 2,
+      "published_source_blob_sha": "d75000e7e693fa1c568948a2c3aaf80a3b3a0bd3"
     }
   ],
   "longfics": []
