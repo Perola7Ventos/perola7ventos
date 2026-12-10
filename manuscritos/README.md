@@ -29,3 +29,5 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 - [O Último Plano da Noite](one-shots/genfics/o-ultimo-plano-da-noite.md) — aguarda leitura e aval.
 - [Sete Homens e Um Fotomatão](one-shots/cracfics/sete-homens-e-um-fotomatao.md) — aguarda leitura e aval.
 - [O Museu das Coisas que Ainda Não Aconteceram](one-shots/fusionfics/o-museu-das-coisas-que-ainda-nao-aconteceram.md) — aguarda leitura e aval.
+- [A Última Lanterna de Seul](one-shots/hybridfics/a-ultima-lanterna-de-seul.md) — aguarda leitura e aval.
+- [O Violino que Tocava Depois da Meia-Noite](one-shots/crossovers/o-violino-que-tocava-depois-da-meia-noite.md) — aguarda leitura e aval.

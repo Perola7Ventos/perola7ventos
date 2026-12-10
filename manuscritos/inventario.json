@@ -164,6 +164,24 @@
       "words": 2621,
       "revision": 1,
       "batch": "002"
+    },
+    {
+      "title": "A Última Lanterna de Seul",
+      "category": "hybridfics",
+      "path": "one-shots/hybridfics/a-ultima-lanterna-de-seul.md",
+      "status": "pending_author_review",
+      "words": 2257,
+      "revision": 1,
+      "batch": "002"
+    },
+    {
+      "title": "O Violino que Tocava Depois da Meia-Noite",
+      "category": "crossovers",
+      "path": "one-shots/crossovers/o-violino-que-tocava-depois-da-meia-noite.md",
+      "status": "pending_author_review",
+      "words": 2795,
+      "revision": 1,
+      "batch": "002"
     }
   ],
   "longfics": [
