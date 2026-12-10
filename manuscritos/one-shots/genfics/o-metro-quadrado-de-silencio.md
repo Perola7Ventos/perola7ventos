@@ -2,7 +2,7 @@
 
 **Categoria:** GenFics · One-Shot
 
-**Estado:** Rascunho integral, versão 3. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 3 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/genfics/o-metro-quadrado-de-silencio/).
 
 **Sinopse:** Yoongi tenta reservar um metro quadrado de silêncio para si próprio. Uma falha eléctrica e o desaparecimento de uma cassete antiga transformam a pausa numa investigação pelos corredores do edifício, conduzida por um homem que raramente precisa de falar e seis companheiros que aprenderam a interpretá-lo.
 

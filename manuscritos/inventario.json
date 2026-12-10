@@ -21,10 +21,15 @@
       "title": "O Metro Quadrado de Silêncio",
       "category": "genfics",
       "path": "one-shots/genfics/o-metro-quadrado-de-silencio.md",
-      "status": "pending_author_review",
+      "status": "approved_publication_committed",
       "words": 3079,
       "revision": 3,
-      "previous_revision": "a0a182b308da1a1ce8ece0c88fbef909deb1d27f"
+      "previous_revision": "a0a182b308da1a1ce8ece0c88fbef909deb1d27f",
+      "approval_date": "2026-12-10",
+      "publication_commit": "8b3ee1a50099babf213798c2fb3c036dc271839c",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/genfics/o-metro-quadrado-de-silencio/",
+      "published_revision": 3,
+      "published_source_blob_sha": "fbf77d08f4c1cbfa30ea2a93fed254151fcc7d07"
     },
     {
       "title": "A Soberania do Último Croquete",
