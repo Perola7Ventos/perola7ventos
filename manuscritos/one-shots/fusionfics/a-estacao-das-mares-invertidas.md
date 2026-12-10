@@ -1,1061 +1,1485 @@
 # A Estação das Marés Invertidas
 
-**Categoria:** fusionfics · One-Shot
+**Categoria:** FusionFics · One-Shot
 
-**Estado:** Rascunho integral, versão 3. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Rascunho integral, versão 4. A aguardar leitura e aval. Não autorizado para publicação.
 
-**Sinopse:** Num mundo alternativo, sete operadores ferroviários têm de escolher entre cumprir um horário e devolver o mar a uma cidade.
+**Sinopse:** No planeta Nerea, os habitantes respiram numa atmosfera líquida e vivem dentro de cidades-bolha terraformadas. Quando uma tempestade magnética inverte as marés e dobra o espaço de Guryong sobre si próprio, sete exploradores têm de atravessar uma cidade impossível, aprender a nadar com as correntes e sincronizar as torres que mantêm o seu mundo unido.
+
+**Nota:** Universo de ficção científica original, com física e tecnologias especulativas. Inspirado tematicamente na perseverança de SWIM, sem reprodução da letra.
 
 ---
 
-Na cidade de Guryong, os comboios não circulavam segundo relógios. Circulavam segundo as marés.
+Naquela manhã, o oceano nasceu do chão.
 
-À hora da primeira enchente, a linha norte emergia da baía. Na vazante, a linha sul atravessava o leito descoberto. Nenhum maquinista ousava alterar a sequência, porque a água tinha uma memória melhor do que a administração ferroviária.
+Jungkook estava a tomar o pequeno-almoço quando a água da piscina municipal abandonou a sua cavidade, atravessou o jardim e subiu pela fachada do edifício em frente.
 
-Namjoon era o chefe da estação central. Na manhã em que a maré não chegou, recebeu do Conselho uma ordem de três palavras: MANTER O HORÁRIO.
+Levou consigo três cadeiras, um guarda-sol e um homem que, até àquele momento, julgava estar a nadar horizontalmente.
 
-Olhou para o cais submerso.
-
-— Extraordinário.
-
-Jin, responsável pelo abastecimento, entrou com uma chaleira e duas caixas de rações.
-
-— Temos passageiros à espera há seis horas. Ou lhes damos comida, ou começamos a transportá-los em barris.
-
-Hoseok verificava a sinalização exterior. As lâmpadas vermelhas piscavam ao contrário, como se a electricidade regressasse às centrais. Jimin, encarregado dos mapas de corrente, observou que o mar estava a mover-se para dentro dos canais, sem regressar à baía.
-
-Yoongi desmontou o relógio de marés. Dentro da caixa encontrou areia seca e uma pequena lâmina de cobre, gravada com um número que não constava dos manuais.
-
-— Alguém alterou a frequência da comporta principal.
-
-Taehyung, inspector das linhas esquecidas, retirou do bolso um mapa anterior à construção da estação. Nele, a baía comunicava com um reservatório subterrâneo através de sete túneis. Seis tinham sido selados. O último ficava sob a plataforma central.
-
-Jungkook, o mais novo dos maquinistas, ofereceu-se para descer.
-
-— Primeiro descobrimos o que lá está — respondeu Namjoon.
-
-— Depois desço?
-
-— Depois descobrimos se é sensato descer.
-
-Desceram os sete.
-
-A água estava pelos tornozelos, mas subia lentamente. Encontraram a antiga comporta presa por uma engrenagem moderna. O Conselho instalara-a para garantir que os comboios turísticos circulavam independentemente das marés. Durante meses, desviara pequenas quantidades de água. Agora o reservatório estava cheio.
-
-Jin encostou a mão à parede.
-
-— Isto vai rebentar.
-
-Não o disse com particular dramatismo. Tinha crescido na margem sul, numa casa onde a humidade se media pela altura das manchas nas paredes. Sabia distinguir o ruído da água a passar pelo outro lado de uma pedra do ruído de uma pedra que começava a ceder.
-
-Aquela parede fazia o segundo.
-
-Jimin desenrolou os mapas sobre uma caixa de ferramentas. A luz das lanternas projectava sobre o papel as sombras das mãos dos sete.
-
-— A água não desapareceu. Foi armazenada aqui, debaixo de nós.
-
-Passou o dedo pelos canais que atravessavam Guryong.
-
-— Quando o reservatório atingiu o limite, começou a devolver água à cidade. Está a encher os canais a partir do fundo. A baía não consegue recebê-la porque a comporta continua fechada.
-
-— Então abrimos a comporta — disse Jungkook.
-
-Yoongi apontou para a engrenagem. A lâmina de cobre que encontrara no relógio tinha uma irmã, instalada no centro daquele mecanismo.
-
-— Abre tu.
-
-Jungkook aproximou-se, examinou as enormes rodas dentadas e olhou novamente para Yoongi.
-
-— Não consigo.
-
-— É uma máquina feita para não obedecer a ninguém que esteja deste lado.
-
-Taehyung encontrou, por trás de uma tubagem, uma placa de pedra coberta de calcário. Limpou-a com a manga. Havia nela sete cavidades, dispostas em arco, e uma locomotiva desenhada por cima da última.
-
-Reconheceu o símbolo. Estava gravado nas entradas das antigas estações costeiras, construídas antes de a cidade possuir uma rede eléctrica.
-
-— Isto não era um reservatório — murmurou.
-
-Namjoon aproximou-se.
-
-— O quê?
-
-— Era um lugar de passagem. A água entrava e saía pelos sete túneis. Os primeiros engenheiros não construíram a linha para impedir o mar de chegar à cidade. Construíram-na para lhe permitir atravessá-la.
-
-Abriu o mapa antigo e alinhou-o com a placa.
-
-As sete linhas desenhadas no papel não terminavam na baía, como tinha presumido. Prolongavam-se para lá do limite do mapa, em direcção às salinas e aos antigos terrenos de inundação.
-
-Taehyung conhecia aqueles terrenos. Tinha lá crescido uma feira durante a sua infância. Agora havia armazéns, uma avenida e um conjunto de casas que o Conselho anunciava como a nova frente marítima de Guryong.
-
-— Jimin. Quanto tempo temos?
-
-Jimin não respondeu imediatamente. Olhava para a altura da água na parede, onde uma série de números antigos indicava a capacidade máxima das galerias.
-
-A água subia diante dos números.
-
-— Não sei. Mas já passámos a última marca.
-
-Ouviu-se um estalo.
-
-Uma pequena lasca de pedra caiu da abóbada e desapareceu na água.
-
-Hoseok apagou a sua lanterna por um instante. A luz vermelha dos sinais de emergência, reflectida no tecto, permitiu-lhe ver um movimento que até então confundira com a própria sombra.
-
-Uma fissura.
-
-Estendia-se por cima das cabeças dos sete.
-
-— Subimos. Agora.
-
-Ninguém discutiu.
-
-***
-
-À superfície, o cais já não era o mesmo.
-
-A água tinha emergido pelas juntas das pedras e descido a rua da estação em direcção ao mercado. Os comerciantes tentavam erguer as bancas sobre caixotes. Um peixeiro observava a água chegar aos tornozelos com a expressão de um homem que, pela primeira vez na vida, considerava os seus produtos demasiado próximos do habitat natural.
-
-Jin atravessou a plataforma a correr.
-
-— Afastem as malas da borda! Não deixem as crianças descer para a rua!
-
-Uma mulher segurava dois bilhetes e discutia com um funcionário. Tinha de atravessar a baía para abrir uma padaria na manhã seguinte. O forno já estava preparado. O empregado esperava por ela.
-
-Atrás da mulher, um rapaz tentava proteger uma gaiola com duas aves, que reagiam ao alvoroço com uma serenidade ofensiva.
-
-— Disseram-nos que o comboio partia às onze — insistiu a mulher.
-
-— E partiria, se alguém tivesse avisado o oceano — respondeu Jin.
-
-Ela não se riu.
-
-Jin parou. Olhou para os bilhetes, para a água e para a bagagem que a mulher arrastava.
-
-— Tem alguém que a possa receber cá esta noite, se for necessário?
-
-A mulher abanou a cabeça.
-
-— Então fique na plataforma de cima. Vou arranjar-lhe comida e um lugar seco. Quando tivermos uma travessia, aviso-a.
-
-Ela hesitou.
-
-— E o meu forno?
-
-— Peça ao empregado para começar sem si. Acredite, como pessoa que gosta de comer, que apoio integralmente a continuidade da padaria.
-
-Desta vez, a mulher sorriu.
-
-Hoseok chegou com uma notícia pior. Os sinais da linha norte tinham passado a verde, embora a linha continuasse completamente submersa.
-
-— O sistema central recebeu ordem de partida.
-
-Namjoon entrou no gabinete. No relógio da parede, o ponteiro dos minutos avançava normalmente. No quadro das partidas, uma sequência de números acabara de surgir.
-
-**17h20. Linha norte. Serviço expresso. Embarque autorizado.**
-
-O relógio das marés, sobre a mesa, continuava imóvel.
-
-Chamou a central.
-
-— A linha norte está debaixo de água.
-
-A voz do supervisor respondeu que o sistema de controlo previa a sua libertação dentro de doze minutos.
-
-— Com base em quê?
-
-— Na programação da comporta.
-
-Namjoon olhou pela janela. Uma placa com o nome da estação desprendeu-se de um poste e flutuou junto à bilheteira exterior.
-
-— A comporta não está a funcionar como previsto.
-
-— A máquina está a cumprir o programa.
-
-— A cidade é que não.
-
-O supervisor pediu-lhe que aguardasse a validação do Conselho.
-
-Namjoon pousou o telefone, tirou a chave do painel e passou-a a Hoseok.
-
-— Fecha os sinais locais.
-
-Hoseok recebeu-a sem hesitar.
-
-Naquele instante, o som dos sinos da estação anunciou o início do embarque. A multidão moveu-se em direcção às portas. Hoseok correu para o posto de sinalização e fez soar a campainha de interrupção.
-
-As luzes verdes apagaram-se.
-
-As vermelhas acenderam-se.
-
-Ouviu-se uma onda de protestos.
-
-E, pela primeira vez desde que a engrenagem fora instalada, uma partida anunciada pelo relógio foi cancelada por decisão de uma pessoa que conseguia ver o mar.
-
-***
-
-Jungkook estava junto à locomotiva do serviço expresso.
-
-O comboio era novo, rápido e brilhante. A sua cabine fora desenhada para que o maquinista pudesse conduzir com os olhos quase sempre postos num painel de instruções.
-
-A bordo, havia um aviso que prometia viagens pontuais, independentemente das condições marítimas.
-
-Tinha sido Jungkook a conduzir o primeiro serviço experimental, meses antes. Lembrava-se da admiração dos passageiros quando atravessaram a baía exactamente à hora anunciada.
-
-Lembrava-se também de Taehyung, sentado na extremidade do cais, a observar a espuma que se acumulava junto aos pilares.
-
-Na altura, Jungkook perguntara-lhe porque não vinha celebrar.
-
-Taehyung respondera que a maré não devia estar ali àquela hora.
-
-Jungkook achara que era apenas uma das coisas estranhas que Taehyung dizia.
-
-Agora, observando o mesmo cais, viu uma coluna de espuma sair por entre duas pedras do muro.
-
-— Fui eu que conduzi aquele primeiro comboio — disse, quando o inspector se aproximou.
-
-Taehyung encolheu os ombros.
-
-— Conduziste um comboio. Não construíste a máquina que está por baixo da cidade.
-
-— Mas achei que era boa ideia.
-
-— Eu também achei que a feira antiga tinha espaço suficiente para uma roda gigante. Depois caí dela.
-
-Jungkook olhou para ele.
-
-— Caíste de uma roda gigante?
-
-— Da parte de baixo. Tinha seis anos. A história é menos impressionante do que parece.
-
-O maquinista soltou uma gargalhada, apesar de tudo.
-
-Taehyung apontou para o mar.
-
-— Se quiseres ajudar, deixa de discutir com o rapaz que eras há seis meses. Tenho um problema com o homem que és hoje.
-
-Mostrou-lhe uma zona da água onde emergia, por breves instantes, o topo de um poste antigo.
-
-— Vês aquilo?
-
-— O sinal da primeira linha.
-
-— O meu avô dizia que, quando essa linha desaparecia, o mar procurava outro caminho. A estação tinha sido construída para o ajudar a encontrá-lo.
-
-Jungkook observou a coluna de espuma.
-
-— Então talvez ainda possamos utilizar a estação.
-
-Taehyung sorriu.
-
-— Era isso que eu esperava que dissesses.
-
-***
-
-Reuniram-se na antiga sala dos mapas, onde ainda existia uma maquete da rede ferroviária original. Namjoon retirou a tampa de vidro. Jimin trouxe uma jarra de água e despejou lentamente o seu conteúdo na pequena baía de cerâmica.
-
-A água percorreu os canais até encontrar seis pequenas paredes de barro.
-
-— Estas são as comportas que foram seladas.
-
-Taehyung retirou uma delas.
-
-A água escorreu para uma depressão situada fora da cidade.
-
-— As antigas salinas — explicou.
-
-Retirou outra. O nível desceu mais um pouco.
-
-Yoongi examinou a última passagem. Havia uma pequena peça metálica encaixada no modelo da linha principal. Empurrou-a. A parede de barro levantou-se.
-
-— É um contrapeso.
-
-Abriu uma das gavetas da mesa. Dentro estavam desenhos de máquinas que já ninguém utilizava. Encontrou um desenho semelhante à peça da maquete, acompanhado por uma locomotiva e sete números.
-
-Namjoon leu as indicações.
-
-Os antigos engenheiros tinham concebido um sistema de abertura que dependia da própria circulação ferroviária. Em situações de maré excepcional, as comportas secundárias eram libertadas numa determinada sequência. A passagem de uma máquina pesada sobre a linha principal permitia abrir a última passagem e devolver à baía a água acumulada.
-
-Não era necessário dominar a maré.
-
-Era necessário oferecer-lhe espaço.
-
-Jimin percorreu o mapa com os dedos.
-
-— Se abrirmos as secundárias todas ao mesmo tempo, a corrente atravessa o bairro baixo. Se abrirmos apenas uma, concentra-se pressão sobre essa saída. Precisamos de as abrir pela ordem das alturas do terreno.
-
-— E se uma estiver bloqueada? — perguntou Hoseok.
-
-— A água procura a seguinte. Mesmo que essa seguinte ainda esteja fechada.
-
-Jin olhou para o pequeno modelo de uma casa, ao lado de um dos canais.
-
-— Então teremos de garantir que não há ninguém no caminho.
-
-Namjoon ficou a contemplar a maquete. A cidade em miniatura parecia tão simples: pequenas casas, pequenas árvores, pequenas pontes.
-
-Lá fora, havia pessoas.
-
-Era muito mais fácil tomar decisões quando as casas cabiam na palma de uma mão.
-
-Havia uma forma de libertar a pressão: abrir manualmente as seis comportas secundárias e colocar um comboio vazio sobre a linha principal, usando o seu peso para accionar a sétima.
-
-O problema era que a linha principal estava submersa.
-
-Jungkook conhecia uma locomotiva antiga, construída quando as máquinas ainda tinham capacidade de atravessar troços inundados. Estava no depósito, sem licença de circulação.
-
-— Funciona?
-
-— Mais ou menos.
-
-— Isso é uma unidade de medida? — perguntou Jin.
-
-O depósito das máquinas antigas ficava na margem interior do porto, ligado à estação por uma linha de serviço que quase ninguém utilizava.
-
-Chegaram lá Jungkook, Yoongi e Taehyung, num pequeno veículo ferroviário que Hoseok lhes autorizou a conduzir até à zona seca. Namjoon permaneceu na estação com Jimin; Jin ocupava-se dos passageiros.
-
-O guarda do depósito, um homem chamado Seongpil, tinha recebido ordem para não libertar material sem licença de circulação.
-
-— A máquina está retirada do serviço há nove anos.
-
-Jungkook conhecia-o desde o seu primeiro dia de trabalho.
-
-— Foste tu que me ensinaste a conduzi-la.
-
-— E foi por isso que sobrevivi a nove anos de reforma da máquina.
-
-— Ainda funciona?
-
-Seongpil olhou para a enorme porta do depósito.
-
-— Funciona melhor do que muitos dos homens que a reformaram.
-
-Retirou do bolso um molho de chaves.
-
-A locomotiva chamava-se Garça. Tinha perdido parte da pintura, possuía um farol maior do que o necessário e exibia, na lateral, uma figura branca quase apagada. Ao contrário dos comboios modernos, fora construída para atravessar a zona intermareal, onde a água nem sempre abandonava os carris por completo.
-
-Jungkook subiu à cabine.
-
-A primeira coisa que fez foi passar a mão pelo volante. Tinha aprendido naquela máquina a ouvir o ritmo das rodas, a sentir a inclinação da linha e a perceber, pela resistência do movimento, quando o caminho começava a tornar-se difícil.
-
-Nas locomotivas novas, grande parte dessas informações chegava-lhe sob a forma de luzes num painel.
-
-— Posso levá-la.
-
-Seongpil subiu atrás dele.
-
-— Atravessar uma poça não é o mesmo que atravessar uma baía cheia.
-
-— Sei.
-
-— E a Garça tem nove anos de imobilidade nas rodas.
-
-Yoongi examinava o conjunto da locomotiva com Seongpil. Pediu ao homem que confirmasse o estado das máquinas e dos sistemas de segurança. Taehyung abriu o mapa da linha antiga sobre o banco do maquinista.
-
-Encontrou uma marca junto ao sétimo túnel.
-
-— O sinal de cobre.
-
-Jungkook conhecia-o. Estava enterrado junto à linha, a meio caminho entre a estação e o antigo cais.
-
-— Quando a máquina chegar aqui, o contrapeso actua — explicou Taehyung. — Mas a linha tem uma curva antes desse ponto.
-
-Jungkook examinou o desenho.
-
-— Uma curva que o sistema novo retirou dos mapas.
-
-— A linha ainda existe. Vi-a no Inverno passado, durante uma maré particularmente baixa.
-
-— Não vou conseguir ver os carris.
-
-Taehyung tirou um lápis do bolso.
-
-Marcou três pontos no mapa.
-
-Um poste, a extremidade de um quebra-mar e uma torre de pedra que outrora sustentara o sino da estação.
-
-— Vês estes.
-
-Jungkook ficou a olhar para os pontos.
-
-— Se o nevoeiro baixar?
-
-— O sino continua lá.
-
-Yoongi levantou os olhos.
-
-— Funciona?
-
-Taehyung sorriu.
-
-— Eu não disse que ainda tinha corda.
-
-Seongpil resmungou qualquer coisa sobre a geração que lhe tinham entregue para ensinar. Depois começou a preparar a Garça para a inspecção.
-
-A máquina acordou lentamente.
-
-O primeiro som foi pouco promissor. O segundo também.
-
-Jungkook olhou para Yoongi.
-
-Yoongi olhou para Seongpil.
-
-Seongpil deu uma pancada no painel com a palma da mão.
-
-Ao terceiro som, a locomotiva encontrou um ritmo regular.
-
-Jungkook sorriu de tal maneira que o velho guarda acabou por sorrir também.
-
-— Se me trouxeres esta máquina de volta sem um arranhão, fico zangado.
-
-— Porquê?
-
-— Porque significa que não fizeste nada de útil com ela.
-
-***
-
-Enquanto a Garça era preparada, Jimin descobriu que o plano tinha uma falha.
-
-As seis saídas secundárias comunicavam com zonas de terreno que, desde a construção da estação, tinham sido modificadas. A terceira abria para um espaço que já não era uma salina. Era um pátio onde uma família mantinha uma oficina de cerâmica.
-
-A quinta atravessava o mercado.
-
-A sexta terminava perto de uma escola.
-
-A água teria de passar por ali.
-
-Namjoon encontrou-o sobre a maquete, rodeado de mapas de épocas diferentes.
-
-— Diz-me o que precisas.
-
-— De conseguir fazer o Conselho voltar atrás quarenta anos.
-
-— Não temos esse equipamento.
-
-Jimin apontou para as seis passagens.
-
-— Se seguirmos o mapa antigo sem verificar o que existe hoje, salvamos a estação e inundamos metade do bairro.
-
-Namjoon olhou para as linhas.
-
-— Então verificamos.
-
-Jimin chamou os responsáveis pelos bairros através do posto de comunicações da estação. Pediu informações sobre os canais, as ruas e as zonas mais elevadas. Jin enviou mensageiros para as duas saídas mais próximas. Hoseok enviou os sinais de aviso para os pequenos postos de serviço.
-
-Pouco depois, um rapaz entrou na sala dos mapas com um cesto de pão vazio debaixo do braço.
-
-Vinha da oficina de cerâmica. A sua mãe recebera o aviso e mandara-o entregar uma chave.
-
-— Disse que podem abrir a passagem por baixo do pátio. Está tapada com tábuas, mas ainda existe.
-
-Jimin ajoelhou-se diante do mapa.
-
-— Consegues mostrar-me onde?
-
-O rapaz colocou o dedo num ponto que o mapa moderno representava como uma parede.
-
-— Aqui. O meu avô guardava os barcos por baixo da oficina.
-
-Aquilo mudava tudo. A antiga saída continuava a ter acesso a um canal lateral, desde que o pátio fosse desocupado.
-
-Jimin acrescentou a informação.
-
-A quinta saída também podia ser utilizada, se as bancas fossem retiradas do caminho. A sexta conduzia a um terreno aberto por detrás da escola. A directora confirmou que o edifício estava vazio e que tinha enviado os guardas para fechar a estrada de acesso.
-
-O mapa foi-se transformando.
-
-Os habitantes de Guryong conheciam ruas que o Conselho deixara de desenhar, atalhos que os engenheiros tinham esquecido e passagens que as crianças utilizavam para regressar a casa.
-
-Jimin percebeu que não estava a reconstruir o mapa de Taehyung.
-
-Estava a construir um mapa novo com a ajuda de pessoas que viviam dentro dele.
-
-Quando as seis saídas ficaram confirmadas, anotou a sequência no canto do papel.
-
-A água voltou a bater contra os degraus inferiores da estação.
-
-Desta vez, sabia para onde a mandar.
-
-Voltaram à superfície. Hoseok coordenou os sinais, Jimin calculou o intervalo entre as aberturas, Taehyung guiou os restantes pelos acessos antigos. Yoongi improvisou uma ligação entre o mecanismo e o freio da locomotiva. Jin evacuou as plataformas e distribuiu as últimas rações.
-
-Tudo estava preparado, excepto a possibilidade de o plano falhar.
-
-Hoseok reuniu os funcionários disponíveis e distribuiu lanternas, bandeiras e os cartões onde Jimin escrevera a sequência das aberturas. Em cada uma das seis estações secundárias ficaria uma pequena equipa. Ninguém desceria às galerias inundadas. As antigas alavancas tinham acessos exteriores, construídos precisamente para que os operadores pudessem utilizá-las durante uma emergência.
-
-Taehyung foi com a primeira equipa, à procura da abertura escondida por detrás de uma parede de madeira. Jimin instalou-se no posto central, de onde conseguia observar a altura da água em três dos canais.
-
-Jin preparou o último barco de serviço da estação.
-
-— Para quem não conseguir subir pelas escadas — explicou.
-
-Tinha encontrado, no armazém, vários coletes de flutuação. Mandou distribuir os suficientes pelos funcionários destacados para os cais e guardou os restantes junto ao barco.
-
-Foi então que a mulher da padaria apareceu novamente. Trazia um saco.
-
-— Consegui falar com o meu empregado. Vai abrir amanhã sem mim.
-
-Retirou do saco meia dúzia de pães.
-
-— Isto é para os rapazes que estão a trabalhar.
-
-Jin recebeu-os.
-
-— Não terá fome?
-
-— Já me deu uma ração.
-
-— Aquilo não é comida. É uma ameaça em embalagem de alumínio.
-
-A mulher riu-se.
-
-Jin distribuiu os pães pelos funcionários que se encontravam mais próximos e reservou dois para os que estavam no cais. Depois voltou a observar a água.
-
-O nível subira o suficiente para esconder a escada por onde tinham descido naquela manhã.
-
-Jungkook trouxe a Garça até à plataforma superior. A locomotiva parecia estranha junto aos novos comboios: uma máquina de outra época, com a pintura gasta e os bancos de madeira que ninguém se dera ao trabalho de substituir.
-
-Hoseok entrou na cabine.
-
-— Vais ver os nossos sinais da torre. Se não vires a bandeira verde, não avances.
-
-Jungkook assentiu.
-
-— Mesmo que aches que consegues chegar.
-
-Outro aceno.
-
-— Mesmo que eu esteja a olhar para ti e pareça estar a pedir-te para avançar.
-
-— Hyung.
-
-— O quê?
-
-— Sei o que significa uma bandeira vermelha.
-
-Hoseok ficou a observá-lo.
-
-— Também eu. Às vezes é difícil lembrar-me de que a devo levantar.
-
-Jungkook sorriu.
-
-Yoongi entrou atrás dele, entregou-lhe o dispositivo que preparara e explicou que a sua função era permitir ao sistema antigo reconhecer a presença da locomotiva quando esta atingisse a marca. A abertura continuaria a depender do próprio mecanismo original. Não era possível substituir, à distância, o peso que os engenheiros tinham previsto.
-
-— E tu? — perguntou Jungkook.
-
-— Vou estar na torre com Hoseok.
-
-— Não vens?
-
-Yoongi olhou para a cabine.
-
-— É um comboio vazio.
-
-— Eu não conto?
-
-— És o maquinista.
-
-Jungkook abriu a boca para responder. Mudou de ideias.
-
-Yoongi ia sair quando reparou no pequeno espelho preso à janela da cabine. Estava partido numa das extremidades.
-
-Retirou do bolso um pano e limpou-o.
-
-— Conduz como quando aprendeste. Não como quando te ensinaram que era impossível estares atrasado.
-
-Jungkook passou a mão pelo volante.
-
-— Está bem.
-
-Yoongi desceu.
-
-***
-
-Pouco antes da partida, chegou à estação o representante do Conselho, acompanhado por dois homens de uniforme.
-
-Chamava-se Han e tinha sido um dos responsáveis pelo projecto que prometia tornar as marés independentes dos horários.
-
-Não parecia um homem particularmente satisfeito com o resultado.
-
-— O meu gabinete está inundado — disse a Namjoon.
-
-— O mercado também.
-
-— Precisamos de energia para reabrir a comporta principal.
-
-— A abertura principal depende do contrapeso. Já tentaram accionar a máquina?
-
-Han confirmou. O sistema devolvia a indicação de que a operação tinha sido concluída, embora a comporta não se movesse.
-
-Yoongi, chamado ao gabinete, colocou a lâmina de cobre que encontrara no relógio sobre a mesa.
-
-— A máquina está a dizer-vos aquilo que lhe ordenaram que dissesse.
-
-Han olhou para a peça.
-
-— Foi concebida para corrigir variações pequenas.
-
-Jimin estendeu o mapa novo.
-
-— Durante meses, as variações pequenas foram acumuladas.
-
-Han passou alguns segundos a observar as zonas assinaladas a vermelho.
-
-— Quando o reservatório foi construído, não havia casas nestes terrenos.
-
-Taehyung, que acabara de regressar da primeira passagem, aproximou-se.
-
-— O reservatório não foi construído. Foi criado quando fecharam os túneis.
-
-Namjoon explicou o plano.
-
-Han ouviu em silêncio. Quando chegaram à parte da locomotiva, abanou a cabeça.
-
-— Essa linha está interdita.
-
-— Sei.
-
-— Se perdermos a máquina, não existe outra.
-
-— Se perdermos a estação, também não.
-
-O representante apontou para o bairro novo.
-
-— Não podem abrir as seis passagens. Há propriedades privadas.
-
-Jin, que tinha entrado para buscar uma lista de passageiros, pousou-a diante dele.
-
-— As propriedades privadas estão cheias de água pública.
-
-Han não respondeu.
-
-Namjoon mostrou-lhe as confirmações dos responsáveis pelos bairros. As pessoas tinham retirado os bens que conseguiam transportar, afastado os veículos e libertado as passagens antigas. Faltava uma ordem: permitir a operação ferroviária de emergência.
-
-— Posso pedir uma votação extraordinária — disse Han.
-
-Jimin olhou pela janela.
-
-Um sino de aviso começou a tocar no bairro baixo.
-
-— Quanto tempo demora?
-
-Han não respondeu.
-
-Namjoon pegou no papel de autorização. Escreveu o nome da Garça, o percurso, a finalidade da travessia e os nomes dos responsáveis pelos postos de sinalização.
-
-Han ficou a olhar para ele.
-
-— Se o fizer sem aprovação, a responsabilidade será sua.
-
-Namjoon acrescentou a data.
-
-— Já é minha.
-
-O representante saiu para falar com o Conselho.
-
-Jin recolheu a lista dos passageiros. Antes de sair, pousou um dos pães sobre a mesa de Namjoon.
-
-— Come.
-
-— Não tenho fome.
-
-— Não perguntei.
-
-Namjoon assinou a autorização.
-
-O Conselho telefonou.
-
-— Está proibido de alterar o horário oficial.
-
-— Não vou alterar o horário. Vou alterar o estado do mar.
-
-Desligou.
-
-A locomotiva entrou na água ao anoitecer.
-
-O céu tinha adquirido a cor do cobre envelhecido. As chaminés dos armazéns desapareciam na névoa e, onde deveria existir uma linha férrea, havia apenas uma superfície irregular de água.
-
-Jungkook fez a Garça avançar até ao primeiro poste. A máquina entrou lentamente na baía, levantando uma pequena onda de cada lado.
-
-Na torre da estação, Hoseok segurava a bandeira verde. Yoongi observava a água junto ao quebra-mar. Jimin tinha os olhos postos no relógio de marés e no mapa das seis aberturas.
-
-A primeira comporta estava pronta.
-
-Taehyung encontrava-se junto dela, acompanhado por dois antigos funcionários da linha. A passagem tinha sido descoberta atrás da parede de madeira, onde alguém guardava ferramentas de jardim.
-
-Hoseok enviou o sinal.
-
-A alavanca moveu-se.
-
-Da outra extremidade da rua veio o som de água a correr sobre pedras.
-
-Jimin registou a mudança do nível.
-
-— Primeira aberta.
-
-A segunda respondeu pouco depois.
-
-Durante alguns segundos, pareceu que tudo funcionaria exactamente como no modelo de cerâmica.
-
-Então a luz da terceira estação piscou duas vezes.
-
-Vermelho.
-
-A comporta não abria.
-
-***
-
-Na oficina de cerâmica, a mãe do rapaz que levara a chave a Jimin observava os funcionários tentarem libertar o acesso exterior. A madeira que cobria a antiga passagem fora reforçada, ao longo dos anos, por sucessivas reparações. Uma das travessas tinha cedido e ficara presa sobre a alavanca.
-
-O responsável da equipa enviou novo sinal.
-
-Jimin viu-o da torre.
-
-— Temos de esperar.
-
-Hoseok levantou a bandeira vermelha.
-
-Lá longe, Jungkook viu a mudança de cor. A linha ainda estava diante dele. A Garça mantinha-se estável. Podia continuar até ao poste seguinte.
-
-Mas não o fez.
-
-Parou na zona de espera assinalada no mapa.
-
-A água bateu-lhe contra a cabine.
-
-O vento fez estremecer o vidro.
-
-Jungkook olhou para a marca de cobre, invisível sob a superfície, e calculou a distância que o separava dela. Se avançasse, talvez conseguisse libertar a última comporta antes de a terceira abrir.
-
-Talvez.
-
-Era a mesma palavra com que o Conselho tinha enchido os canais.
-
-Manteve a máquina parada.
-
-Taehyung correu para a oficina. Reconheceu, por baixo das tábuas, o antigo sistema de protecção do canal. Não era necessário desfazer a parede inteira; a estrutura tinha sido construída com uma abertura de manutenção pelo lado seco.
-
-A dona da oficina mostrou-lhe o pequeno pátio onde o pai guardava as ferramentas. Um dos funcionários encontrou o acesso. A equipa retirou a madeira presa e confirmou que a área de descarga estava livre.
-
-Ao abrir a comporta, a água saiu pelo canal antigo.
-
-Passou por baixo do chão da oficina, onde durante décadas ninguém a vira correr.
-
-O rapaz da oficina de cerâmica, que observava de uma varanda, começou a aplaudir.
-
-Taehyung ergueu a lanterna.
-
-Na torre, Jimin respirou fundo.
-
-— Terceira aberta.
-
-A bandeira voltou a verde.
-
-Jungkook avançou.
-
-***
-
-A quarta comporta abriu sem incidentes.
-
-A quinta encontrou um obstáculo diferente. Uma banca do mercado tinha sido arrastada pela corrente e ficara encostada à entrada do canal. Os funcionários do bairro não conseguiam aproximar-se pela rua inundada.
-
-Jin, que se encontrava no barco de serviço, recebeu a informação do posto de sinalização. Levou o barco pelo canal de acesso que os guardas tinham confirmado como navegável. A equipa do mercado, já em terra firme, conseguiu afastar a banca da passagem com o equipamento que utilizava para transportar as suas mercadorias.
-
-O caminho ficou livre.
-
-O peixeiro da estação, que entretanto se encontrava com os restantes comerciantes na rua superior, reconheceu a banca.
-
-— É minha!
-
-Jin apontou para o canal.
-
-— Então hoje fez mais pelo sistema ferroviário do que o Conselho.
-
-O peixeiro exigiu que lhe devolvessem a banca quando tudo terminasse.
-
-— Se a encontrar inteira, prometo-lhe.
-
-Quando Jin enviou o sinal de confirmação, o quinto túnel começou a esvaziar-se.
-
-Na escola, a equipa da sexta comporta aguardava o sinal de Jimin. O terreno por onde a água deveria passar estava desocupado. Os guardas tinham afastado a última carroça da estrada.
-
-A cidade estava finalmente pronta para a água.
-
-Faltava que a Garça chegasse à marca. Jungkook avançou devagar, de olhos fixos nos sinais de Hoseok. A carruagem traseira começou a flutuar.
-
-Jungkook sentiu a alteração no comportamento da máquina antes de a conseguir ver. A composição tornara-se estranhamente leve atrás dele e o movimento das rodas perdera a regularidade.
-
-A Garça continuava sobre os carris.
-
-O farol, porém, iluminava apenas água e névoa.
-
-Na torre, Yoongi percebeu que a corrente começara a desviar a espuma para o lado errado da locomotiva.
-
-— A curva.
-
-Hoseok moveu a lanterna de sinalização até à janela lateral, para que Jungkook pudesse reconhecer a posição do sinal.
-
-Não obteve resposta.
-
-Taehyung chegou à torre, encharcado até aos joelhos.
-
-— Ele não vê o quebra-mar.
-
-Olhou para o antigo posto do sino, junto à plataforma de cima.
-
-O sino permanecia no lugar, embora ninguém o utilizasse há anos.
-
-— Podemos dar-lhe a posição.
-
-Hoseok acompanhou-o até ao posto. O mecanismo manual ainda estava intacto. Taehyung explicou que o sino tinha sido usado para marcar a aproximação à curva antes de existirem sinais eléctricos naquela linha.
-
-Hoseok conhecia os intervalos dos antigos sinais sonoros. Taehyung conhecia a linha.
-
-Os dois fizeram soar o aviso.
-
-Na cabine, Jungkook levantou a cabeça.
-
-Reconheceu o som.
-
-Seongpil tinha-o obrigado a aprender os sinais antigos durante os primeiros meses de formação, para o caso de a electricidade falhar num dos troços costeiros. Jungkook reclamara que nunca precisaria de os utilizar.
-
-Naquela noite, enviou mentalmente um pedido de desculpa ao velho guarda.
-
-Distinguiu a torre através da névoa. Percebeu onde estava a curva e ajustou a marcha às indicações.
-
-Yoongi chamou-o pelo rádio.
-
-— Estás a chegar ao ponto onde a linha muda de inclinação. Ainda vês a torre?
-
-— Vejo.
-
-— Mantém-na à esquerda.
-
-Jimin recebeu o sinal da última equipa.
-
-A sexta estava pronta.
-
-A água atingira uma das marcas superiores dos canais. A pressão começava a baixar no reservatório, mas a descarga ainda não tinha capacidade suficiente.
-
-Jimin deu a ordem final de abertura.
-
-A sexta comporta moveu-se.
-
-A água atravessou os terrenos atrás da escola, desceu para uma antiga zona de salinas e encontrou o primeiro caminho desimpedido até à baía exterior.
-
-De uma varanda, a directora da escola viu a corrente afastar-se do edifício. Enviou o sinal combinado aos guardas.
-
-Jin observou o nível baixar junto ao barco.
-
-Na estação, os passageiros deixaram de discutir sobre os bilhetes. Aproximaram-se das janelas.
-
-Namjoon estava entre eles.
-
-Não conseguia ver Jungkook.
-
-Conseguia ver a luz distante da Garça, intermitente entre a névoa.
-
-Pela primeira vez naquele dia, não tinha mais uma ordem para dar.
-
-A sua parte do trabalho estava feita.
-
-Agora precisava de confiar no trabalho dos outros. Yoongi pediu-lhe que não travasse até à marca de cobre.
-
-As seis comportas abriram sucessivamente.
-
-Quando a máquina atingiu a sétima, ouviu-se um estrondo por baixo da cidade. O mar recuou. As águas dos canais regressaram à baía, arrastando areia, algas e décadas de pequenas decisões que ninguém quisera questionar.
-
-A locomotiva parou no meio da linha.
-
-Na torre ninguém comemorou.
-
-A água recuava, mas Jungkook não respondia pelo rádio.
-
-Hoseok chamou-o uma vez.
-
-Outra.
-
-Yoongi inclinou-se sobre o aparelho.
-
-— Jungkook-ah.
-
-Nada.
-
-O farol da Garça desaparecera atrás de uma onda de espuma. A linha emergia por partes, primeiro junto aos postes mais altos, depois ao longo das plataformas antigas.
-
-Jin já tinha visto a mudança na corrente. Aproximou-se pelo canal de serviço, mantendo o barco na zona assinalada por Jimin.
-
-Taehyung conseguiu distinguir a silhueta da locomotiva.
-
-— Está direita.
-
-Jimin olhou para o nível da água.
-
-— E a passagem está a esvaziar. A linha não demora a descobrir.
-
-Hoseok tornou a chamar.
-
-Desta vez, ouviu-se um ruído.
-
-— Hyung?
-
-Os cinco homens que se encontravam na estação ficaram imóveis.
-
-— Estás bem? — perguntou Namjoon.
-
-— Estou. O rádio caiu. E acho que a porta encravou.
-
-Yoongi fechou os olhos por um instante.
-
-— Usa a escotilha.
-
-— Já ia usar.
-
-— Então usa.
-
-Jin surgiu pelo lado do antigo cais, onde o barco podia aproximar-se em segurança. Jungkook apareceu sobre a cabine, de cabelo colado à testa, a segurar a lanterna com uma mão.
-
-A primeira coisa que fez foi levantar a outra.
+O homem passou pela janela da cozinha de Jungkook.
 
 Acenou.
 
-Hoseok largou a bandeira.
+Jungkook acenou de volta.
 
-Jimin sentou-se no degrau da torre.
+Depois pegou no comunicador.
 
-Taehyung encostou a testa ao vidro.
+— Hyung, acho que a gravidade mudou de ideias.
 
-Yoongi olhou para Namjoon.
+Do outro lado, Namjoon demorou alguns segundos a responder.
 
-— Temos de ir buscá-lo antes que ele decida voltar com a máquina.
+— Em que sentido?
 
-No rádio, ouviu-se a voz de Jungkook.
+Jungkook olhou para a piscina, agora instalada no décimo terceiro andar de um prédio que não tinha décimo terceiro andar.
 
-— Hyung, achas que ainda consigo conduzi-la até à estação?
+— Literalmente.
 
-Namjoon retirou o aparelho da mão de Hoseok.
+***
+
+Guryong não possuía céu.
+
+Possuía algo que os primeiros colonos tinham decidido chamar céu por falta de uma palavra melhor. Uma atmosfera líquida, transparente junto à superfície das cidades e azul-escura a grandes distâncias, estendia-se por milhares de quilómetros entre a crosta de Nerea e o espaço exterior.
+
+A pressão, a composição e as propriedades daquela substância não correspondiam às de nenhum oceano terrestre. Continha água, mas também um complexo meio de transporte de gases e organismos microscópicos introduzidos durante os primeiros séculos de terraformação. Os habitantes respiravam através de pulmões adaptados e de uma fina película biológica que revestia as vias respiratórias.
+
+Podiam falar, ouvir, dormir e nadar naquela atmosfera.
+
+Dentro das cidades, as bolhas de terraformação estabilizavam a pressão, a temperatura e a orientação gravitacional. Havia bairros secos, onde as pessoas cozinhavam, liam livros de papel e cultivavam plantas terrestres; havia bairros inteiramente líquidos, onde as ruas tinham profundidade e os jardins cresciam em todas as direcções.
+
+As fronteiras entre uns e outros pareciam membranas de sabão, mas eram mantidas por campos artificiais. Uma pessoa podia atravessá-las sem fechar a porta, desde que aceitasse a mudança de resistência do ar e a desagradável sensação de ter entrado numa sopa à temperatura ambiente.
+
+Guryong era a maior das cidades-bolha do hemisfério norte.
+
+Vista do exterior, parecia uma pérola atravessada por veios de luz. No seu interior, sete torres estabilizadoras definiam sete direcções de referência. Os edifícios obedeciam a uma delas. Os habitantes aprendiam desde crianças que o chão era uma convenção e que, antes de atravessarem determinadas fronteiras, deviam verificar onde ficava o lado de baixo.
+
+Uma vez por ano, a população celebrava a Estação das Marés, o período em que as correntes profundas se aproximavam das cidades e enchiam a atmosfera de criaturas luminosas.
+
+Naquela manhã, porém, não era suposto a estação começar.
+
+Muito menos ao contrário.
+
+***
+
+Jin estava a tentar salvar um almoço.
+
+A sua cozinha ocupava uma plataforma suspensa no interior da Estação Sete, o observatório que monitorizava as correntes atmosféricas e mantinha a bolha de Guryong em comunicação com as restantes cidades.
+
+Quando Jungkook chegou, encontrou-o deitado de lado, a segurar uma frigideira contra a bancada com uma mão e uma omelete com a outra.
+
+— Não toques em nada.
+
+— A gravidade está avariada.
+
+— Eu reparei.
+
+Uma pequena esfera de óleo flutuava entre os dois.
+
+Jungkook tentou apanhá-la.
+
+— Disse para não tocares em nada!
+
+A esfera dividiu-se em quatro.
+
+Jin fechou os olhos.
+
+— Se sobrevivermos a isto, nunca mais te deixo entrar numa cozinha.
+
+Hoseok surgiu na abertura da porta, preso por um cabo de segurança ao corredor.
+
+— Toda a gente à sala central. Namjoon convocou uma reunião.
+
+— E o almoço?
+
+— Jin-hyung.
+
+— Está bem. Mas vamos resolver o fim do mundo de estômago vazio.
+
+Yoongi já estava na sala central, diante de uma projecção do campo magnético de Nerea. Jimin encontrava-se ao lado dele, a comparar duas cartas de correntes que pareciam representar planetas diferentes.
+
+Taehyung estava encostado à janela.
+
+Lá fora, um cardume de criaturas transparentes nadava em espiral, formando uma figura semelhante a um olho.
+
+— Estão a mudar de direcção — disse.
+
+Yoongi não levantou os olhos.
+
+— Tudo está a mudar de direcção.
+
+— Não. Elas mudaram primeiro.
+
+Namjoon entrou com um conjunto de registos.
+
+O rosto dele não era particularmente tranquilizador.
+
+— As estações do hemisfério sul deixaram de responder há vinte minutos. Três torres de Guryong estão a indicar norte magnético em direcções incompatíveis.
+
+Jimin ampliou as cartas.
+
+— A corrente equatorial está a regressar à origem. Nunca registámos uma alteração desta dimensão.
+
+Jungkook aproximou-se da projecção.
+
+— Então o planeta virou-se?
+
+— Não — respondeu Yoongi. — O campo magnético está a inverter a polaridade. As máquinas que mantêm as bolhas foram concebidas para se alinharem com ele. O problema é que começaram a inverter-se a ritmos diferentes.
+
+Jin olhou para o tecto.
+
+— Isso explica a omelete?
+
+— Explica quase tudo.
+
+— A minha omelete não é quase tudo.
+
+Uma luz âmbar acendeu-se sobre a mesa.
+
+Namjoon abriu o aviso.
+
+**TEMPESTADE MAGNETOATMOSFÉRICA. NÍVEL NÃO CLASSIFICADO.**
+
+Depois apareceu uma segunda linha.
+
+**DISCREPÂNCIA DE TOPOLOGIA LOCAL.**
+
+Hoseok aproximou-se.
+
+— O que significa?
+
+Yoongi olhou finalmente para a janela.
+
+Do outro lado, uma torre que deveria estar a quatro quilómetros de distância ocupava praticamente toda a paisagem.
+
+O seu topo apontava para o centro da cidade.
+
+— Significa que o problema já não é apenas a gravidade.
+
+***
+
+A primeira dobra surgiu junto ao mercado.
+
+Um homem saiu de uma padaria e entrou na mesma padaria pelo tecto. Uma praça fechou-se sobre si própria, unindo duas fachadas que até então se encontravam em extremidades opostas. A avenida dos jardins ficou suspensa sobre um bairro residencial como uma enorme faixa de pedra e vegetação.
+
+As pessoas nadavam através dos espaços abertos, tentando perceber quais os edifícios que ainda ocupavam as posições habituais.
+
+Guryong estava a dobrar-se.
+
+As sete torres não se limitavam a criar campos de gravidade local. Utilizavam uma tecnologia de curvatura espacial para manter o enorme volume habitável dentro de uma bolha relativamente pequena. Durante séculos, a sobreposição dos campos permanecera estável. Agora, as alterações magnéticas induziam movimentos incompatíveis nas fronteiras artificiais.
+
+O interior de uma rua podia passar a ocupar o mesmo espaço que o exterior de outra.
+
+Uma casa podia ficar a uma distância de três metros e, ao mesmo tempo, a vários quilómetros da sua própria entrada.
+
+A estação recebeu imagens de um bairro onde o chão e o tecto se tinham tornado duas versões da mesma superfície. Uma família via os seus vizinhos do outro lado da janela, mas sempre que tentava atravessar o corredor regressava à própria sala.
+
+Namjoon activou o protocolo de emergência.
+
+— Precisamos de desligar a curvatura das torres antes que as dobras atinjam as zonas habitadas.
+
+Jimin fez uma simulação.
+
+A bolha contraiu-se no ecrã.
+
+Depois desapareceu.
+
+Ninguém falou.
+
+A pressão exterior de Nerea era tolerável nos percursos de natação situados junto à cidade. Nas correntes profundas, porém, a atmosfera tornava-se mais densa, e a temperatura, a composição química e a pressão ultrapassavam aquilo que a população civil conseguia suportar.
+
+Sem as torres, Guryong perderia a estrutura que mantinha os bairros ligados entre si. Os volumes habitáveis dispersar-se-iam pelas correntes.
+
+— Não podemos desligá-las — disse Jimin.
+
+Yoongi introduziu uma segunda sequência.
+
+— Podemos fazê-las acompanhar a inversão. Mas temos de sincronizar as sete com o campo novo.
+
+— A partir daqui?
+
+Yoongi mostrou-lhe o estado das comunicações.
+
+Seis torres estavam isoladas.
+
+A sétima respondia com informações provenientes de uma localização impossível.
+
+Taehyung afastou-se da janela.
+
+— Então vamos ter com elas.
+
+Hoseok abriu um mapa.
+
+No mesmo instante, o mapa virou-se do avesso.
+
+Jin suspirou.
+
+— Nem sequer conseguimos decidir onde estamos.
+
+***
+
+O Conselho propôs a evacuação da estação.
+
+Havia uma cápsula de emergência ligada directamente à bolha exterior. A tripulação podia utilizá-la para chegar a uma das plataformas de salvamento que aguardavam fora da cidade.
+
+Namjoon perguntou quantos habitantes podiam ser retirados.
+
+A resposta foi seiscentos.
+
+Guryong tinha oitenta e quatro mil.
+
+— Isso é uma evacuação da estação, não da cidade.
+
+O responsável do Conselho explicou que as estações de observação continham pessoal indispensável à recuperação posterior.
+
+— A recuperação de quê? — perguntou Jin.
+
+A comunicação ficou silenciosa.
+
+Jimin observou o mapa. A cidade já não tinha uma periferia contínua. As zonas habitadas surgiam como ilhas dentro de uma esfera irregular.
+
+— Se conseguirmos ligar as torres, talvez possamos abrir corredores de evacuação mesmo que não consigamos salvar toda a bolha.
+
+Namjoon olhou para os seis.
+
+Não precisava de lhes perguntar se queriam ficar.
+
+Precisava de descobrir como poderiam fazê-lo sem transformar a decisão num gesto inútil.
+
+— Vamos precisar de entrar no núcleo de sincronização.
+
+Yoongi abriu o desenho da estação.
+
+O núcleo situava-se no centro geométrico da bolha, num ponto acessível apenas quando os sete campos gravitacionais partilhavam uma referência comum.
+
+Naquelas condições, não havia uma direcção que conduzisse até lá.
+
+Jungkook estudou o desenho.
+
+— E se nadarmos para o centro?
+
+— De qual das sete versões do centro? — perguntou Yoongi.
+
+— A verdadeira.
+
+— Excelente. Encontra-a.
+
+Jungkook olhou para Taehyung.
+
+Taehyung ainda observava as criaturas junto à janela.
+
+— Talvez já tenham encontrado.
+
+***
+
+Os peixes-de-luz não tinham olhos.
+
+Deslocavam-se por meio de um órgão sensível às diferenças magnéticas do planeta. Durante as marés, viajavam entre as cidades e as regiões profundas sem depender das torres ou da tecnologia humana.
+
+Taehyung estudava aquelas criaturas havia anos. Tinha passado tantas horas a observá-las que Jin costumava perguntar-lhe se pretendia apresentar a candidatura a membro honorário de um cardume.
+
+Agora, os peixes nadavam contra todas as correntes previstas nos mapas de Jimin.
+
+Passavam junto às dobras sem serem devolvidos ao ponto de partida.
+
+— Não seguem o campo das torres — disse Taehyung. — Seguem o planeta.
+
+Jimin sobrepôs o percurso de um cardume ao mapa.
+
+A linha atravessou três regiões consideradas inacessíveis.
+
+— Podem sentir a direcção do campo real.
+
+Yoongi começou a recolher os sinais emitidos pelos organismos.
+
+Cada vez que um peixe mudava de posição, produzia uma pequena alteração electromagnética. O conjunto criava uma sequência irregular, que se repetia sempre que as criaturas atravessavam uma fronteira espacial.
+
+Hoseok ouviu a reprodução dos sinais convertidos em som.
+
+— Põe outra vez.
+
+Yoongi obedeceu.
+
+Hoseok marcou quatro tempos com os dedos.
+
+— Não é regular. Mas tem um padrão.
+
+Pediu que reduzisse a velocidade da reprodução.
+
+No momento em que os peixes atravessavam a dobra, a sequência sofria uma pausa. Depois retomava o ritmo numa direcção diferente.
+
+— É uma janela — disse Hoseok.
+
+Jimin confirmou a hipótese na projecção. As fronteiras não permaneciam inteiramente fechadas. Abriam durante pequenos intervalos, sempre que os campos artificiais e o campo de Nerea coincidiam.
+
+Era possível passar.
+
+O problema era que as janelas não apareciam sempre no mesmo lugar.
+
+Teriam de seguir os peixes, reconhecer a abertura e atravessá-la no instante certo.
+
+Jin pegou na última caixa de alimentos que conseguira salvar.
+
+— Portanto, vamos nadar atrás de peixes que não têm olhos, numa cidade que está a fazer origami consigo própria.
+
+— Basicamente — respondeu Namjoon.
+
+— Magnífico.
+
+***
+
+A saída da Estação Sete abriu-se para um jardim vertical.
+
+Durante anos, aquele jardim fora uma zona de cultivo de algas luminosas, suspensa acima da praça central. Agora, a entrada situava-se ao nível das copas das árvores.
+
+Jungkook atravessou primeiro.
+
+A atmosfera líquida envolveu-o como uma segunda pele. O som tornou-se mais profundo, as luzes distantes fragmentaram-se em feixes de cor e o corpo perdeu parte do peso.
+
+Jimin entrou atrás dele, seguido de Taehyung.
+
+Hoseok verificou os sete comunicadores.
+
+Yoongi levava o dispositivo que reproduzia os sinais dos peixes-de-luz. Namjoon transportava o módulo de sincronização. Jin carregava o material de emergência e as provisões.
+
+— Ainda podemos voltar? — perguntou Jin.
+
+A porta da estação desapareceu atrás de uma sebe.
+
+— Não — respondeu Yoongi.
+
+— Pergunta retórica.
+
+Nadaram.
+
+O jardim estendia-se diante deles como uma floresta invertida. As raízes apontavam para a cidade, as folhas cresciam em direcção a uma falsa superfície e pequenas criaturas transparentes atravessavam os ramos.
+
+Taehyung encontrou o cardume junto a uma fonte.
+
+Os peixes avançaram em conjunto.
+
+Hoseok esperou pelo sinal.
+
+— Três. Dois. Um. Agora.
+
+Atravessaram uma camada de luz.
+
+Durante um instante, Jungkook sentiu que o corpo se dividia em duas direcções. Viu Jimin à sua frente e, simultaneamente, acima dele. A cidade rodou sem que nenhum edifício se movesse.
+
+Depois apareceu uma rua.
+
+Estavam junto ao mercado.
+
+A menos de cem metros, uma criança agarrava-se a uma estátua enquanto a plataforma onde se encontrava começava a afastar-se do edifício mais próximo.
+
+Jungkook mudou de direcção.
+
+— Vou buscá-la.
+
+Hoseok tentou responder, mas o comunicador produziu apenas um estalido.
+
+Jungkook alcançou a estátua. Estendeu a mão à criança.
+
+Ela agarrou-se-lhe.
+
+O mercado dobrou-se.
+
+A plataforma desapareceu.
+
+Jimin viu Jungkook passar por baixo de uma varanda e sair do outro lado da mesma varanda, sem se aproximar do grupo.
+
+— Está preso num ciclo.
+
+Taehyung procurou os peixes.
+
+Tinham-se dividido em dois cardumes. Um continuava para a torre. O outro atravessava a praça dobrada.
+
+— Por aqui.
+
+Hoseok percebeu que a abertura seguinte duraria menos tempo do que a anterior.
+
+Fez sinal a Jimin.
+
+Os dois nadaram até à fronteira e mantiveram-se junto dela, aguardando a passagem de Jungkook.
+
+Na primeira volta, ele não os viu.
+
+Na segunda, Jimin conseguiu tocar-lhe no braço, mas a dobra fechou antes de o puxar.
+
+Na terceira, Hoseok marcou o instante exacto.
+
+Jimin agarrou a criança. Hoseok segurou Jungkook. Taehyung puxou-os para o lado onde o cardume acabara de desaparecer.
+
+Saíram do ciclo.
+
+Jungkook respirou fundo.
+
+A criança olhou para ele.
+
+— Sabes nadar muito bem.
+
+Jin aproximou-se.
+
+— Sabe. O problema é que ainda não aprendeu quando deve parar.
+
+Jungkook não respondeu.
+
+A criança chamava-se Ara. Vivia num dos edifícios junto ao mercado e tinha perdido o contacto com o pai quando as ruas começaram a mudar.
+
+Namjoon procurou o sinal dos comunicadores civis.
+
+Encontrou dezenas de pedidos de ajuda.
+
+A torre estava do outro lado da praça.
+
+Tinham de escolher entre atravessar a próxima abertura ou permanecer junto das pessoas que precisavam deles.
+
+Jimin apontou para um edifício cuja geometria se mantinha relativamente estável.
+
+— Podemos reunir as pessoas ali. A torre um fica suficientemente perto para manter o espaço ligado quando a sincronizarmos.
+
+Namjoon concordou.
+
+Durante os minutos seguintes, os sete fizeram percursos curtos entre as fachadas. Encontraram pessoas escondidas em lojas, duas famílias presas num elevador que se abrira para uma parede e um vendedor de fruta que insistia em não abandonar o seu carrinho.
+
+Jin acabou por convencer o homem a entregar a fruta aos refugiados.
+
+— É uma oportunidade de publicidade — explicou.
+
+O homem entregou-lhe uma maçã.
+
+— Esta é para si.
+
+Jin guardou-a com a solenidade de quem recebera uma condecoração.
+
+Hoseok indicou à população um percurso que permanecia aberto durante cada passagem do cardume.
+
+Jimin localizou o pai de Ara entre os refugiados.
+
+Quando a criança se lançou nos braços dele, Jungkook afastou-se um pouco.
+
+Namjoon colocou-lhe a mão no ombro.
+
+— Na próxima vez, avisa-nos antes de mudares de direcção.
+
+Jungkook assentiu.
+
+— Não te vou pedir que deixes de ajudar. Só quero conseguir ajudar-te também.
+
+***
+
+A primeira torre parecia intacta.
+
+Por dentro, porém, estava organizada de cabeça para baixo. Os corredores estendiam-se em direcção ao ponto onde deveria ficar o núcleo e terminavam em portas que davam para as próprias salas de onde tinham partido.
+
+Yoongi encontrou o painel de sincronização numa parede que tinha começado a transformar-se em chão.
+
+Ligou o dispositivo.
+
+No mapa, a primeira torre voltou a adquirir uma referência estável.
+
+Uma parte da praça deixou de se dobrar.
+
+Jimin recebeu confirmação do abrigo.
+
+As pessoas estavam seguras.
+
+— Uma — disse Jungkook.
+
+A segunda torre ficava no extremo oposto da cidade.
+
+Ou ficava, antes da tempestade.
+
+Taehyung apontou para uma janela.
+
+Do outro lado do vidro, a torre estava tão próxima que parecia possível tocar-lhe.
+
+Nadaram até lá.
+
+O vidro, contudo, era uma fronteira entre dois espaços. Jungkook tentou passar e apareceu atrás do próprio grupo.
+
+Tentou novamente.
+
+Regressou ao mesmo lugar.
+
+— Não se atravessa por força — disse Yoongi.
+
+Hoseok escutou o sinal.
+
+— A janela vai abrir.
+
+Esperaram.
+
+A torre aproximou-se mais alguns centímetros.
+
+A imagem estremeceu.
+
+Hoseok contou.
+
+Atravessaram.
+
+***
+
+Na segunda torre, encontraram a engenheira Mira, uma das responsáveis pelo sistema de curvatura espacial.
+
+Estava suspensa junto ao painel, presa por um arnês, a tentar impedir que a torre voltasse a alinhar-se com o campo antigo.
+
+Quando viu os sete, começou a rir.
+
+— Pensei que eram alucinações.
+
+— Ainda não excluímos essa hipótese — respondeu Jin.
+
+Mira mostrou-lhes o problema.
+
+A inversão magnética tinha atingido uma frequência que os estabilizadores não conseguiam acompanhar. Cada tentativa de corrigir uma torre aumentava a tensão nas restantes. Quando todas estivessem novamente alinhadas, a bolha deveria recuperar a forma.
+
+Mas havia uma condição.
+
+A sincronização tinha de ser concluída no núcleo.
+
+Se não conseguissem chegar lá, as torres começariam a perder a referência uma após outra.
+
+— Quanto tempo? — perguntou Namjoon.
+
+Mira olhou para o painel.
+
+— Talvez uma hora.
+
+O painel apagou-se.
+
+— Talvez menos.
+
+Yoongi instalou o módulo de referência.
+
+A segunda torre estabilizou.
+
+Mira ofereceu-se para ficar e manter o alinhamento local.
+
+Jimin verificou os sinais das outras regiões.
+
+A terceira torre situava-se no interior de uma dobra que continha três bairros diferentes.
+
+A quarta estava fora da bolha.
+
+A quinta emitia sinais provenientes de vários pontos ao mesmo tempo.
+
+A sexta desaparecera dos mapas.
+
+A sétima continuava a responder.
+
+Mas a resposta vinha agora do fundo da atmosfera.
+
+Jin olhou para Namjoon.
+
+— Podemos fingir que não ouvimos a parte da quarta?
+
+***
+
+A terceira torre encontrava-se num bairro conhecido como a Biblioteca.
+
+Não era uma biblioteca propriamente dita. Era um conjunto de jardins, escolas e edifícios de investigação organizados em torno de uma enorme sala esférica onde os habitantes de Guryong conservavam arquivos físicos e digitais.
+
+Agora, a esfera estava dobrada sobre si própria.
+
+Uma das suas metades continha a outra.
+
+Namjoon atravessou a entrada e encontrou uma versão da sala onde nunca tinha estado. As estantes prolongavam-se em direcções impossíveis. Uma escada começava no chão, subia pela parede e terminava junto aos seus pés.
+
+No centro da esfera, viu seis figuras.
+
+Eram os restantes membros.
+
+Mas havia algo errado.
+
+Jin estava a segurar o braço de Jungkook. Jimin tinha uma ferida na testa. Hoseok falava com Yoongi. Taehyung observava o tecto.
+
+Namjoon aproximou-se.
+
+O seu comunicador registou seis sinais.
+
+Depois doze.
+
+Virou-se.
+
+Os seis que o tinham acompanhado continuavam atrás dele.
+
+Jungkook abriu a boca.
+
+— Somos nós?
+
+Yoongi observou as figuras.
+
+— São ecos espaciais. Registos de uma configuração possível da dobra.
+
+Jimin olhou para a sua versão ferida.
+
+A figura levou a mão à testa.
+
+Depois desapareceu.
+
+Taehyung aproximou-se de outra abertura.
+
+Do lado de lá, viu uma versão da cidade completamente intacta. A piscina municipal estava no lugar. Os edifícios obedeciam à gravidade habitual. As pessoas caminhavam pelas ruas como se nada tivesse acontecido.
+
+Jin espreitou.
+
+— Podemos ficar com essa?
+
+Yoongi abanou a cabeça.
+
+— Não é uma segunda cidade. É uma imagem de uma configuração do campo que deixou de existir.
+
+Taehyung manteve-se diante dela.
+
+No reflexo, os sete estavam sentados na cozinha da estação. Jin servia o almoço. Hoseok ria. Jungkook tentava roubar alguma coisa do prato de Jimin.
+
+Era uma cena perfeitamente normal.
+
+Por isso mesmo, difícil de abandonar.
+
+— Tae — chamou Hoseok.
+
+Taehyung afastou-se.
+
+A imagem desfez-se.
+
+Jimin encontrou o padrão dos peixes numa das passagens. Namjoon percebeu que os ecos não eram inúteis. Mostravam a forma que a cidade assumira em cada fase da inversão.
+
+Podiam utilizá-los para reconstruir o percurso até à torre.
+
+Começaram a atravessar as imagens pela ordem em que os acontecimentos tinham ocorrido.
+
+Primeiro, a piscina no ar.
+
+Depois, o mercado.
+
+Depois, a sala central.
+
+Finalmente, a torre três apareceu no centro da biblioteca.
+
+Yoongi ligou o módulo.
+
+Os ecos apagaram-se.
+
+A esfera recuperou a sua forma.
+
+Pela primeira vez desde o início da tempestade, a cidade parecia ligeiramente maior no mapa.
+
+***
+
+A quarta torre estava suspensa no exterior da bolha.
+
+Entre ela e os sete estendia-se uma fronteira de pressão que ninguém deveria atravessar sem equipamento apropriado.
+
+A engenheira Mira conseguiu abrir remotamente um compartimento de exploração junto à biblioteca. Dentro, encontraram sete fatos de navegação profunda, reservas de gases e pequenos propulsores.
+
+Jin examinou o tamanho do capacete.
+
+— Espero que tenham considerado a existência de pessoas bonitas com cabeças grandes.
+
+Hoseok verificou os fechos dos fatos.
+
+— Consideraram pessoas que querem regressar vivas. Experimenta.
+
+O exterior de Guryong era silencioso.
+
+As luzes da cidade brilhavam por detrás deles, deformadas pela curvatura da bolha. À frente, o oceano atmosférico descia para uma região onde o azul se tornava negro.
+
+A tempestade não parecia uma tempestade terrestre.
+
+Não havia nuvens nem chuva. Havia filamentos de luz que percorriam a atmosfera líquida como raízes eléctricas. Grandes volumes de água e gases deslocavam-se em direcções opostas. Por vezes, uma corrente ascendente encontrava uma descendente e ambas se enrolavam, formando estruturas semelhantes a galáxias.
+
+Entre elas nadavam criaturas do tamanho de edifícios.
+
+Jungkook esqueceu-se de falar.
+
+Taehyung também.
+
+Uma criatura translúcida passou por baixo deles. Tinha centenas de pequenas luzes no interior do corpo, que se acendiam uma após outra.
+
+Jimin acompanhou o movimento com os olhos.
+
+— Parece uma cidade.
+
+— Talvez também esteja a procurar uma — respondeu Taehyung.
+
+O cardume que seguiam desapareceu numa corrente lateral.
+
+Hoseok pediu que se aproximassem.
+
+Estavam a avançar devagar demais.
+
+A corrente arrastava-os para longe da torre.
+
+Jungkook aumentou a potência do propulsor.
+
+Ganhou alguns metros.
+
+Depois perdeu-os.
+
+Tentou outra vez.
+
+O resultado foi o mesmo.
+
+Yoongi chamou-o.
+
+— Desliga.
+
+— Estamos a afastar-nos.
+
+— Estás a gastar energia para ficar no mesmo sítio.
+
+Jungkook olhou para a torre.
+
+— Então fazemos o quê?
+
+Jimin observou a corrente.
+
+Havia uma faixa mais lenta junto à fronteira entre dois fluxos. Não conduzia directamente à torre. Descrevia uma curva enorme em redor dela.
+
+— Seguimos aquela.
+
+Jungkook calculou a distância.
+
+— É três vezes mais longe.
+
+— Mas está a levar-nos na direcção certa.
+
+Hoseok marcou o novo percurso.
+
+Nadaram de lado em relação à corrente. Durante vários minutos, a torre pareceu afastar-se. Depois o fluxo mudou e começou a transportá-los em arco.
+
+Jungkook deixou de lutar contra a água.
+
+A velocidade aumentou.
+
+Chegaram à torre quase sem utilizar os propulsores.
+
+Yoongi fixou o quarto módulo.
+
+Uma linha de luz atravessou a bolha.
+
+Guryong recuperou parte da sua orientação.
+
+Jin olhou para o percurso que acabavam de fazer.
+
+— Gostava de apresentar uma queixa formal contra a pessoa que inventou as distâncias em linha recta.
+
+***
+
+Quando regressaram à bolha, a quinta torre estava a desfazer-se em várias imagens.
+
+Não eram ecos como os da Biblioteca.
+
+Cada imagem tinha massa.
+
+As diferentes secções do edifício ocupavam posições incompatíveis, unidas por estreitas regiões de espaço instável. Uma escada conduzia a um corredor que se encontrava dentro de outro corredor. Um elevador abria para o interior de uma praça que estava suspensa junto ao tecto da torre.
+
+Jimin detectou um sinal.
+
+Havia trabalhadores presos na zona de controlo.
+
+O campo estava a separar os espaços que os rodeavam.
+
+Namjoon pediu a Hoseok que calculasse as janelas de passagem. Yoongi tentou estabelecer comunicação com a sala.
+
+Recebeu uma voz.
+
+— Estamos a ver-vos pela janela.
+
+Olhou em redor.
+
+Não havia janela nenhuma.
+
+Taehyung encontrou-a.
+
+Estava no fundo de uma pequena fonte ornamental.
+
+Mergulhou.
+
+A água da fonte conduzia a uma sala imensa, suspensa sobre a cidade.
+
+Doze pessoas estavam reunidas junto ao painel.
+
+Entre elas, uma mulher segurava um recipiente transparente com uma pequena planta.
+
+— Não podemos atravessar todos de uma vez — disse Jimin.
+
+A janela abria e fechava com intervalos cada vez menores.
+
+Hoseok dividiu o grupo em pares.
+
+Jungkook levou os primeiros dois. Jin recebeu-os do outro lado. Jimin acompanhou uma pessoa que tinha dificuldade em nadar. Taehyung voltou para procurar os restantes.
+
+Yoongi permaneceu junto ao painel, tentando impedir que as janelas se fechassem antes do último percurso.
+
+A mulher da planta foi a última a sair.
+
+Entregou o recipiente a Jin.
+
+— É a última amostra desta espécie.
+
+Jin segurou-o contra o peito.
+
+— Então vem connosco.
+
+A abertura diminuiu.
+
+Hoseok contou.
+
+Taehyung atravessou.
+
+Jimin atravessou.
+
+Yoongi ligou o módulo.
+
+A sala começou a rodar.
+
+Jungkook estendeu o braço.
+
+Agarrou Yoongi pela mão e puxou-o através da fronteira.
+
+A fonte desapareceu.
+
+A quinta torre estabilizou.
+
+Jin examinou o recipiente.
+
+A planta tinha uma pequena folha nova.
+
+— Ao menos alguém está a gostar da viagem.
+
+***
+
+A sexta torre não existia.
+
+Pelo menos, não no espaço que a cidade reconhecia.
+
+Os seus sinais vinham de uma região onde todas as cartas mostravam uma superfície vazia.
+
+Yoongi comparou as frequências dos módulos instalados.
+
+Encontrou uma discrepância.
+
+A torre seis estava a utilizar a referência de uma fase anterior da tempestade. Continuava ligada ao campo magnético que existira antes de a inversão começar.
+
+Não tinha desaparecido.
+
+Estava deslocada para uma camada espacial que se separara da configuração actual da cidade.
+
+Para a alcançar, precisavam de passar por uma dobra sem abertura visível.
+
+Taehyung procurou os peixes.
+
+Nenhum seguia naquela direcção.
+
+Jimin verificou os níveis de energia.
+
+Os comunicadores estavam a perder potência. Os propulsores tinham reservas limitadas. A temperatura dos fatos começava a cair.
+
+Namjoon olhou para a linha vazia do mapa.
+
+— Temos de encontrar outra entrada.
+
+Passaram dez minutos a procurar.
+
+Depois vinte.
+
+Encontraram três passagens falsas.
+
+A primeira devolveu-os à quinta torre. A segunda levou-os à entrada da biblioteca. A terceira abriu durante um instante para uma zona de pressão tão intensa que tiveram de recuar imediatamente.
+
+A tempestade aproximava-se.
+
+Jungkook bateu com a mão numa parede translúcida.
+
+— Não conseguimos avançar!
+
+Ninguém o contrariou.
+
+Era a primeira vez que pareciam verdadeiramente não ter solução.
+
+Hoseok sentou-se junto a uma plataforma, exausto. Jimin aproximou-se dele. Jin distribuiu as últimas provisões. Namjoon examinava o mapa em silêncio.
+
+Taehyung olhava para o recipiente com a planta.
+
+Uma pequena bolha de gás tinha-se desprendido da folha.
+
+Subiu.
+
+Mas, antes de atingir o topo do recipiente, mudou de direcção.
+
+Taehyung aproximou o rosto.
+
+— Yoongi.
+
+O outro olhou.
+
+A bolha de gás deslocava-se na direcção da região vazia.
+
+Jimin verificou a composição do meio circundante.
+
+Os campos magnéticos afectavam as referências das máquinas, mas não apagavam as diferenças de densidade e pressão entre as camadas da atmosfera.
+
+Havia uma corrente a atravessar a fronteira.
+
+Era demasiado lenta para ser detectada pelos instrumentos nas condições habituais.
+
+A planta tinha-a tornado visível.
+
+Taehyung abriu cuidadosamente a tampa do recipiente junto à superfície da água. Uma segunda bolha desprendeu-se da folha.
+
+Seguiu a primeira.
+
+Jungkook levantou-se.
+
+— Temos uma direcção.
+
+Hoseok voltou a ouvir os sinais.
+
+Não havia peixes naquela camada.
+
+Mas a corrente apresentava pequenas oscilações.
+
+Yoongi ajustou o aparelho para as captar.
+
+O som era baixo, irregular, quase inaudível.
+
+Hoseok marcou o tempo.
+
+— Agora.
+
+Atravessaram a fronteira.
+
+A sexta torre apareceu.
+
+Não tinha luzes.
+
+Estava vazia.
+
+No interior, as máquinas continuavam a trabalhar para uma cidade que já não existia.
+
+Yoongi ligou o módulo.
+
+A torre resistiu.
+
+O sinal desapareceu.
+
+Ligou-o novamente.
+
+Nada.
+
+Jungkook aproximou-se.
+
+— Está estragado?
 
 — Não.
 
-— Mas a linha está quase...
+— Então porque não funciona?
 
-— Não.
+Yoongi olhou para o painel.
 
-Ouviu-se um suspiro do outro lado.
+— Porque a torre está a receber duas referências. A nossa e a antiga. Considera a nossa errada.
 
-Jin chamou-o do barco.
+Namjoon examinou o esquema.
 
-Jungkook avançou pela plataforma da máquina e aguardou que a equipa de apoio o ajudasse a sair.
+A torre tinha sido concebida para rejeitar qualquer sinal que contradissesse o estado que considerava normal. A protecção, criada para evitar alterações perigosas, impedia agora a própria recuperação.
 
-A cidade continuava de pé.
+Yoongi desligou o módulo.
 
-A Garça também.
+Em vez de lhe fornecer imediatamente a referência nova, começou a reproduzir a sequência completa de pequenas mudanças ocorridas desde o início da tempestade.
 
-A dignidade do maquinista, como se verificaria muito em breve, tinha sofrido danos consideravelmente mais graves.
+Jimin introduziu os registos das cinco torres.
 
-Jungkook saiu pela escotilha, encharcado e furioso porque perdera uma bota.
+Hoseok reconheceu a cadência das alterações.
 
-Na manhã seguinte, os sete receberam uma convocatória disciplinar. Foram acusados de interromper o serviço.
+Namjoon reuniu os dados da cidade.
 
-Jin entregou ao Conselho uma lista de passageiros salvos.
+A torre recebeu a primeira mudança.
 
-Jimin apresentou os cálculos.
+Aceitou-a.
 
-Yoongi colocou a lâmina de cobre sobre a mesa.
+Recebeu a segunda.
 
-Taehyung abriu o mapa antigo.
+Aceitou-a.
 
-Hoseok mostrou os registos de sinalização.
+A terceira falhou.
 
-Jungkook apresentou uma bota.
+Yoongi voltou atrás.
 
-Namjoon explicou que a outra permanecia em território marítimo.
+Corrigiram a sequência.
 
-O Conselho retirou as acusações, mas não pediu desculpa. Limitou-se a emitir uma declaração na qual agradecia aos funcionários a execução bem-sucedida de um procedimento de emergência que, até à véspera, lhes fora expressamente proibido executar.
+Tentaram outra vez.
 
-— Ao menos pouparam papel — comentou Yoongi. — Podiam ter escrito duas mentiras em folhas separadas.
+A terceira passou.
 
-A estação retomou o funcionamento ao fim de três dias. Sobre a entrada, em vez do relógio oficial, passou a existir uma tábua de marés.
+A quarta demorou.
 
-E, por baixo dela, uma inscrição:
+A quinta chegou depois de um intervalo tão longo que Jungkook se preparou para voltar a desligar o aparelho.
 
-«O comboio parte quando a maré permitir.»
+Yoongi ergueu uma mão.
 
-Na primeira manhã, a maré atrasou-se quarenta minutos.
+Esperaram.
 
-Um comerciante dirigiu-se à bilheteira, exigindo que o comboio partisse à hora impressa no seu bilhete.
+O painel acendeu-se.
 
-— Tenho uma reunião na outra margem.
+A sexta torre reconheceu a nova polaridade.
 
-— A linha ainda está coberta — explicou Hoseok.
+Jungkook soltou o ar.
 
-— Comprei o bilhete. Não comprei uma previsão meteorológica.
+— Conseguimos.
 
-Namjoon compreendia a irritação. Quarenta minutos podiam significar uma reunião perdida, um salário descontado ou uma consulta adiada. Seria fácil pedir paciência a quem tinha de suportar as consequências da espera.
+Yoongi guardou o dispositivo.
 
-Chamou Jin e pediu-lhe que organizasse um barco para os passageiros que não pudessem adiar a travessia. O comerciante acabou por embarcar nele, ainda a resmungar. Uma mulher que precisava de chegar ao hospital partiu no mesmo barco.
+— Ainda falta uma.
 
-Ao fim dos quarenta minutos, a água descobriu os carris.
+***
 
-O comboio saiu.
+A sétima torre tinha afundado para o interior da tempestade.
 
-Nessa tarde, Jungkook encontrou Namjoon a corrigir os horários.
+Quando se aproximaram, perceberam que o núcleo de sincronização já não se encontrava dentro da estrutura.
 
-— Então, a partir de agora, esperamos sempre?
+O centro geométrico da cidade tinha sido deslocado para uma região exterior à bolha, onde as sete referências se cruzavam de forma instável.
 
-— Pelo mar, sim. Pelo resto, não necessariamente.
+Parecia um pequeno ponto de luz, suspenso no meio de um enorme remoinho.
 
-— Qual é a diferença?
+À sua volta, a atmosfera dobrava-se em camadas. A cidade aparecia repetida nas superfícies do remoinho: inteira, fragmentada, de cabeça para baixo, vazia, iluminada.
 
-Namjoon apontou para o quadro onde tinham registado a hora prevista da enchente, a disponibilidade dos barcos e os percursos alternativos.
+Namjoon reconheceu a configuração.
 
-— Antes, tentávamos obrigar o mar a adaptar-se aos nossos planos. Agora fazemos planos que têm em conta o mar. Isso dá mais trabalho do que imprimir um horário e exigir que o mundo o cumpra.
+— O núcleo está em todas aquelas direcções.
 
-Jungkook ficou a olhar para o quadro.
+Jimin observou as correntes.
 
-— E se não houver alternativa?
+— E em nenhuma durante tempo suficiente.
 
-— Nesse caso, esperar é uma decisão. Não uma derrota.
+Hoseok tentou identificar o ritmo.
 
-Nas semanas seguintes, a cidade começou a reorganizar-se. Jimin disponibilizou os mapas de corrente aos comerciantes. Taehyung encontrou dois antigos cais que podiam voltar a ser utilizados. Hoseok instalou sinais visíveis a partir das ruas próximas da estação. Jin negociou uma reserva de alimentos para os dias de maior espera. Yoongi construiu um relógio que indicava a margem de incerteza das previsões, em vez de prometer uma precisão que não podia garantir.
+As janelas abriam-se demasiado depressa.
 
-Jungkook aprendeu a chegar cedo sem confundir a sua prontidão com a autorização para partir.
+Yoongi introduziu o sinal das seis torres estabilizadas.
 
-Nem todos ficaram satisfeitos. Houve reclamações, reuniões e propostas para voltar a instalar a engrenagem. Mas, desta vez, quando alguém apresentou os benefícios económicos de controlar as marés, o Conselho teve de incluir nas contas o custo das casas inundadas, das oficinas destruídas e dos salários perdidos durante a emergência.
+O núcleo respondeu com uma sequência incompleta.
 
-A máquina parecera lucrativa apenas porque ninguém tinha contabilizado aquilo que os outros pagavam por ela.
+Precisava da sétima referência.
 
-Meses depois, um rapaz chegou à estação acompanhado pelo pai. Leu a inscrição e perguntou se os comboios eram mandados pelo mar.
+Mas a sétima torre estava a afundar-se.
 
-— Não — respondeu Jungkook, que aguardava junto à locomotiva. — O mar não sabe que existem comboios.
+Jungkook olhou para a luz.
 
-— Então porque é que lhe obedecem?
+— Eu consigo chegar lá.
 
-O maquinista pensou na bota perdida, nos seis homens que tinham trabalhado para o trazer de volta e na água que, naquela noite, chegara quase às janelas.
+Namjoon agarrou-lhe o braço.
 
-— Porque saber conduzir um comboio também significa saber quando não o devemos pôr em movimento.
+— Mesmo que consigas, não vais conseguir manter as sete referências.
 
-O rapaz aceitou a resposta e correu para a plataforma.
+— Então vamos todos.
 
-Jungkook permaneceu junto à inscrição.
+Yoongi examinou a sequência.
 
-Durante muito tempo acreditara que ser competente era conseguir chegar mais longe, mais depressa, apesar de todos os obstáculos. Naquela noite aprendera que algumas barreiras deviam ser ultrapassadas, mas outras existiam por uma razão. E que distinguir umas das outras era uma responsabilidade, sobretudo quando havia pessoas que confiavam nele.
+Havia sete pontos de passagem, cada um associado a uma das torres. Tinham de manter os sinais separados enquanto atravessavam as camadas da tempestade. Se todos seguissem o mesmo percurso, as referências voltariam a sobrepor-se.
 
-O Conselho confundira progresso com domínio. Quisera poupar minutos e quase perdera uma cidade. Os sete tinham interrompido o horário, não por desistirem do destino, mas porque se recusavam a sacrificar quem viajava para lá chegar.
+Teriam de se separar.
 
-Havia uma diferença entre lutar pelo que se queria e exigir que tudo acontecesse quando se queria. A vontade podia construir caminhos, alterar circunstâncias e encontrar alternativas. Não podia, contudo, transformar todos os limites em falhas, nem fazer dos outros o preço da nossa impaciência.
+E continuar a avançar sem se conseguirem ver.
 
-Na estação de Guryong, o relógio continuava a ser útil. Indicava há quanto tempo se esperava. A tábua de marés indicava quando era possível avançar.
+Jin ficou a olhar para o remoinho.
 
-Nenhum dos dois podia substituir o outro.
+— Detesto esta parte.
 
-Ao fim da tarde, a linha sul emergiu lentamente da água. Hoseok levantou a bandeira verde.
+Hoseok começou a distribuir os módulos.
 
-Jungkook entrou na locomotiva. Tinha os passageiros a bordo, a máquina preparada e o caminho livre.
+Cada um transportaria uma referência. Cada um teria de atravessar uma camada diferente e manter o seu sinal activo até ao núcleo.
 
-Só então partiu.
+Yoongi ajustaria a frequência em função das respostas dos outros.
 
-O destino não tinha mudado por ter esperado. E todos chegaram à outra margem.
+Jimin acompanharia as mudanças de corrente.
 
-Era essa a lição que a cidade demorara tanto tempo a aprender: nem todos os atrasos nos afastam de onde queremos chegar. Alguns são precisamente aquilo que nos permite chegar lá, inteiros.
+Taehyung procuraria as fronteiras através das diferenças de luz.
 
-«O comboio parte quando a maré permitir.»
+Jin levaria as reservas de emergência.
+
+Namjoon coordenaria a sequência.
+
+Jungkook, cuja capacidade de natação e adaptação ao movimento era a melhor do grupo, transportaria a referência da torre que ainda estava em deslocação.
+
+Hoseok escutou os sete sinais.
+
+— Não tentem chegar todos ao mesmo tempo. Sigam a vossa abertura. Eu aviso quando precisarmos de sincronizar.
+
+Namjoon olhou para cada um deles.
+
+— Se perderem a direcção, não avancem às cegas. Chamem-nos.
+
+Jungkook assentiu.
+
+Desta vez, não partiu antes dos outros.
+
+***
+
+A primeira camada envolveu Jin.
+
+Viu a cozinha da estação, intacta, com a frigideira sobre a bancada. Durante um instante, o cheiro da comida foi tão real que teve vontade de estender a mão.
+
+Depois reparou que as imagens se repetiam sempre pela mesma ordem.
+
+Não era a cozinha.
+
+Era uma memória da configuração anterior da cidade.
+
+Continuou a nadar.
+
+A segunda camada envolveu Namjoon.
+
+Diante dele, dezenas de mapas mostravam percursos possíveis. Alguns conduziam ao núcleo. Outros terminavam na tempestade. Cada vez que escolhia um, apareciam mais três.
+
+Fechou os mapas.
+
+Escutou a voz de Jimin.
+
+— Segue a corrente mais lenta. Está à tua esquerda.
+
+Obedeceu.
+
+A terceira camada envolveu Taehyung.
+
+Encontrou um cardume de peixes-de-luz suspenso numa região onde o tempo parecia decorrer a uma velocidade diferente. As criaturas moviam-se tão lentamente que quase pareciam estrelas.
+
+Taehyung aproximou-se.
+
+Uma delas virou-se.
+
+A luz que atravessava o seu corpo apontava para uma abertura estreita.
+
+Seguiu-a.
+
+A quarta camada envolveu Jimin.
+
+A corrente empurrou-o para baixo, depois para cima, depois para uma direcção que o seu corpo não conseguia identificar. Perdeu a orientação.
+
+Fechou os olhos.
+
+Sentiu a pressão sobre os ombros e a resistência do movimento.
+
+Em vez de tentar estabelecer onde estava o chão, procurou a direcção em que o corpo conseguia avançar sem ser arrastado para trás.
+
+Encontrou-a.
+
+A quinta camada envolveu Hoseok.
+
+O som dos comunicadores fragmentou-se.
+
+Os sinais dos seis chegavam em momentos diferentes. Alguns pareciam repetir-se antes de terem sido emitidos.
+
+Hoseok deixou de tentar impor uma contagem uniforme.
+
+Começou a responder a cada sinal no momento em que chegava.
+
+Ajustou o ritmo.
+
+A sequência tornou-se legível.
+
+A sexta camada envolveu Yoongi.
+
+O dispositivo começou a reproduzir frequências contraditórias. Cada correcção eliminava um erro e criava outro.
+
+Yoongi retirou os auscultadores durante alguns segundos.
+
+Escutou o som da própria atmosfera.
+
+Entre os ruídos da tempestade havia uma frequência baixa, quase constante, proveniente dos seis módulos.
+
+Não precisava de eliminar todos os sinais diferentes.
+
+Precisava de conservar aquilo que partilhavam.
+
+Voltou a ligar o aparelho.
+
+A sétima camada envolveu Jungkook.
+
+A torre afundava-se diante dele.
+
+Nadou.
+
+A corrente acelerou.
+
+Nadou mais depressa.
+
+A torre afastou-se.
+
+Tentou outra direcção.
+
+Regressou ao ponto de partida.
+
+O comunicador estalou.
+
+— Jungkook-ah.
+
+Era Hoseok.
+
+— Estou aqui.
+
+— Não te consigo ver. Consegues ouvir os outros?
+
+Jungkook fechou os olhos.
+
+Ouviu Jin.
+
+— Tenho comida para quando voltares.
+
+Ouviu Namjoon.
+
+— O teu sinal está estável.
+
+Ouviu Jimin.
+
+— A corrente vai mudar. Espera pela abertura.
+
+Ouviu Taehyung.
+
+— Há luz à tua direita.
+
+Ouviu Yoongi.
+
+— Não precisas de chegar primeiro.
+
+Jungkook olhou para a torre.
+
+Durante toda a viagem, tinha confundido o movimento com o progresso. Sempre que alguma coisa se colocava entre ele e o destino, a sua primeira reacção era aumentar o esforço.
+
+Agora, se continuasse a lutar contra a corrente, esgotaria a energia antes de chegar.
+
+Deixou-se transportar.
+
+A torre passou por cima dele.
+
+A corrente mudou.
+
+Jungkook virou-se.
+
+Nadou.
+
+Desta vez, cada movimento levou-o um pouco mais perto.
+
+Alcançou a estrutura.
+
+Ligou o módulo.
+
+A sétima referência apareceu no aparelho de Yoongi.
+
+— Temos as sete.
+
+Hoseok contou.
+
+— Cinco. Quatro. Três. Dois.
+
+A tempestade atravessou-os.
+
+O sinal de Jin desapareceu.
+
+— Jin-hyung?
+
+Nada.
+
+Namjoon chamou-o.
+
+Jimin procurou a sua posição.
+
+Yoongi viu que o módulo de Jin continuava activo. A comunicação tinha falhado, mas o homem ainda mantinha a referência.
+
+— Continuem.
+
+— Mas...
+
+— Ele está lá.
+
+Jin, isolado na primeira camada, tinha visto a passagem fechar diante de si. O comunicador deixara de responder.
+
+Olhou para o módulo.
+
+A luz continuava acesa.
+
+Não sabia se os outros ainda o ouviam.
+
+Não sabia se a abertura voltaria.
+
+Sabia apenas que, se desligasse o aparelho para tentar regressar, os seis perderiam a referência.
+
+Segurou-o.
+
+A corrente arrastou-o alguns metros.
+
+Voltou à posição.
+
+A corrente mudou novamente.
+
+Jin continuou.
+
+Hoseok retomou a contagem.
+
+A sétima camada abriu-se.
+
+Jungkook atravessou-a.
+
+No centro da tempestade, os sete sinais encontraram-se.
+
+A cidade apareceu à volta deles, não como uma imagem, mas como uma estrutura inteira.
+
+As ruas começaram a separar-se das próprias sombras.
+
+As torres retomaram posições diferentes.
+
+Os bairros voltaram a adquirir profundidade.
+
+As fronteiras da bolha estabilizaram.
+
+Namjoon activou a sincronização.
+
+Durante alguns segundos, nada aconteceu.
+
+Jungkook ouviu a respiração dos outros.
+
+Depois, lentamente, a luz do núcleo mudou de vermelho para branco.
+
+O campo artificial deixou de resistir à inversão.
+
+Acompanhou-a.
+
+Guryong abriu-se como uma flor submersa.
+
+***
+
+A tempestade não terminou.
+
+As correntes continuaram a atravessar a atmosfera. Os filamentos magnéticos continuaram a iluminar a profundidade. Os peixes-de-luz prosseguiram a sua viagem.
+
+Mas a cidade já não se dobrava contra si própria.
+
+As sete referências mantinham a mesma orientação relativa, embora o norte magnético do planeta fosse agora diferente.
+
+A bolha estava a adaptar-se.
+
+Jin reapareceu junto ao núcleo.
+
+Trazia o módulo numa mão e o recipiente com a planta na outra.
+
+— Alguém me pode explicar porque é que a única coisa que consegui salvar da cozinha foi uma maçã?
+
+Jungkook começou a rir.
+
+Jimin abraçou-o.
+
+Hoseok chamou os restantes.
+
+Yoongi verificou o aparelho.
+
+As sete luzes estavam acesas.
+
+Namjoon olhou para a cidade.
+
+Ainda havia bairros danificados. Muitas pessoas precisariam de apoio. As torres exigiriam reparações e o sistema de terraformação teria de ser alterado para reconhecer futuras mudanças.
+
+Não tinham vencido o planeta.
+
+Tinham aprendido a deixar de o enfrentar como um inimigo.
+
+Taehyung observou as criaturas luminosas que passavam por eles.
+
+— Vão continuar a nadar.
+
+Jungkook seguiu-lhes o olhar.
+
+— Nós também.
+
+***
+
+Meses depois, a Estação Sete reabriu.
+
+A cozinha tinha bancadas novas, fixadas de maneira a não perderem o conteúdo durante pequenas alterações gravitacionais. Jin exigira que todos os responsáveis pelo projecto experimentassem cozinhar uma omelete antes de aprovarem o desenho.
+
+A pequena planta recuperada da quinta torre crescia num jardim suspenso junto à janela.
+
+Mira desenvolvera um sistema de alerta que utilizava os sinais dos peixes-de-luz como uma referência independente.
+
+Jimin actualizava as cartas das correntes diariamente. Taehyung continuava a passar horas junto à janela. Hoseok ensinava os novos exploradores a reconhecer as janelas das dobras. Yoongi trabalhava numa versão dos estabilizadores que não exigia que o planeta permanecesse exactamente como fora no passado.
+
+Namjoon tinha recusado chamar ao novo sistema «controlo das marés».
+
+Preferia «adaptação».
+
+Jungkook acompanhava um grupo de jovens nadadores nos jardins exteriores. Entre eles estava Ara, a criança que encontrara no mercado.
+
+Ela queria atravessar uma região onde duas correntes se encontravam.
+
+Tentou nadar directamente.
+
+A água devolveu-a ao ponto de partida.
+
+Tentou novamente.
+
+O resultado foi igual.
+
+— Não consigo — disse.
+
+Jungkook aproximou-se.
+
+— Ainda não.
+
+Mostrou-lhe uma zona onde a corrente descrevia uma curva.
+
+Ara olhou para o percurso.
+
+— Mas é mais longe.
+
+— É.
+
+— E demoramos mais?
+
+— Talvez.
+
+— Então não é o caminho mais rápido.
+
+Jungkook sorriu.
+
+— É o caminho que nos leva lá.
+
+Esperou que a corrente mudasse.
+
+Ara observou-o.
+
+Desta vez, não tentou vencê-la.
+
+Avançaram juntos, num arco largo, enquanto as luzes da cidade brilhavam ao fundo.
+
+Na estação, os seis aguardavam o regresso deles.
+
+Jin tinha preparado o jantar.
+
+Namjoon lia junto à janela. Hoseok marcava o ritmo de uma música ainda incompleta. Jimin observava os pequenos nadadores. Yoongi ajustava os últimos segundos da gravação dos sinais atmosféricos. Taehyung desenhava sete figuras minúsculas dentro de uma pérola azul.
+
+Lá fora, a maré começou a inverter-se.
+
+Desta vez, ninguém teve medo.
+
+A corrente podia mudar. O caminho podia desaparecer. Podia ser necessário recuar, descansar, procurar outra abertura ou aceitar a mão de alguém.
+
+Perseverar não significava avançar sempre na mesma direcção.
+
+Significava não confundir uma mudança de percurso com o abandono do destino.
+
+Ara chegou à plataforma.
+
+Jungkook saiu da água atrás dela.
+
+Jin abriu a porta.
+
+— Despachem-se. A comida arrefece.
+
+A pequena nadadora virou-se uma última vez para o oceano.
+
+— Amanhã posso ir mais longe?
+
+Jungkook olhou para a corrente.
+
+— Amanhã tentamos.
+
+E, do outro lado da bolha, o oceano continuou a mover-se.
