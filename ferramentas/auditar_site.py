@@ -11,7 +11,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://perola7ventos.github.io/perola7ventos/"
+BASE = "https://perola7ventos.github.io/"
 HOST = urlsplit(BASE).hostname
 PREFIX = urlsplit(BASE).path
 ROUTES = [
