@@ -8,7 +8,7 @@
 
 ---
 
-Jin encontrou o último mandu dentro da caixa.
+Jin encontrou o último mandu dentro da caixa: um pequeno pastel coreano de massa fina, recheado de carne e legumes.
 
 Não era particularmente grande, nem tinha uma forma excepcional. Era, contudo, o único sobrevivente de um jantar que começara com quarenta e dois.
 
