@@ -26,13 +26,13 @@ Documento de trabalho. Não constitui texto final nem autorização de publicaç
 
 12. **O mapa das coisas que se ouvem** — As reportagens dos sete convergem num projecto sonoro colectivo. (Texto escrito)
 
-13. **O patrocinador e a cláusula** — Uma proposta de financiamento exige a alteração da identidade do programa. (Por escrever)
+13. **O patrocinador e a cláusula** — Uma proposta de financiamento exige a alteração da identidade do programa. (Texto escrito)
 
-14. **Uma estação contra outra** — A concorrência provoca um conflito editorial; os dois grupos conhecem-se fora do concurso. (Por escrever)
+14. **Uma estação contra outra** — A concorrência provoca um conflito editorial; os dois grupos conhecem-se fora do concurso. (Texto escrito)
 
-15. **A noite dos auscultadores** — Yoongi e Namjoon conduzem a emissão nocturna enquanto as outras equipas preparam o festival. (Por escrever)
+15. **A noite dos auscultadores** — Yoongi e Namjoon conduzem a emissão nocturna enquanto as outras equipas preparam o festival. (Texto escrito)
 
-16. **O festival impossível** — As condições meteorológicas obrigam a abandonar o formato previsto sem cancelar a participação do bairro. (Por escrever)
+16. **O festival impossível** — As condições meteorológicas obrigam a abandonar o formato previsto sem cancelar a participação do bairro. (Texto escrito)
 
 17. **Sete microfones, nenhum protagonista** — Cada membro prepara uma parte do novo programa e a equipa reúne os convidados. (Por escrever)
 
