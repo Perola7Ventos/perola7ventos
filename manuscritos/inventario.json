@@ -199,17 +199,19 @@
       "published_source_blob_sha": "829db70fca159b80ba7c7c2e276decd823b5fa51"
     },
     {
-      "title": "Uma Mesa para Seis",
+      "title": "Uma Mesa para Três",
       "category": "fanfics",
-      "path": "one-shots/fanfics/uma-mesa-para-seis.md",
+      "path": "one-shots/fanfics/uma-mesa-para-tres.md",
       "status": "pending_author_review",
-      "words": 6091,
-      "revision": 1,
+      "words": 4878,
+      "revision": 2,
       "batch": "003",
       "replaces_rejected_title": "A Estrada de Regresso",
       "rejected_source_blob_sha": "7ea54b7b599ca92b368b6e30c8342904ad853b8c",
       "earlier_rejected_title": "A Mala que Chegou a Busan",
-      "editorial_note": "Nova narrativa construída a partir da premissa explícita da autora: encontro casual de seis ARMY portuguesas com Jin, Yoongi, Hoseok, Mr. Lee, managers e staff num restaurante; cooperação com a segurança perante comportamento invasivo de sasaengs; humor, cumplicidade, respeito e limites da liberdade individual. Sem violência física, sem instruções operacionais de segurança, sem recompensa por obter acesso privado. Primeira pessoa, protagonista fã sem nome."
+      "editorial_note": "Revisão integral segundo a autora: três portuguesas, narradora sem nome, Maria e Mariana; intrusão efectiva, contacto físico não consentido, empurrões, danos no restaurante, intervenção activa e coordenada com a segurança, desvio de atenção durante a retirada dos membros, polícia e testemunhos. Humor e desfecho construtivo.",
+      "previous_title": "Uma Mesa para Seis",
+      "previous_revision": "c1d17e42f4d974e66b0cf4fdf9d22b08c4367813"
     }
   ],
   "longfics": [
