@@ -2,7 +2,7 @@
 
 **Categoria:** GenFics · Longfic
 
-**Estado:** Em desenvolvimento. 4 de 20 capítulos integrais escritos; sem autorização para publicação.
+**Estado:** Em desenvolvimento. 8 de 20 capítulos integrais escritos; sem autorização para publicação.
 
 **Sinopse:** Os BTS aceitam dirigir durante uma semana uma pequena rádio de bairro em Seul, sem utilizar a fama do grupo como atalho. Quando um concurso entre rádios independentes ameaça transformar a experiência numa disputa de audiências, os sete descobrem que fazer rádio significa muito mais do que escolher música. Entre telefonemas inesperados, reportagens de rua, rivalidades, programas nocturnos e um festival transmitido em directo, cada um terá de encontrar a sua própria voz.
 
@@ -14,6 +14,10 @@
 - [2. O primeiro minuto](capitulo-02.md)
 - [3. A cidade que telefonou](capitulo-03.md)
 - [4. O proprietário das três panelas](capitulo-04.md)
+- [5. A guerra dos trinta segundos](capitulo-05.md)
+- [6. A voz do décimo andar](capitulo-06.md)
+- [7. O programa que não tinha música](capitulo-07.md)
+- [8. Jungkook contra o relógio](capitulo-08.md)
 
 ## Estado editorial
 

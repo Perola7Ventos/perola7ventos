@@ -245,8 +245,8 @@
       "status": "in_development",
       "complete": false,
       "planned_chapters": 20,
-      "chapter_count": 4,
-      "words": 6405,
+      "chapter_count": 8,
+      "words": 11489,
       "chapters": [
         {
           "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-01.md",
@@ -271,6 +271,30 @@
           "title": "O proprietário das três panelas",
           "number": 4,
           "words": 1779
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-05.md",
+          "title": "A guerra dos trinta segundos",
+          "number": 5,
+          "words": 1188
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-06.md",
+          "title": "A voz do décimo andar",
+          "number": 6,
+          "words": 1284
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-07.md",
+          "title": "O programa que não tinha música",
+          "number": 7,
+          "words": 1366
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-08.md",
+          "title": "Jungkook contra o relógio",
+          "number": 8,
+          "words": 1246
         }
       ],
       "outline_path": "longfics/genfics/sete-dias-em-frequencia-aberta/plano.md",

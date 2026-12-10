@@ -10,13 +10,13 @@ Documento de trabalho. Não constitui texto final nem autorização de publicaç
 
 04. **O proprietário das três panelas** — Jin e Jimin investigam o concurso gastronómico do bairro e descobrem interesses incompatíveis. (Texto escrito)
 
-05. **A guerra dos trinta segundos** — Uma rádio concorrente desafia a equipa a criar o melhor anúncio sonoro sem orçamento. (Por escrever)
+05. **A guerra dos trinta segundos** — Uma rádio concorrente desafia a equipa a criar o melhor anúncio sonoro sem orçamento. (Texto escrito)
 
-06. **A voz do décimo andar** — Namjoon e Taehyung saem para recolher histórias e encontram uma comunidade de criadores. (Por escrever)
+06. **A voz do décimo andar** — Namjoon e Taehyung saem para recolher histórias e encontram uma comunidade de criadores. (Texto escrito)
 
-07. **O programa que não tinha música** — Yoongi enfrenta uma falha no arquivo musical e transforma os sons da cidade em composição original. (Por escrever)
+07. **O programa que não tinha música** — Yoongi enfrenta uma falha no arquivo musical e transforma os sons da cidade em composição original. (Texto escrito)
 
-08. **Jungkook contra o relógio** — Uma emissão desportiva de bairro torna-se uma competição inesperada. (Por escrever)
+08. **Jungkook contra o relógio** — Uma emissão desportiva de bairro torna-se uma competição inesperada. (Texto escrito)
 
 09. **As regras de Hoseok** — Hoseok reorganiza a programação e descobre que um horário impecável pode ser impossível. (Por escrever)
 
