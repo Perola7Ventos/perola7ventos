@@ -8,7 +8,7 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 
 - [A Cadeira Vazia do Sector 114](one-shots/fanfics/a-cadeira-vazia-do-sector-114.md) — fanfics; aguarda leitura e aval.
 - [O Metro Quadrado de Silêncio](one-shots/genfics/o-metro-quadrado-de-silencio.md) — genfics; V3 aprovada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/genfics/o-metro-quadrado-de-silencio/).
-- [A Soberania do Último Croquete](one-shots/cracfics/a-soberania-do-ultimo-croquete.md) — cracfics; aguarda leitura e aval.
+- [A Soberania do Último Croquete](one-shots/cracfics/a-soberania-do-ultimo-croquete.md) — cracfics; V3 aprovada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/cracfics/a-soberania-do-ultimo-croquete/).
 - [A Estação das Marés Invertidas](one-shots/fusionfics/a-estacao-das-mares-invertidas.md) — fusionfics; aguarda leitura e aval.
 - [A Coreografia do Vento](one-shots/hybridfics/a-coreografia-do-vento.md) — hybridfics; aguarda leitura e aval.
 - [Alice e a Porta Número Sete](one-shots/crossovers/alice-e-a-porta-numero-sete.md) — crossovers; aguarda leitura e aval.

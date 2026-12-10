@@ -35,11 +35,16 @@
       "title": "A Soberania do Último Croquete",
       "category": "cracfics",
       "path": "one-shots/cracfics/a-soberania-do-ultimo-croquete.md",
-      "status": "pending_author_review",
+      "status": "approved_publication_committed",
       "words": 665,
       "revision": 3,
       "previous_revision": "5a1bbf6b4d3c097fa855e7f7a062580868fad0fc",
-      "previous_title": "A Soberania do Último Mandu"
+      "previous_title": "A Soberania do Último Mandu",
+      "approval_date": "2026-12-10",
+      "publication_commit": "acffc3b8679c4e05468cc63bfa091e7e50f83d39",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/cracfics/a-soberania-do-ultimo-croquete/",
+      "published_revision": 3,
+      "published_source_blob_sha": "aaf17a46ad4d19ea4b16102388cb6afad41e5f77"
     },
     {
       "title": "A Estação das Marés Invertidas",

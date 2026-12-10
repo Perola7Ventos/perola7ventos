@@ -2,7 +2,7 @@
 
 **Categoria:** cracfics · One-Shot
 
-**Estado:** Rascunho integral, versão 3. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 3 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/cracfics/a-soberania-do-ultimo-croquete/).
 
 **Sinopse:** Sete pessoas, uma caixa de croquetes e uma disputa internacional que exige arbitragem.
 
