@@ -34,6 +34,6 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 
 ## Lote 003 — 10/12/2026
 
-- [A Estrada de Regresso](one-shots/fanfics/a-estrada-de-regresso.md) — One-Shot longa; aguarda leitura e aval. Substitui integralmente o manuscrito rejeitado.
+- [Uma Mesa para Seis](one-shots/fanfics/uma-mesa-para-seis.md) — One-Shot longa; aguarda leitura e aval. Nova história construída segundo a premissa da autora; substitui integralmente os manuscritos rejeitados.
 
 **Orientação editorial actualizada:** mesmo as One-Shots devem ter uma narrativa completa, substancial e desenvolvida, com espaço para personagens, conflitos, consequências e resolução. Privilegiar profundidade em vez da quantidade por lote. Não impor extensão artificial nem alterar obras já aprovadas.

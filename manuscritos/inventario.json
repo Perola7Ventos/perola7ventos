@@ -199,16 +199,17 @@
       "published_source_blob_sha": "829db70fca159b80ba7c7c2e276decd823b5fa51"
     },
     {
-      "title": "A Estrada de Regresso",
+      "title": "Uma Mesa para Seis",
       "category": "fanfics",
-      "path": "one-shots/fanfics/a-estrada-de-regresso.md",
+      "path": "one-shots/fanfics/uma-mesa-para-seis.md",
       "status": "pending_author_review",
-      "words": 5565,
+      "words": 6091,
       "revision": 1,
       "batch": "003",
-      "replaces_rejected_title": "A Mala que Chegou a Busan",
-      "rejected_source_blob_sha": "dc169c1d037b9a2d1bfef97efd877d6c588ae63a",
-      "editorial_note": "Substituição integral da história rejeitada. FanFic realista, adulta, sem magia, em primeira pessoa, protagonista fã sem nome; o concerto é o contexto e não o centro da narrativa."
+      "replaces_rejected_title": "A Estrada de Regresso",
+      "rejected_source_blob_sha": "7ea54b7b599ca92b368b6e30c8342904ad853b8c",
+      "earlier_rejected_title": "A Mala que Chegou a Busan",
+      "editorial_note": "Nova narrativa construída a partir da premissa explícita da autora: encontro casual de seis ARMY portuguesas com Jin, Yoongi, Hoseok, Mr. Lee, managers e staff num restaurante; cooperação com a segurança perante comportamento invasivo de sasaengs; humor, cumplicidade, respeito e limites da liberdade individual. Sem violência física, sem instruções operacionais de segurança, sem recompensa por obter acesso privado. Primeira pessoa, protagonista fã sem nome."
     }
   ],
   "longfics": [
