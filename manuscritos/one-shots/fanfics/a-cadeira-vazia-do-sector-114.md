@@ -2,7 +2,7 @@
 
 **Categoria:** FanFics · One-Shot
 
-**Estado:** Rascunho integral, versão 4. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 4 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fanfics/a-cadeira-vazia-do-sector-114/).
 
 **Sinopse:** Uma fã portuguesa chega ao seu lugar antes de um concerto dos BTS e descobre que o assento vizinho está reservado para um misterioso pato. O desaparecimento da criatura desencadeia uma investigação internacional absolutamente desproporcionada.
 

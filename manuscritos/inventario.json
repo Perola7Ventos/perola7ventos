@@ -12,12 +12,16 @@
       "title": "A Cadeira Vazia do Sector 114",
       "category": "fanfics",
       "path": "one-shots/fanfics/a-cadeira-vazia-do-sector-114.md",
-      "status": "approved_pending_publication",
+      "status": "approved_publication_committed",
       "words": 2578,
       "revision": 4,
       "previous_revision": "03a47cfa164396d50e9fc122a654956faea6b3d7",
       "approval_date": "2026-12-10",
-      "editorial_note": "Substituição de Cris por Maria nas duas ocorrências, por indicação da autora. Restante narrativa intacta."
+      "editorial_note": "Substituição de Cris por Maria nas duas ocorrências, por indicação da autora. Restante narrativa intacta.",
+      "publication_commit": "b0b024dfb5bf8cd9891c216ed592d8da86bfe68b",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fanfics/a-cadeira-vazia-do-sector-114/",
+      "published_revision": 4,
+      "published_source_blob_sha": "77b4c72da3e23d7c88c3156a608f9c012c023fa1"
     },
     {
       "title": "O Metro Quadrado de Silêncio",
