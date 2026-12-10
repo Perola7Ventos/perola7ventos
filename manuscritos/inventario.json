@@ -197,6 +197,16 @@
       "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/o-violino-que-tocava-depois-da-meia-noite/",
       "published_revision": 1,
       "published_source_blob_sha": "829db70fca159b80ba7c7c2e276decd823b5fa51"
+    },
+    {
+      "title": "A Mala que Chegou a Busan",
+      "category": "fanfics",
+      "path": "one-shots/fanfics/a-mala-que-chegou-a-busan.md",
+      "status": "pending_author_review",
+      "words": 5570,
+      "revision": 1,
+      "batch": "003",
+      "editorial_note": "One-Shot longa, em primeira pessoa, protagonista fã sem nome. Narrativa integral com desenvolvimento das personagens, conflito de autoria e resolução, sem BTS como protagonistas."
     }
   ],
   "longfics": [
@@ -218,5 +228,10 @@
       "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/",
       "editorial_exception": "Obra fundadora publicada integralmente com 9 capítulos, prólogo e epílogo, por classificação explícita da autora. Não se aplica o mínimo de 20 capítulos a esta obra recuperada."
     }
-  ]
+  ],
+  "editorial_guidelines": {
+    "oneshots": "Histórias integrais e desenvolvidas, privilegiando profundidade e extensão narrativa, mesmo em One-Shots. Não aumentar artificialmente com repetição. Extensão adequada ao enredo, sem limite rígido.",
+    "longfics": "Mínimo de 20 capítulos por obra nova; a obra fundadora recuperada mantém a excepção autorizada.",
+    "publication": "Aval explícito individual antes de publicar."
+  }
 }

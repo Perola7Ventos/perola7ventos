@@ -31,3 +31,9 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 - [O Museu das Coisas que Ainda Não Aconteceram](one-shots/fusionfics/o-museu-das-coisas-que-ainda-nao-aconteceram.md) — aguarda leitura e aval.
 - [A Última Lanterna de Seul](one-shots/hybridfics/a-ultima-lanterna-de-seul.md) — aguarda leitura e aval.
 - [O Violino que Tocava Depois da Meia-Noite](one-shots/crossovers/o-violino-que-tocava-depois-da-meia-noite.md) — V1 aprovada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/o-violino-que-tocava-depois-da-meia-noite/).
+
+## Lote 003 — 10/12/2026
+
+- [A Mala que Chegou a Busan](one-shots/fanfics/a-mala-que-chegou-a-busan.md) — One-Shot longa; aguarda leitura e aval.
+
+**Orientação editorial actualizada:** mesmo as One-Shots devem ter uma narrativa completa, substancial e desenvolvida, com espaço para personagens, conflitos, consequências e resolução. Privilegiar profundidade em vez da quantidade por lote. Não impor extensão artificial nem alterar obras já aprovadas.
