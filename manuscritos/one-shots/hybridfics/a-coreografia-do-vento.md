@@ -2,7 +2,7 @@
 
 **Categoria:** HybridFics · One-Shot
 
-**Estado:** Rascunho integral, versão 5. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 5 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/hybridfics/a-coreografia-do-vento/).
 
 **Sinopse:** Num mundo onde humanos e híbridos partilham a mesma cidade, uma lesão impede Hoseok, um híbrido de esquilo-voador, de planar. Quando a produção propõe substituir a sua presença por uma projecção, ele e os restantes membros têm de reinventar uma coreografia que parecia inseparável da sua capacidade de atravessar o ar.
 
