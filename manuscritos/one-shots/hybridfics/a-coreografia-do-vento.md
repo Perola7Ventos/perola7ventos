@@ -2,7 +2,7 @@
 
 **Categoria:** HybridFics · One-Shot
 
-**Estado:** Rascunho integral, versão 4. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Rascunho integral, versão 5. A aguardar leitura e aval. Não autorizado para publicação.
 
 **Sinopse:** Num mundo onde humanos e híbridos partilham a mesma cidade, uma lesão impede Hoseok, um híbrido de esquilo-voador, de planar. Quando a produção propõe substituir a sua presença por uma projecção, ele e os restantes membros têm de reinventar uma coreografia que parecia inseparável da sua capacidade de atravessar o ar.
 
@@ -10,7 +10,7 @@
 
 O estúdio tinha sete cadeiras e apenas quatro eram iguais.
 
-Não era falta de orçamento. Jin, híbrido de lama, tinha orelhas compridas e erectas, uma pequena cauda e uma predilecção por cadeiras suficientemente altas para não ter de dobrar as pernas de maneira pouco digna. Hoseok, híbrido de esquilo-voador, precisava de espaço para acomodar a cauda larga e felpuda. Entre os pulsos e os tornozelos tinha uma membrana flexível de pele coberta de pêlo fino, o patágio, que lhe permitia planar. Jimin, híbrido de cisne adulto, tinha duas asas de penas brancas, longas e elegantes. A sua cadeira, junto à janela, permitia-lhe recolhê-las sem comprimir as penas contra o encosto.
+Não era falta de orçamento. Jin, híbrido de lama, tinha orelhas compridas e erectas, uma pequena cauda e uma predilecção por cadeiras suficientemente altas para não ter de dobrar as pernas de maneira pouco digna. Era também o único capaz de interromper uma discussão sobre mobiliário para perguntar o que havia para o almoço. Na sua opinião, uma cadeira era confortável se permitisse comer durante muito tempo. Hoseok, híbrido de esquilo-voador, precisava de espaço para acomodar a cauda larga e felpuda. Entre os pulsos e os tornozelos tinha uma membrana flexível de pele coberta de pêlo fino, o patágio, que lhe permitia planar. Jimin, híbrido de cisne adulto, tinha duas asas de penas brancas, longas e elegantes. A sua cadeira, junto à janela, permitia-lhe recolhê-las sem comprimir as penas contra o encosto.
 
 Naquele inverno, porém, Hoseok mantinha os braços junto ao corpo, evitando estender a membrana esquerda.
 
@@ -94,7 +94,7 @@ Na manhã seguinte, Namjoon encontrou-o a marcar uma sequência enquanto mantinh
 
 — É temporário.
 
-Namjoon, cujas orelhas redondas e felpudas de coala denunciavam a sua preocupação mesmo quando o rosto não o fazia, não insistiu. Pousou junto ao espelho as folhas da reunião de produção.
+Namjoon, cujas orelhas redondas e felpudas de coala denunciavam a sua preocupação mesmo quando o rosto não o fazia, não insistiu. Tinha a paciência de quem era capaz de esperar por uma resposta sem preencher o silêncio com mais perguntas e o hábito dengoso de se encostar aos amigos assim que estes se sentavam. Acomodou-se junto de Hoseok, apoiou delicadamente a cabeça no seu ombro são e pousou junto ao espelho as folhas da reunião de produção.
 
 — Recebemos a proposta final para a abertura.
 
@@ -250,7 +250,11 @@ O resultado parecia uma discussão entre animais dentro de um elevador.
 
 Hoseok soltou uma gargalhada, apesar de si próprio.
 
-Taehyung, híbrido de urso de orelhas arredondadas e postura sólida, experimentou trajectórias alternativas, utilizando a estabilidade dos seus passos para marcar o eixo das rotações.
+Taehyung, híbrido de urso de orelhas arredondadas e postura sólida, parecia ter desaparecido para o seu pequeno universo particular. Enquanto os outros discutiam contagens, observava o reflexo das luzes nos espelhos e desenhava círculos com o pé. Hoseok chamou-o duas vezes.
+
+— E se o movimento regressasse pelo outro lado? — perguntou Taehyung, como se estivesse a dar continuidade a uma conversa que só ele ouvira.
+
+Experimentou uma trajectória alternativa, utilizando a estabilidade dos seus passos para marcar o eixo das rotações. Hoseok descobriu que aquele percurso resolvia um problema que ainda nem chegara a formular em voz alta.
 
 Jimin experimentou recolher as asas de modo a prolongar nos braços a linha elegante que habitualmente desenhava com as penas. O movimento lembrava a fluidez de um cisne sobre a água, sem exigir que ninguém saísse do chão. Yoongi, de equilíbrio felino e passos silenciosos, testou as mudanças de direcção junto às marcas menos iluminadas. Jungkook adaptou o jogo de pés do boxe à transição seguinte.
 
@@ -262,7 +266,15 @@ Jin pediu que ninguém lhe roçasse nas compridas orelhas de lama durante uma pa
 
 — A minha orelha não está interessada nas tuas intenções.
 
-A discussão seguinte serviu para corrigir o posicionamento de todos. Jin distribuiu depois os bolinhos de arroz que tinha preparado para o ensaio. A única pessoa que não os aceitou imediatamente foi Namjoon, que adormecera encostado à parede durante os cinco minutos de pausa. Taehyung, fascinado pelo novo movimento, continuava a experimentar uma rotação. Jimin recusava-se a desistir até conseguir repetir a passagem sem falhar.
+A discussão seguinte serviu para corrigir o posicionamento de todos. Jin abriu a caixa dos bolinhos de arroz que tinha preparado para o ensaio, comeu dois para garantir a qualidade do produto e distribuiu os restantes.
+
+— Se a coreografia continuar a este ritmo, amanhã ensaiamos numa pastelaria. Ao menos fico motivado.
+
+Namjoon acomodou-se junto de Yoongi, encostou-lhe a cabeça ao ombro e aceitou um bolinho sem se dar ao trabalho de mudar de posição. Yoongi limitou-se a afastar a cauda para que o coala se instalasse melhor.
+
+Taehyung, entretanto, continuava a experimentar uma rotação ao ritmo de uma música que cantarolava baixinho. Quando Jin lhe ofereceu comida, abriu a mão sem interromper o movimento. Só reparou que tinha um bolinho de arroz entre os dedos quando terminou a sequência.
+
+Jimin recusava-se a desistir até conseguir repetir a passagem sem falhar.
 
 Ao fim da manhã, tinham conseguido executar dezasseis segundos sem colisões.
 
