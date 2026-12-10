@@ -2,7 +2,7 @@
 
 **Categoria:** FusionFics · One-Shot
 
-**Estado:** Rascunho integral, versão 5. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 5 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fusionfics/a-estacao-das-mares-invertidas/).
 
 **Sinopse:** No planeta Nerea, os habitantes respiram numa atmosfera líquida e vivem dentro de cidades-bolha terraformadas. Quando uma tempestade magnética inverte as marés e dobra o espaço de Guryong sobre si próprio, sete exploradores têm de atravessar uma cidade impossível, aprender a nadar com as correntes e sincronizar as torres que mantêm o seu mundo unido.
 

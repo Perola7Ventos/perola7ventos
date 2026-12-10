@@ -56,11 +56,16 @@
       "title": "A Estação das Marés Invertidas",
       "category": "fusionfics",
       "path": "one-shots/fusionfics/a-estacao-das-mares-invertidas.md",
-      "status": "pending_author_review",
+      "status": "approved_publication_committed",
       "words": 6979,
       "revision": 5,
       "previous_revision": "812bec3891862b0f4bb62c058a63dc30a25020bc",
-      "editorial_note": "Reescrita integral por indicação da autora. Ficção científica aquática: atmosfera líquida respirável, cidade-bolha terraformada, inversão de polaridade magnética, tempestade magnetoatmosférica e dobras espaciais. Tema de perseverança inspirado em SWIM, sem reproduzir letras. Eliminada a narrativa ferroviária. V5: Yoongi não nada nem mergulha; utiliza uma cápsula individual seca e pressurizada, acoplamentos secos e um braço de manutenção, preservando a sua função narrativa."
+      "editorial_note": "Reescrita integral por indicação da autora. Ficção científica aquática: atmosfera líquida respirável, cidade-bolha terraformada, inversão de polaridade magnética, tempestade magnetoatmosférica e dobras espaciais. Tema de perseverança inspirado em SWIM, sem reproduzir letras. Eliminada a narrativa ferroviária. V5: Yoongi não nada nem mergulha; utiliza uma cápsula individual seca e pressurizada, acoplamentos secos e um braço de manutenção, preservando a sua função narrativa.",
+      "approval_date": "2026-12-10",
+      "publication_commit": "1684d3005daeeb0d94302dec3c175101963c0208",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fusionfics/a-estacao-das-mares-invertidas/",
+      "published_revision": 5,
+      "published_source_blob_sha": "3b446d51e22146dad4f4afcc51d323e1d320352e"
     },
     {
       "title": "A Coreografia do Vento",
