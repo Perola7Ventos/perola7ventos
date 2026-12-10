@@ -1,8 +1,7 @@
-# A Pérola dos Sete Ventos — ECHOS OF INK
+# A Pérola dos Sete Ventos · site público
 
-Site dedicado exclusivamente à ficção. Catálogo inicial vazio.
+Snapshot de migração do site literário, preparado para perola7ventos.github.io. Publicar apenas após configurar GitHub Pages na raiz do repositório de destino. Não contém manuscritos por aprovar nem a automação de votações.
 
-- One-Shots e Longfics, cada uma com seis categorias: FanFics, GenFics, CracFics, FusionFics, HybridFics e Crossovers.
-- Guardar o manuscrito original antes de publicar e manter o título e a categoria exclusivos.
-- A versão anterior do portal está preservada no ramo [arquivo-portal-2026-12-07](https://github.com/Perola7Ventos/perola7ventos/tree/arquivo-portal-2026-12-07), e os manuscritos anteriores no ramo [arquivo-historias-2026-12-07](https://github.com/Perola7Ventos/perola7ventos/tree/arquivo-historias-2026-12-07).
-- A automação de votações está separada do site; código e comprovativos no ramo bts-voting-data.
+Fonte: e55fa549890baeb77cc769ceec854f4ce0f9c27f
+
+Manuscritos e automações permanecem no repositório original. Não substituir nem apagar o site antigo antes de confirmar o novo.
