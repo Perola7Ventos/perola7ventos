@@ -2,372 +2,728 @@
 
 **Categoria:** GenFics · One-Shot
 
-**Estado:** Rascunho integral, versão 2. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Rascunho integral, versão 3. A aguardar leitura e aval. Não autorizado para publicação.
 
-**Sinopse:** Durante a montagem de um espectáculo dos BTS, uma falha acústica expõe um problema de coordenação entre equipas. Eunseo tem de resolver a interferência antes do ensaio terminar, sem permitir que a responsabilidade recaia sobre quem apenas cumpriu ordens.
+**Sinopse:** Yoongi tenta reservar um metro quadrado de silêncio para si próprio. Uma falha eléctrica e o desaparecimento de uma cassete antiga transformam a pausa numa investigação pelos corredores do edifício, conduzida por um homem que raramente precisa de falar e seis companheiros que aprenderam a interpretá-lo.
 
 ---
 
 O problema ocupava exactamente um metro quadrado.
 
-Eunseo delimitou-o com fita adesiva branca, no lado esquerdo do palco. Dentro daquele quadrado, um microfone captava um zumbido de frequência tão baixa que quase não se ouvia. Fora dele, funcionava perfeitamente.
+Yoongi delimitara-o com quatro tiras de fita adesiva branca, no chão da sala de ensaios, junto ao sofá.
 
-Tinha verificado os cabos, a consola, as fontes de alimentação e os transmissores. A única coisa que ainda não tinha substituído era o edifício.
+Por cima, numa folha arrancada de um caderno, escrevera:
 
-— Posso pedir outro palco? — perguntou ao responsável da produção.
+**NÃO PERTURBAR.**
 
-— Tens quarenta minutos.
+Eram cinco e quarenta da tarde.
 
-— Era uma pergunta retórica.
+Jungkook parou junto à fita.
 
-Da primeira vez que ouvira o ruído, às seis e vinte da manhã, atribuíra-o ao próprio estômago. Tinha bebido dois cafés e comido metade de um triângulo de arroz. O engano durara até pousar o microfone de teste num suporte, ouvir o zumbido nos auscultadores e descobrir que o seu estômago, aparentemente, emitia uma frequência bastante definida.
+— Hyung?
 
-Às seis e quarenta entregara o primeiro aviso. Às sete e dez recebera autorização para substituir o microfone. Às oito, depois de experimentar três microfones diferentes, comunicara que o problema não estava no equipamento de som.
+Yoongi apontou para a folha.
 
-Às nove e meia, o aviso fora encerrado por alguém que nunca subira ao palco.
+— Mas...
 
-Eram quase quatro da tarde.
+Apontou novamente.
 
-— Quem fechou a ocorrência? — perguntou a Minjae, o assistente que lhe trouxera o último transmissor de reserva.
+Jungkook estudou os limites do quadrado, estendeu cuidadosamente um pé para dentro dele e ficou a observar a reacção do homem sentado no sofá.
 
-O rapaz consultou o tablet.
+Yoongi levantou os olhos.
 
-— A produção. Diz que foi validada durante o teste geral.
+Jungkook retirou o pé.
 
-— Eu sou responsável pela validação.
+— Percebi.
 
-— Diz que foste tu.
+Não tinha percebido absolutamente nada, mas conhecia aquele olhar desde os quinze anos. Havia poucas vantagens em contestá-lo.
 
-Eunseo estendeu a mão.
+Naquela tarde, o edifício estava mais vazio do que o habitual. Os sete tinham acabado de gravar uma entrevista e esperavam pelo carro que os levaria para jantar. Hoseok revia uma sequência de dança, Jimin tentava convencê-lo a acabar mais cedo, Namjoon lia, Taehyung procurava uma música no telemóvel e Jin estava a discutir com uma aplicação de entregas.
 
-A ocorrência apresentava uma nota em inglês: *Audio check completed. No audible interference under show conditions.* Por baixo, o seu nome. Não a sua assinatura, porque o sistema não exigia assinaturas. Bastava seleccionar um nome numa lista.
+Yoongi queria quinze minutos sem lhe perguntarem nada.
 
-— Guarda uma cópia disto.
+Não queria explicar porque queria quinze minutos sem perguntas. Essa explicação, por definição, já consumiria parte dos quinze minutos.
 
-Minjae hesitou.
+Fechou os olhos.
 
-— No sistema?
+Ouviu o ruído de uma cadeira.
 
-— Fora do sistema.
+Depois o som de papel a ser arrastado pelo chão.
 
-Tirou-lhe o tablet das mãos, fez uma captura e devolveu-lho. O rapaz tinha vinte e três anos, um contrato de seis meses e o hábito de pedir desculpa quando alguém lhe pisava um pé. Eunseo não queria que aprendesse, naquele emprego, a pedir desculpa também por saber fazer o seu trabalho.
+Abriu um olho.
 
-O ensaio dos BTS começou com o quadrado ainda assinalado. Hoseok foi o primeiro a reparar na fita.
+Jin tinha colocado um prato com duas fatias de maçã junto à fronteira do quadrado.
 
-— É uma marca de coreografia nova?
+— Ajuda humanitária — explicou.
 
-— É uma zona que ninguém deve pisar com um microfone ligado.
+Yoongi comeu uma fatia.
 
-— Portanto, é uma marca de coreografia nova.
+Jin sorriu, satisfeito, e regressou à sua discussão com a aplicação.
 
-Namjoon aproximou-se para perceber o problema. Eunseo explicou-lho enquanto observava o gráfico do analisador. Jungkook experimentou andar à volta da marca, emitindo pequenos sons. Jin sugeriu que declarassem aquele pedaço de palco território independente e lhe cobrassem renda.
+Foi nesse momento que as luzes se apagaram.
 
-— Quanto? — perguntou Jungkook.
+***
 
-— Depende. Tem vista para o público.
+O silêncio durou pouco.
 
-Hoseok, entretanto, consultava o desenho das posições com a coreógrafa. Aquele quadrado coincidia com uma passagem em que Jimin e Jungkook cantavam juntos. Era também o ponto onde Taehyung se detinha durante uma transição.
+— O meu jantar! — exclamou Jin.
 
-— Se ninguém puder passar aqui, temos de alterar esta parte — disse.
+— Estás a encomendar comida, não a fazer uma cirurgia — respondeu Namjoon.
 
-Eunseo pediu-lhe cinco minutos.
+As luzes de emergência acenderam-se. O sistema de ventilação parou. Do corredor chegou o som de uma porta a fechar-se.
 
-Yoongi não disse nada. Pediu auscultadores e ficou alguns segundos imóvel.
+Hoseok ligou para a recepção.
 
-— Não é constante.
+Havia uma falha eléctrica em vários edifícios da rua. O pessoal de segurança verificava as instalações e pedira aos ocupantes do piso que aguardassem indicações. Não deviam utilizar os elevadores.
 
-Eunseo ampliou a representação da frequência. Tinha razão. O ruído aparecia, desaparecia e regressava em intervalos irregulares.
+— Quanto tempo? — perguntou Jimin.
 
-— Parece uma ventoinha — acrescentou ele.
+— Não sabem.
 
-Ela ligou um segundo microfone, desta vez preso a um suporte colocado dentro do quadrado, e pediu que ninguém falasse. O ruído tornou-se mais evidente. Levantou o suporte alguns centímetros: diminuiu. Pousou-o novamente: regressou.
+Taehyung aproximou-se da janela. Do outro lado da rua, uma loja de conveniência e dois restaurantes estavam igualmente às escuras. Alguns funcionários tinham saído para a rua.
 
-— Temos vibração na estrutura.
+— Parece que também vamos jantar às escuras.
 
-Jimin aproximou-se descalço, depois de retirar um dos sapatos do ensaio.
+— Não se pode jantar sem jantar — corrigiu Jin.
 
-— Sinto qualquer coisa aqui.
+Jungkook encontrou uma lanterna num armário. Acendeu-a debaixo do queixo.
 
-Eunseo ajoelhou-se e encostou a mão ao chão. Não precisava de o fazer durante muito tempo. A plataforma transmitia uma pulsação irregular, suficientemente discreta para passar despercebida a quem estivesse concentrado em dançar.
+— Temos de sobreviver.
 
-— Certo. Já sabemos por onde começar.
+— Temos de esperar pelo carro — respondeu Hoseok.
 
-— Faltam trinta e quatro minutos — disse uma voz no intercomunicador.
+Yoongi retirou a segunda fatia de maçã do prato.
 
-— Eu também tenho relógio.
+Aquela era, provavelmente, a sua melhor hipótese de conseguir silêncio.
 
-— O teu relógio não custa dinheiro à produção.
+Durou sete segundos.
 
-Eunseo olhou para o suporte de microfone, cujo pé de borracha tremia ligeiramente.
+Do corredor chegou uma voz feminina.
 
-— Este custa.
+— Está aí alguém?
 
-Minjae trouxe uma lanterna. Os dois desceram ao espaço técnico por baixo do palco, onde encontraram caixas, estruturas metálicas, cabos etiquetados e uma ventoinha que não estava no plano de instalação. Fazia parte do sistema de arrefecimento de uma unidade de controlo de iluminação alugada à última hora.
+Namjoon abriu a porta.
 
-O conjunto fora colocado junto a uma travessa metálica, sobre uma plataforma de serviço. Um dos painéis laterais tocava no suporte da estrutura.
+Uma senhora de cabelo grisalho estava junto à entrada, com uma lanterna pequena e uma caixa de cartão apertada contra o peito. Chamava-se Sunhee e trabalhava no edifício há vários anos, encarregada de preparar as salas de reunião e tratar dos materiais deixados pelas equipas.
 
-Eunseo apontou para ele.
+Conhecia os sete. Conhecia, sobretudo, o número de chávenas que conseguiam abandonar numa sala em menos de uma hora.
 
-— Aquilo esteve sempre aqui?
+— Desculpem incomodar. Encontraram por acaso uma caixa de madeira? Deste tamanho?
 
-— Não consta do plano de ontem — respondeu Minjae.
+Mostrou-lhes uma distância de aproximadamente vinte centímetros entre as mãos.
 
-Ao fundo, um homem de joelhos tentava alcançar um conector. Levantou-se quando os viu. Tinha a manga esquerda da camisola rasgada e uma pequena queimadura antiga no pulso.
+— O que tem dentro? — perguntou Namjoon.
 
-Chamava-se Doyun. Trabalhava para uma empresa subcontratada pela iluminação. Fora ele que recebera, na madrugada anterior, a ordem de instalar a unidade naquele espaço.
+— Uma cassete.
 
-— Disseram-me que tinha de ficar fora da passagem principal. Não havia outro sítio.
+Jin olhou para a caixa de cartão.
 
-— Podemos parar a ventoinha durante um teste?
+— E isso?
 
-— A ventoinha não tem controlo independente. Tenho de desligar a unidade inteira.
+— Estava na mesma prateleira. São coisas que retirei da antiga sala de ensaios, antes de a esvaziarem.
 
-Doyun pediu autorização por rádio, esperou pela confirmação de que o circuito de iluminação podia ser interrompido e desligou o equipamento.
+Sunhee explicou que, naquela manhã, a equipa de manutenção começara a desocupar várias divisões do piso inferior. Alguns materiais seguiriam para armazenamento, outros para reciclagem. Entre os objectos que ela separara estava um pequeno estojo de madeira pertencente ao marido, antigo funcionário do edifício.
 
-Na consola de Eunseo, o gráfico caiu.
+Tinha sido dele o pequeno gravador de cassetes utilizado durante anos para registar mensagens, encomendas e melodias que inventava durante os intervalos.
 
-— Encontrámos.
+— A minha neta encontrou o gravador em casa. Quer pô-lo a funcionar. Prometi-lhe levar a cassete hoje.
 
-Doyun voltou a ligar a unidade. O ruído regressou quando o sistema de arrefecimento arrancou.
+— E perdeu-a? — perguntou Jimin.
 
-A solução parecia simples. Até aparecer o responsável da iluminação.
+— Deixei-a em cima do carrinho. Quando voltei, alguém já tinha levado as caixas.
 
-— Não podemos mudar esse equipamento de sítio.
+Hoseok telefonou novamente à recepção. A equipa responsável pela recolha estava no exterior, à espera de autorização para regressar. As caixas permaneceriam dentro de uma zona de carga fechada, pelo menos até ser restabelecida a electricidade.
 
-— Porquê?
+Sunhee suspirou.
 
-— Porque está instalado.
+— Nesse caso, amanhã procuro outra vez.
 
-Eunseo esperou que ele continuasse. Não continuou.
+Yoongi, que até então permanecera no sofá, levantou-se.
 
-— Isso é uma descrição da situação, não uma razão.
+Foi à mesa, pegou num lápis e escreveu três palavras no verso da folha que anunciava o seu território:
 
-O homem explicou que a cablagem fora montada para aquela posição. Uma deslocação significativa obrigaria a retirar elementos já instalados e a repetir os testes do sistema. O espaço alternativo que constava do plano original estava ocupado por uma instalação de vídeo acrescentada na véspera.
+*Madeira. Gravador. Carrinho.*
 
-— Podemos elevar a potência do som. Ninguém vai notar.
+Mostrou-as à senhora e apontou para a última.
 
-Eunseo conhecia bem aquela frase. Tinha sido usada para justificar um conector partido no primeiro emprego, um monitor demasiado alto no segundo e uma semana inteira de horas extraordinárias não registadas no terceiro. O público não notava. O artista não notava. Só a pessoa que precisava de corrigir o problema no dia seguinte.
+— Qual?
 
-— Não é uma solução.
+Sunhee descreveu um carrinho cinzento, com uma roda substituída e uma pega enrolada em fita azul.
 
-— Faltam vinte e cinco minutos.
+Yoongi assentiu.
 
-Minjae estava a olhar para a unidade. Tinha encontrado uma etiqueta amarela numa das pegas.
+Conhecia o carrinho.
 
-— A montagem foi registada ontem às duas e treze.
+***
 
-O responsável da iluminação voltou-se para ele.
+Anos antes, quando o edifício ainda era utilizado de outra maneira, Yoongi costumava chegar aos estúdios antes de muitos dos funcionários. Encontrava Sunhee nos corredores, ou o marido dela, senhor Choi, a transportar caixas de materiais, pequenos electrodomésticos e equipamentos que alguém decidira mudar de sala.
 
-— Quem te pediu para verificar isso?
+O senhor Choi falava pouco.
 
-— Eu — respondeu Eunseo.
+A primeira conversa entre os dois consistira numa máquina de café avariada, um pedido de ajuda e um parafuso que nenhum conseguira encontrar.
 
-Não era verdade. Mas era uma verdade que podia tornar-se verdadeira a partir daquele instante.
+Depois disso, desenvolveram um sistema.
 
-Doyun continuava junto à parede, com a lanterna na mão.
+Quando o senhor Choi encontrava um cabo abandonado junto a uma máquina, deixava-o sobre a bancada. Quando Yoongi encontrava uma pilha de caixas a obstruir a passagem, afastava-a. Quando um deles preparava café, colocava duas chávenas junto à máquina.
 
-— Se precisar de ser substituída, a empresa vai dizer que a instalei mal.
+Nunca tinham combinado fazer nenhuma daquelas coisas.
 
-— Instalaste-a mal? — perguntou Eunseo.
+Faziam-nas.
 
-O homem mostrou-lhe a folha de instruções recebida na noite anterior. A posição estava assinalada com uma seta desenhada à pressa. Não havia indicação de isolamento de vibrações, nem sequer as dimensões da unidade.
+Uma madrugada, Yoongi encontrou o funcionário sentado no corredor, com os auscultadores de um gravador antigo postos.
 
-— Fiz o que estava na ordem.
+O senhor Choi retirou um deles e entregou-lho.
 
-Eunseo fotografou a folha, com autorização dele.
+Na cassete ouviam-se dois instrumentos de cordas, o som de pratos a serem arrumados e uma voz infantil a contar até dez. Depois, o próprio senhor Choi tocava uma melodia no piano.
 
-— Então é isso que vai ficar no relatório.
+— É a minha filha — disse, referindo-se à voz. — E aquele barulho é a minha mulher a preparar o jantar.
 
-— Ainda não sabes se é mesmo a causa — disse o responsável.
+A gravação era imperfeita. Havia uma falha de velocidade a meio, um ruído de fundo constante e uma pancada que parecia ter sido dada directamente no microfone.
 
-Ela apontou para o analisador portátil.
+Yoongi ouviu até ao fim.
 
-— Podemos desligar outra vez. Se preferires, podemos fazê-lo dez vezes, até o resultado deixar de ser inconveniente.
+— Gosto da melodia.
 
-O homem chamou a produção.
+O homem sorriu.
 
-Quatro minutos depois, Eunseo estava sentada numa caixa de transporte, num corredor suficientemente estreito para obrigar todas as pessoas a contornarem-lhe os joelhos. À sua frente, o produtor executivo e o responsável da iluminação discutiam a possibilidade de concluir o ensaio sem a intervenção técnica.
+Na semana seguinte, encontrou uma pequena partitura sobre o carrinho cinzento. O senhor Choi tinha-lhe escrito as notas.
 
-O argumento era que faltavam poucos minutos para terminar o tempo reservado aos artistas. As portas só abririam mais tarde. Havia uma oportunidade de corrigir tudo depois, sem atrasar o ensaio.
+Yoongi guardou-a entre os seus cadernos.
 
-Eunseo concordou com a segunda parte. Recusou a primeira.
+Não tornou a perguntar pela cassete.
 
-— Se ensaiarmos uma posição que não podemos utilizar, vamos descobrir outros problemas quando já não houver tempo para os testar.
+Agora, muitos anos depois, o senhor Choi estava reformado e passava as tardes a ensinar a neta a tocar piano. A fita que a mulher procurava continha, muito provavelmente, aquela mesma gravação.
 
-— Estamos a falar de um ruído que mal se ouve.
+Yoongi voltou a pegar no lápis.
 
-— Estamos a falar de um ruído cuja intensidade varia com a temperatura do equipamento. Ainda não o testámos nas condições da actuação.
+Escreveu:
 
-O produtor passou-lhe o tablet.
+*Ainda está cá.*
 
-— Fecha a ocorrência com uma nota de monitorização. Tratamos disto depois.
+Sunhee leu.
 
-No ecrã, o seu nome continuava associado à validação anterior.
+— Achas?
 
-— Não fui eu que encerrei isto.
+Ele assentiu.
 
-O produtor olhou para o registo.
+Jin já tinha pousado o telemóvel.
 
-— Foi um procedimento administrativo.
+— Muito bem. Temos uma missão.
 
-— Então ponham o nome do procedimento administrativo.
+— Não temos — disse Hoseok.
 
-— Eunseo.
+— Recuperar património musical.
 
-— O meu nome não é um procedimento.
+Hoseok olhou para Sunhee.
 
-Ele retirou-lhe o tablet. Disse-lhe que tinha quinze minutos para apresentar uma solução, que não podia autorizar a desmontagem do sistema de iluminação e que qualquer atraso adicional seria discutido depois do espectáculo.
+Depois para Yoongi.
 
-Eunseo regressou ao palco.
+— Temos uma missão.
 
-Não sabia exactamente o que significava «discutido depois». Sabia, no entanto, que era uma expressão utilizada por pessoas com contratos permanentes quando falavam com pessoas que não os tinham.
+***
 
-No palco, os sete faziam uma pausa. Taehyung estava sentado junto à marca branca, sem microfone, com Jimin ao lado.
+A segurança confirmou que podiam circular pelas salas do próprio piso e utilizar as escadas indicadas, mas a zona de carga continuava interdita. Namjoon pediu que não tocassem em equipamentos nem abrissem divisões reservadas aos funcionários.
 
-— Aumentou — disse Taehyung.
+Sunhee garantiu que os materiais separados por ela tinham etiquetas verdes. Poderiam procurar nas caixas que tinham ficado na antiga sala de reuniões, desde que ela os acompanhasse.
 
-Eunseo ajoelhou-se.
+Yoongi entrou na divisão.
 
-A unidade aquecera durante os testes de iluminação. O regime da ventoinha mudara. O zumbido era agora suficientemente forte para se ouvir fora do quadrado original.
+Havia uma mesa comprida, duas cadeiras partidas, caixas empilhadas junto à parede e uma impressora suficientemente antiga para ter opiniões sobre a crise financeira de 2008.
 
-Jimin olhou para a fita.
+Jungkook pegou numa caixa verde.
 
-— O país está a expandir-se.
+— Esta?
 
-— Receio que sim — respondeu Eunseo.
+Yoongi abanou a cabeça.
 
-Hoseok aproximou-se com a coreógrafa.
+Jungkook pegou noutra.
 
-— Temos uma alternativa. Podemos ensaiar a passagem sem atravessar essa zona enquanto trabalham.
+Outro movimento negativo.
 
-— Obrigada.
+À terceira tentativa, parou.
 
-— Só precisamos de saber quando podemos voltar ao original.
+— Hyung, estás a dizer que não porque sabes o que está dentro ou porque não queres que eu mexa nas caixas?
 
-Eunseo apreciou a formulação. Não era «quando é que resolves isto?». Era uma pergunta com uma consequência prática para o trabalho de outra pessoa.
+Yoongi apontou para o fundo de cartão, visivelmente deformado.
 
-Desceu novamente.
+Jungkook pousou-a com cuidado.
 
-Doyun tinha medido o espaço livre atrás da unidade. Havia margem para a afastar da travessa sem puxar os cabos, mas o conjunto precisava de permanecer nivelado e devidamente fixo.
+— Certo.
 
-Eunseo pediu material de isolamento compatível com o peso do equipamento. A caixa de consumíveis continha apenas tiras finas de borracha.
+Namjoon abriu um armário com autorização de Sunhee e encontrou várias pastas antigas.
 
-Minjae lembrou-se dos suportes antivibração de reserva destinados ao equipamento de vídeo.
+Taehyung examinava objectos que tinham pertencido às salas de ensaio. Retirou de uma caixa um pequeno despertador sem pilhas, uma figura de plástico e uma fotografia de sete rapazes tão novos que Jin exigiu imediatamente a sua apreensão.
 
-Foi procurá-los.
+— Isso é material confidencial.
 
-Voltou acompanhado por Seungah, a técnica responsável pelas câmaras, que trazia uma caixa aberta e a documentação dos suportes.
+Jimin aproximou-se.
 
-— Tenho quatro que não vamos usar. Se estiverem dentro da carga indicada, podem ficar com eles.
+— Meu Deus. O teu cabelo!
 
-Doyun verificou as especificações. O responsável de palco confirmou que era possível utilizar a base naquele ponto sem obstruir a passagem. A equipa de iluminação autorizou a intervenção e interrompeu novamente a alimentação da unidade.
+— O teu também não passou incólume por aquela época.
 
-Trabalharam os quatro.
+Taehyung ergueu a fotografia na direcção da lanterna.
 
-Minjae segurou a lanterna. Seungah ajudou a posicionar os apoios. Doyun deslocou a unidade e verificou a folga dos cabos. Eunseo permaneceu em contacto com a consola.
+— Porque é que estamos todos vestidos como se fôssemos assaltar um supermercado?
 
-— Podem ligar.
+Hoseok tentou recuperar a fotografia.
 
-O ruído diminuiu, mas não desapareceu.
+Jungkook tirou-lha da mão.
 
-— Mais dez minutos — avisaram.
+Nos segundos seguintes, quatro pessoas disputaram um pedaço de papel, enquanto Namjoon tentava explicar a Sunhee que eram adultos perfeitamente capazes de conduzir uma busca organizada.
 
-Ninguém respondeu.
+Yoongi apontou para a fotografia.
 
-Eunseo observou o conjunto. Os apoios estavam correctamente posicionados. A unidade já não tocava na travessa. Contudo, uma abraçadeira de uma conduta rígida, ligada à mesma plataforma, estava encostada ao painel posterior do equipamento.
+Os quatro pararam.
 
-Doyun soltou a fixação, reposicionou a conduta dentro dos limites permitidos e apertou-a novamente. Confirmou que nada interferia com a ventilação ou com as ligações.
+Apontou para Sunhee.
 
-— Agora.
+Jin entregou-lhe a fotografia.
 
-Na consola, o gráfico estabilizou.
+— Pode ficar com ela, se quiser.
 
-Eunseo pediu um teste prolongado com a sequência de iluminação mais exigente prevista para o ensaio. A ventoinha acelerou. O nível de ruído permaneceu dentro da referência medida fora do quadrado.
+A senhora observou os sete rapazes da imagem e depois os sete homens à sua frente.
 
-Subiu ao palco.
+— Ainda fazem a mesma confusão.
 
-Yoongi experimentou novamente o microfone. Depois entregou-o a Jungkook, que percorreu a zona em várias direcções.
+Yoongi sorriu.
 
-— Aqui?
+***
 
-— Sim.
+A primeira sala não continha a caixa.
 
-Cantou algumas notas, parou e esperou.
+Na segunda, encontraram uma caixa de madeira.
 
-Silêncio.
+Jimin abriu-a com a expectativa de quem descobrira um tesouro arqueológico.
 
-Hoseok chamou a coreógrafa. Repetiram a passagem original. Jimin chegou à marca no momento certo. Taehyung atravessou o quadrado e ficou imóvel durante a transição.
+Continha cento e doze botões.
 
-Não houve aplausos. A maior parte das pessoas presentes nem sabia que existira um problema. Os músicos retomaram as posições e o ensaio prosseguiu.
+— Porque é que alguém tem cento e doze botões?
 
-Quando terminou, Eunseo subiu para retirar a fita. Encontrou sete copos de água sobre uma caixa técnica. Ao lado, uma folha dobrada, onde alguém escrevera: «Zona de silêncio. Resolvida pela equipa de som.»
+Sunhee aproximou-se.
 
-Por baixo, em letra diferente: «O território declarou independência com sucesso.»
+— São meus.
 
-Sorriu e levou a folha para a consola.
+Jimin fechou-a imediatamente.
 
-O espectáculo começou algumas horas depois. Entre o fim do ensaio e a abertura das portas, Eunseo repetira os testes. Doyun voltara a confirmar as fixações. A ocorrência permanecia aberta.
+— São muito bonitos.
 
-Durante a actuação, Hoseok passou várias vezes pelo antigo quadrado. Jungkook cantou exactamente naquele ponto. Um dos focos de iluminação entrou na sequência mais exigente, e Eunseo verificou os níveis durante a pausa que se seguiu.
+A terceira sala continha um arquivo de adereços, vários sacos de figurinos e uma fila de carrinhos encostados à parede.
 
-O ruído não regressou.
+Todos eram cinzentos.
 
-Minjae estava ao lado dela.
+Nenhum tinha fita azul.
 
-— Resolvido?
+Hoseok organizou as pessoas por zonas.
 
-— Tecnicamente, sim.
+— Namjoon e Jin, vejam as etiquetas das caixas junto à porta. Jimin e Tae, falem com a senhora Sunhee sobre as salas onde esteve esta manhã. Jungkook, ajuda-me a verificar os carrinhos.
 
-— E o relatório?
+Olhou para Yoongi.
 
-— Ainda não.
+— E tu?
 
-Esperaram pelo fim do espectáculo.
+Yoongi apontou para a própria cabeça.
 
-Eunseo não chegou a ver a saída dos sete do palco. Enquanto a equipa começava a desmontagem, recebeu uma nova ocorrência no sistema. O título era «Interferência de áudio durante ensaio». A causa indicada era «Instalação incorrecta de equipamento por técnico subcontratado».
+— Estás a pensar?
 
-O nome de Doyun aparecia no campo de responsável.
+Assentiu.
 
-A resolução dizia apenas: «Corrigida antes da actuação.»
+— Está bem. Continua.
 
-Minjae leu por cima do ombro dela.
+Jin protestou.
 
-— Mas foi a ordem de montagem.
+— Eu também posso pensar sentado.
 
-— Eu sei.
+— Tu pensas sentado desde que chegámos.
 
-— Vão deixar isto assim?
+— Precisamente. Tenho experiência.
 
-Eunseo abriu o histórico da ocorrência original. Anexou a captura que fizera durante a manhã, as medições, as fotografias da instalação, a ordem entregue a Doyun e a confirmação dos testes finais.
+Enquanto os outros procuravam, Yoongi percorreu lentamente a divisão.
 
-Descreveu a causa imediata e a causa de planeamento. Registou a autorização para interromper o equipamento e a colaboração das equipas. Identificou o encerramento prematuro da primeira ocorrência como uma falha de processo, separada do problema técnico.
+O carrinho do senhor Choi tinha uma característica que Sunhee não mencionara. A roda substituída produzia um pequeno estalido a cada volta, devido a uma deformação no revestimento. Ele ouvira aquele som durante anos, nos corredores, antes de ver o homem aparecer.
 
-No fim, acrescentou os nomes de Minjae, Seungah e Doyun.
+Pediu a Jungkook que empurrasse cada carrinho alguns metros.
 
-Enviou o relatório ao responsável de produção e aos chefes das três equipas.
+O primeiro não fez qualquer ruído.
 
-A resposta chegou quando já estava a guardar os auscultadores.
+O segundo guinchou.
 
-*O nível de detalhe parece excessivo para uma ocorrência sem impacto no espectáculo.*
+O terceiro parecia precisar de uma intervenção divina.
 
-Eunseo releu a mensagem. Depois respondeu:
+O quarto produziu um estalido regular.
 
-*O espectáculo não foi afectado porque a ocorrência foi identificada e corrigida. O relatório explica como.*
+Yoongi levantou a mão.
 
-Não recebeu resposta naquela noite.
+Jungkook parou.
 
-Duas semanas depois, chegou a outro recinto. A empresa de iluminação era a mesma. O produtor executivo era outro. Minjae estava a etiquetar cabos quando Doyun apareceu com uma caixa de apoios de isolamento.
+A pega tinha fita cinzenta, não azul.
 
-— Mandaram isto com a unidade — disse.
+Sunhee aproximou-se.
 
-Mostrou-lhe a nova ordem de montagem.
+— É esse! Trocaram a fita na semana passada.
 
-Havia uma planta actualizada, uma indicação para verificar as folgas da estrutura e um campo de validação conjunta das equipas de som e iluminação.
+O carrinho estava vazio.
 
-O nome de Eunseo não aparecia em parte nenhuma.
+Contudo, numa das extremidades da plataforma inferior, Taehyung encontrou uma etiqueta verde rasgada, presa a um pequeno fragmento de fita-cola.
 
-Também não precisava de aparecer.
+— O que diz?
 
-Minjae trouxe-lhe o tablet com o primeiro teste concluído. Ela verificou a medição, ouviu os auscultadores e assinou a validação.
+Namjoon aproximou a lanterna.
 
-Desta vez, era mesmo a sua assinatura.
+Restavam duas letras e um número.
+
+*...OM 3.*
+
+— Room 3? — sugeriu Jungkook.
+
+— Sala três — concordou Namjoon.
+
+Sunhee abanou a cabeça.
+
+— A sala três está em obras. Não levaram nada para lá.
+
+Yoongi pegou na etiqueta.
+
+Olhou para o carrinho.
+
+Depois olhou para Jin.
+
+Apontou para a sua barriga.
+
+Jin ficou ofendido.
+
+— O que é que a minha barriga tem a ver com isto?
+
+Yoongi apontou para a porta.
+
+Jin olhou na direcção indicada.
+
+— Comida?
+
+Yoongi assentiu.
+
+Hoseok encontrou a resposta primeiro.
+
+— A copa?
+
+Sunhee ficou imóvel.
+
+— A copa três. Usávamos essas etiquetas para identificar as caixas de louça.
+
+Jin levantou os braços.
+
+— Finalmente, uma área em que sou qualificado.
+
+***
+
+A copa três ficava junto às antigas salas de gravação. A porta estava aberta e a funcionária responsável autorizou a busca, depois de Sunhee explicar o sucedido.
+
+Encontraram caixas de chá, chávenas de café, um conjunto de pratos, duas chaleiras e uma caixa de madeira exactamente do tamanho descrito.
+
+Sunhee abriu-a.
+
+Lá dentro estava uma cassete.
+
+Jungkook soltou um grito de vitória.
+
+Jimin abraçou Taehyung.
+
+Jin declarou oficialmente encerrada a operação.
+
+Yoongi aproximou-se.
+
+Olhou para a cassete.
+
+Abanou a cabeça.
+
+— Não?! — exclamaram os restantes quase em simultâneo.
+
+Sunhee examinou a etiqueta da fita.
+
+— Tem razão. Esta é uma gravação de uma reunião de condomínio.
+
+Jin estendeu a mão.
+
+— Talvez seja boa. Há reuniões de condomínio com bastante drama.
+
+A senhora riu-se.
+
+A caixa era idêntica àquela que procurava porque pertencia ao mesmo conjunto. O senhor Choi tinha comprado várias numa feira de artigos em segunda mão e utilizado cada uma para guardar gravações diferentes.
+
+Sunhee lembrou-se então de que, antes de levar o carrinho para a sala de reuniões, o tinha deixado junto à copa. Uma colega recolhera os materiais destinados àquela divisão.
+
+Talvez também tivesse retirado a caixa errada.
+
+Yoongi apontou para as etiquetas nas caixas.
+
+Jimin e Taehyung começaram a verificá-las. Uma indicava a copa três. Outra, a sala de arquivo. Uma terceira, a sala de descanso dos funcionários.
+
+A funcionária da copa confirmou que enviara as caixas sem destinatário identificado para a sala de descanso.
+
+Restava uma divisão.
+
+Mas, antes que pudessem sair, as luzes acenderam-se.
+
+A ventilação regressou com um suspiro colectivo das máquinas.
+
+O telemóvel de Hoseok tocou. O carro estava à espera.
+
+— Temos de ir.
+
+Yoongi olhou para Sunhee.
+
+Depois para Hoseok.
+
+Hoseok conhecia aquele olhar.
+
+— Cinco minutos.
+
+Yoongi levantou cinco dedos.
+
+— Nem seis.
+
+***
+
+A sala de descanso cheirava a chá de cevada e a detergente.
+
+Sobre uma estante estavam os objectos encontrados durante a mudança: um guarda-chuva, três canecas, uma fotografia de uma equipa de funcionários e duas caixas de madeira.
+
+Sunhee aproximou-se da segunda.
+
+Tinha uma pequena marca circular no tampo, deixada por uma chávena quente.
+
+Abriu-a.
+
+A cassete estava lá.
+
+No rótulo, escrito à mão, lia-se:
+
+*Em casa, domingo.*
+
+— É esta.
+
+Yoongi sorriu.
+
+Sunhee apertou-lhe o braço.
+
+— Sabia que tu te ias lembrar do carrinho.
+
+Ele deu de ombros.
+
+Jungkook, que estava a espreitar por cima do ombro de Jimin, perguntou se podiam ouvir a fita.
+
+— O gravador ficou em casa — explicou a senhora.
+
+Yoongi escreveu alguma coisa no telemóvel. Mostrou o ecrã a Jungkook.
+
+— O quê? Ainda tens um?
+
+Assentiu.
+
+Jin olhou para Hoseok.
+
+— Estamos oficialmente atrasados para jantar.
+
+— Sete minutos — respondeu Hoseok.
+
+— O silêncio não tem relógio?
+
+Yoongi apontou para o relógio de Hoseok.
+
+— Tem. Está aqui.
+
+— Não me provoques.
+
+***
+
+No estúdio, Yoongi encontrou um leitor de cassetes dentro de uma gaveta.
+
+Verificou o estado exterior da fita e colocou-a no aparelho. Sunhee sentou-se numa cadeira.
+
+Os outros seis aproximaram-se.
+
+Primeiro ouviram um pequeno sopro. Depois uma voz de criança, que contava até dez e se enganava no sete. Alguém, ao fundo, ria-se. Ouviu-se um prato a cair, seguido de uma exclamação feminina.
+
+Sunhee tapou a boca.
+
+— Sou eu.
+
+A gravação continuou. O piano entrou devagar. O senhor Choi começou a tocar.
+
+Yoongi reconheceu a melodia.
+
+Abriu uma gaveta, retirou um caderno antigo e procurou entre as folhas. Encontrou a partitura, dobrada ao meio, com as notas escritas à mão.
+
+Entregou-a a Sunhee.
+
+A senhora examinou o papel.
+
+— Guardaste isto?
+
+Yoongi assentiu.
+
+Ela voltou a olhar para a cassete.
+
+— Ele dizia que um dos rapazes gostava desta música. Nunca me disse qual.
+
+Namjoon sorriu.
+
+Jimin encostou-se a Jungkook.
+
+Taehyung pediu autorização para gravar uma fotografia da partitura, não da cassete. Sunhee concordou. Jin sugeriu que fizessem uma cópia digital da fita para a neta, de maneira a não dependerem do gravador antigo.
+
+Yoongi apontou para Jin.
+
+Depois para o computador.
+
+Jin percebeu.
+
+— Fazes tu a cópia?
+
+Assentiu.
+
+— E eu encomendo jantar?
+
+Outro aceno.
+
+— Excelente divisão de competências.
+
+Sunhee telefonou ao marido. Colocou a chamada em alta-voz.
+
+— Encontrei a tua cassete.
+
+Do outro lado ouviu-se uma gargalhada.
+
+— Estava a dizer à miúda que tínhamos perdido a única gravação em que ela conseguia ouvir a mãe quando era pequenina.
+
+— O rapaz do café encontrou-a.
+
+Houve uma pausa.
+
+— O que nunca falava?
+
+Os seis olharam para Yoongi.
+
+Yoongi olhou para o tecto.
+
+Jin inclinou-se sobre o telemóvel.
+
+— Esse mesmo. Ainda não melhorou.
+
+O senhor Choi riu-se.
+
+— Pergunta-lhe se ainda toma café sem açúcar.
+
+Yoongi aproximou-se do telefone.
+
+— Tomo.
+
+Jungkook levou a mão ao peito.
+
+— Ele falou!
+
+Jimin deu-lhe uma cotovelada.
+
+***
+
+Sunhee foi para casa com a cassete, a partitura original que Yoongi lhe devolvera e a promessa de receber uma cópia digital. Yoongi tinha-lhe pedido autorização para conservar uma fotografia da partitura. Ela dissera que sim.
+
+Os sete jantaram no estúdio.
+
+O quadrado de fita branca continuava junto ao sofá.
+
+Taehyung acrescentou uma folha à placa inicial.
+
+**DEPARTAMENTO DE COMUNICAÇÃO NÃO VERBAL.**
+
+Jin colocou outra:
+
+**ATENDIMENTO POR MARCAÇÃO.**
+
+Jungkook pegou num marcador.
+
+— Temos de aprender a língua.
+
+Virou-se para Namjoon e reproduziu um dos movimentos de cabeça de Yoongi.
+
+— O que significa isto?
+
+— Depende do contexto.
+
+Repetiu-o, desta vez com uma sobrancelha levantada.
+
+— E isto?
+
+— Significa que devias parar.
+
+Hoseok começou a rir.
+
+Jimin tentou imitar a expressão que Yoongi fizera quando Jungkook pusera o pé dentro do quadrado.
+
+Taehyung avaliou a imitação com a seriedade de um professor de representação.
+
+— Falta desilusão.
+
+— Não é desilusão — corrigiu Jin. — É a consciência de que lhe estás a fazer perder tempo.
+
+Yoongi continuou a comer.
+
+Jungkook fez mais uma tentativa.
+
+— Agora?
+
+Yoongi levantou os olhos.
+
+Os seis responderam em coro:
+
+— CALA-TE!
+
+A gargalhada de Jin ouviu-se no corredor.
+
+Yoongi pousou os pauzinhos. Retirou a placa do chão, dobrou-a e colocou-a sobre a mesa.
+
+Depois arrancou uma das tiras de fita, deslocou-a alguns centímetros e voltou a colá-la.
+
+— O que estás a fazer? — perguntou Jimin.
+
+Yoongi apontou para o novo espaço dentro do quadrado.
+
+Era suficiente para mais uma pessoa.
+
+Jimin sentou-se ao lado dele.
+
+Jungkook protestou.
+
+Yoongi arrancou a fita seguinte.
+
+Hoseok percebeu o que estava a acontecer e começou a deslocar as cadeiras. Namjoon trouxe a sua. Taehyung sentou-se no chão. Jin instalou-se com o prato sobre os joelhos.
+
+O metro quadrado desapareceu debaixo de sete pares de pernas.
+
+Durante alguns minutos ninguém disse nada.
+
+Comeram.
+
+Do computador, onde Yoongi preparava a transferência da gravação, ouviu-se novamente a menina a contar até dez.
+
+Quando chegou ao sete, enganou-se.
+
+Jungkook riu-se baixinho.
+
+Yoongi empurrou para ele a última fatia de maçã que tinha no prato.
+
+Jungkook aceitou-a.
+
+Não perguntou porquê.
+
+Não precisava.
+
+Era o único departamento daquele edifício onde sete pessoas conseguiam manter uma conversa sem abrir a boca.
+
+Pelo menos durante quinze segundos.
+
+— Hyung, posso ficar com a fita adesiva?
+
+Yoongi fechou os olhos.
+
+E os outros seis desataram a rir.
