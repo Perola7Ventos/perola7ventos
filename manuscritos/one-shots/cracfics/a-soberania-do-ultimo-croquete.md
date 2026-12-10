@@ -1,14 +1,14 @@
-# A Soberania do Último Mandu
+# A Soberania do Último Croquete
 
 **Categoria:** cracfics · One-Shot
 
-**Estado:** Rascunho integral — por ler e aprovar. Não autorizado para publicação.
+**Estado:** Rascunho integral, versão 3. A aguardar leitura e aval. Não autorizado para publicação.
 
-**Sinopse:** Sete pessoas, uma caixa de mandu e uma disputa internacional que exige arbitragem.
+**Sinopse:** Sete pessoas, uma caixa de croquetes e uma disputa internacional que exige arbitragem.
 
 ---
 
-Jin encontrou o último mandu dentro da caixa: um pequeno pastel coreano de massa fina, recheado de carne e legumes.
+Jin encontrou o último croquete dentro da caixa.
 
 Não era particularmente grande, nem tinha uma forma excepcional. Era, contudo, o único sobrevivente de um jantar que começara com quarenta e dois.
 
@@ -52,27 +52,27 @@ Hoseok, entretanto, decidiu que a distribuição tinha de respeitar o mérito. P
 
 — Eu. Favorece os grupos que não são eu.
 
-Taehyung apresentou uma alternativa: oferecer o mandu a alguém que nunca tivesse provado um. Durante alguns segundos, pareceu uma solução generosa. Depois percebeu-se que todos já tinham provado mandu e que não havia mais ninguém na sala.
+Taehyung apresentou uma alternativa: oferecer o croquete a alguém que nunca tivesse provado um. Durante alguns segundos, pareceu uma solução generosa. Depois percebeu-se que todos já tinham provado croquetes e que não havia mais ninguém na sala.
 
-Foi então que Jimin escreveu no topo da folha: CONVENÇÃO DE SEUL SOBRE O ÚLTIMO MANDU.
+Foi então que Jimin escreveu no topo da folha: CONVENÇÃO DE SEUL SOBRE O ÚLTIMO CROQUETE.
 
 Namjoon pousou o livro.
 
 — Não.
 
-— Artigo primeiro — anunciou Jimin. — Nenhum membro poderá apoderar-se do mandu por meios coercivos.
+— Artigo primeiro — anunciou Jimin. — Nenhum membro poderá apoderar-se do croquete por meios coercivos.
 
 Jungkook, que tinha acabado de estender a mão, recolheu-a.
 
 — Não havia meios coercivos. Havia fome.
 
-— Artigo segundo — continuou Jimin. — O mandu deve permanecer em território neutro.
+— Artigo segundo — continuou Jimin. — O croquete deve permanecer em território neutro.
 
 Jin colocou a caixa no centro da mesa.
 
 — Que fique registado que cedo temporariamente a administração.
 
-Hoseok apareceu com uma pequena bandeira feita de um guardanapo e um palito. Taehyung decretou que a mesa passava a chamar-se República Autónoma de Mandu.
+Hoseok apareceu com uma pequena bandeira feita de um guardanapo e um palito. Taehyung decretou que a mesa passava a chamar-se República Autónoma de Croquete.
 
 Namjoon pediu que não utilizassem objectos pontiagudos em negociações alimentares.
 
@@ -86,7 +86,7 @@ Yoongi levantou-se.
 
 Saiu.
 
-O primeiro procedimento eleitoral foi interrompido porque Jungkook votou três vezes. O segundo falhou porque Jin exigiu direito de veto. O terceiro terminou quando Taehyung votou no próprio mandu, alegando que este era a única parte sem representação.
+O primeiro procedimento eleitoral foi interrompido porque Jungkook votou três vezes. O segundo falhou porque Jin exigiu direito de veto. O terceiro terminou quando Taehyung votou no próprio croquete, alegando que este era a única parte sem representação.
 
 Namjoon tentou dividir o alimento em sete partes iguais.
 
@@ -100,15 +100,15 @@ Jin protestou.
 
 — Isto é uma fronteira colonial.
 
-— É massa recheada! — respondeu Namjoon.
+— É um croquete! — respondeu Namjoon.
 
-Jimin propôs medir os pedaços numa balança de cozinha. Jungkook procurou-a. Taehyung sugeriu que a desigualdade fosse compensada com molho de soja.
+Jimin propôs medir os pedaços numa balança de cozinha. Jungkook procurou-a. Taehyung sugeriu que a desigualdade fosse compensada com mostarda.
 
 Quando Yoongi regressou, a sala tinha uma bandeira, uma constituição com seis artigos e um mapa territorial desenhado num guardanapo.
 
 Pousou o café.
 
-— Onde está o mandu?
+— Onde está o croquete?
 
 Todos apontaram para a caixa.
 
