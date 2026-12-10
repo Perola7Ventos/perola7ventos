@@ -81,12 +81,17 @@
       "title": "Alice e o Espelho Número Sete",
       "category": "crossovers",
       "path": "one-shots/crossovers/alice-e-o-espelho-numero-sete.md",
-      "status": "pending_author_review",
+      "status": "approved_publication_committed",
       "words": 3470,
       "previous_title": "Alice e a Porta Número Sete",
       "revision": 2,
       "previous_revision": "ea0a269dba8bf038f78de9a75bb3150e127f7f93",
-      "editorial_note": "Alice adulta atravessa o espelho, não um armário; versão de fantasia sombria com terror e personagens dos dois livros de Carroll. Mantida a ideia dos quatro segundos de silêncio."
+      "editorial_note": "Alice adulta atravessa o espelho, não um armário; versão de fantasia sombria com terror e personagens dos dois livros de Carroll. Mantida a ideia dos quatro segundos de silêncio.",
+      "approval_date": "2026-12-10",
+      "publication_commit": "aec57b089f0213138adba9a4707b20557e3f55b7",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/crossovers/alice-e-o-espelho-numero-sete/",
+      "published_revision": 2,
+      "published_source_blob_sha": "17725a48fad894148b63608f157d3776a7e11ee8"
     },
     {
       "title": "Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?",
