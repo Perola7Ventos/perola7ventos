@@ -242,7 +242,7 @@ Hoseok olhou para o mapa.
 
 A senhora Seo regressou ao escritório com uma mensagem do patrocinador.
 
-A empresa chamava-se Grupo Haneul, uma organização ficcional que financiava iniciativas culturais e comerciais na cidade. Pretendia apoiar a emissão final e oferecer equipamento à estação.
+A empresa chamava-se Grupo Haneul e financiava iniciativas culturais e comerciais na cidade. Pretendia apoiar a emissão final e oferecer equipamento à estação.
 
 A proposta financeira era consideravelmente superior ao valor que a rádio podia gastar naquela semana.
 

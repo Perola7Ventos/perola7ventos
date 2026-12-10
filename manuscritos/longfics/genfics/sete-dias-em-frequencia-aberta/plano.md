@@ -34,10 +34,10 @@ Documento de trabalho. Não constitui texto final nem autorização de publicaç
 
 16. **O festival impossível** — As condições meteorológicas obrigam a abandonar o formato previsto sem cancelar a participação do bairro. (Texto escrito)
 
-17. **Sete microfones, nenhum protagonista** — Cada membro prepara uma parte do novo programa e a equipa reúne os convidados. (Por escrever)
+17. **Sete microfones, nenhum protagonista** — Cada membro prepara uma parte do novo programa e a equipa reúne os convidados. (Texto escrito)
 
-18. **O minuto que faltava** — Um erro de sincronização ameaça a emissão final; os sete resolvem-no em conjunto. (Por escrever)
+18. **O minuto que faltava** — Um erro de sincronização ameaça a emissão final; os sete resolvem-no em conjunto. (Texto escrito)
 
-19. **Em directo** — O festival acontece, incluindo as rádios concorrentes, num espectáculo sonoro original. (Por escrever)
+19. **Em directo** — O festival acontece, incluindo as rádios concorrentes, num espectáculo sonoro original. (Texto escrito)
 
-20. **A frequência fica aberta** — O concurso termina, os resultados têm consequências concretas e a rádio continua o seu caminho. (Por escrever)
+20. **A frequência fica aberta** — O concurso termina, os resultados têm consequências concretas e a rádio continua o seu caminho. (Texto escrito)

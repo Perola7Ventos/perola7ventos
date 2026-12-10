@@ -2,7 +2,7 @@
 
 **Categoria:** GenFics · Longfic
 
-**Estado:** Em desenvolvimento. 16 de 20 capítulos integrais escritos; sem autorização para publicação.
+**Estado:** Obra integral concluída: 20 de 20 capítulos. A aguardar revisão e aval da autora. Não autorizada para publicação.
 
 **Sinopse:** Os BTS aceitam dirigir durante uma semana uma pequena rádio de bairro em Seul, sem utilizar a fama do grupo como atalho. Quando um concurso entre rádios independentes ameaça transformar a experiência numa disputa de audiências, os sete descobrem que fazer rádio significa muito mais do que escolher música. Entre telefonemas inesperados, reportagens de rua, rivalidades, programas nocturnos e um festival transmitido em directo, cada um terá de encontrar a sua própria voz.
 
@@ -26,7 +26,11 @@
 - [14. Uma estação contra outra](capitulo-14.md)
 - [15. A noite dos auscultadores](capitulo-15.md)
 - [16. O festival impossível](capitulo-16.md)
+- [17. Sete microfones, nenhum protagonista](capitulo-17.md)
+- [18. O minuto que faltava](capitulo-18.md)
+- [19. Em directo](capitulo-19.md)
+- [20. A frequência fica aberta](capitulo-20.md)
 
 ## Estado editorial
 
-A estrutura de 20 capítulos consta do plano separado. Os capítulos planeados não são manuscritos concluídos.
+Os vinte capítulos estão integralmente escritos. O plano separado é um documento de trabalho. A versão integral aguarda leitura e aprovação.

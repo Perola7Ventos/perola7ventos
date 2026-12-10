@@ -216,11 +216,7 @@ Hoseok olhou para ele.
 
 Jin ficou satisfeito.
 
-— Demoraste nove capítulos.
-
-— Nove o quê?
-
-— Nove reuniões. Não interessa.
+— Demoraste uma quantidade preocupante de reuniões.
 
 O novo horário tinha menos actividades simultâneas e mais espaço entre elas. Em vez de convidar toda a gente para ocupar a praça ao mesmo tempo, a equipa organizaria pequenos segmentos, alguns presenciais e outros gravados.
 

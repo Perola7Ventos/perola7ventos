@@ -242,11 +242,11 @@
       "title": "Sete Dias em Frequência Aberta",
       "category": "genfics",
       "path": "longfics/genfics/sete-dias-em-frequencia-aberta/README.md",
-      "status": "in_development",
-      "complete": false,
+      "status": "pending_author_review",
+      "complete": true,
       "planned_chapters": 20,
-      "chapter_count": 16,
-      "words": 20826,
+      "chapter_count": 20,
+      "words": 25497,
       "chapters": [
         {
           "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-01.md",
@@ -300,7 +300,7 @@
           "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-09.md",
           "title": "As regras de Hoseok",
           "number": 9,
-          "words": 1040
+          "words": 1034
         },
         {
           "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-10.md",
@@ -318,7 +318,7 @@
           "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-12.md",
           "title": "O mapa das coisas que se ouvem",
           "number": 12,
-          "words": 1165
+          "words": 1162
         },
         {
           "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-13.md",
@@ -343,11 +343,37 @@
           "title": "O festival impossível",
           "number": 16,
           "words": 1187
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-17.md",
+          "title": "Sete microfones, nenhum protagonista",
+          "number": 17,
+          "words": 1065
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-18.md",
+          "title": "O minuto que faltava",
+          "number": 18,
+          "words": 888
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-19.md",
+          "title": "Em directo",
+          "number": 19,
+          "words": 1218
+        },
+        {
+          "path": "longfics/genfics/sete-dias-em-frequencia-aberta/capitulo-20.md",
+          "title": "A frequência fica aberta",
+          "number": 20,
+          "words": 1509
         }
       ],
       "outline_path": "longfics/genfics/sete-dias-em-frequencia-aberta/plano.md",
       "publication_policy": "explicit_author_approval_required",
-      "synopsis": "Os BTS aceitam dirigir durante uma semana uma pequena rádio de bairro em Seul, sem utilizar a fama do grupo como atalho. Quando um concurso entre rádios independentes ameaça transformar a experiência numa disputa de audiências, os sete descobrem que fazer rádio significa muito mais do que escolher música. Entre telefonemas inesperados, reportagens de rua, rivalidades, programas nocturnos e um festival transmitido em directo, cada um terá de encontrar a sua própria voz."
+      "synopsis": "Os BTS aceitam dirigir durante uma semana uma pequena rádio de bairro em Seul, sem utilizar a fama do grupo como atalho. Quando um concurso entre rádios independentes ameaça transformar a experiência numa disputa de audiências, os sete descobrem que fazer rádio significa muito mais do que escolher música. Entre telefonemas inesperados, reportagens de rua, rivalidades, programas nocturnos e um festival transmitido em directo, cada um terá de encontrar a sua própria voz.",
+      "revision": 1,
+      "editorial_note": "Texto integral de 20 capítulos concluído. Revisão da autora apenas depois de concluída a obra; publicação depende de aval explícito. Pequenas correcções de continuidade nos capítulos 9 e 12, sem modificar o enredo."
     }
   ],
   "editorial_guidelines": {
