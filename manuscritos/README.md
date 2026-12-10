@@ -34,6 +34,6 @@ Objectivo editorial: 35 One-Shots e 10 Longfics por cada uma das seis categorias
 
 ## Lote 003 — 10/12/2026
 
-- [Uma Mesa para Três](one-shots/fanfics/uma-mesa-para-tres.md) — One-Shot longa; aguarda leitura e aval. Nova história construída segundo a premissa da autora; substitui integralmente os manuscritos rejeitados.
+- [Uma Mesa para Três](one-shots/fanfics/uma-mesa-para-tres.md) — V2 aprovada em 10/12/2026; [página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fanfics/uma-mesa-para-tres/).
 
 **Orientação editorial actualizada:** mesmo as One-Shots devem ter uma narrativa completa, substancial e desenvolvida, com espaço para personagens, conflitos, consequências e resolução. Privilegiar profundidade em vez da quantidade por lote. Não impor extensão artificial nem alterar obras já aprovadas.

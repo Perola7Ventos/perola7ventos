@@ -2,7 +2,7 @@
 
 **Categoria:** FanFics · One-Shot
 
-**Estado:** Rascunho integral, versão 2. A aguardar leitura e aval. Não autorizado para publicação.
+**Estado:** Versão 2 aprovada para publicação em 10/12/2026. [Página pública](https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fanfics/uma-mesa-para-tres/).
 
 **Sinopse:** Três ARMY portuguesas encontram Jin, Yoongi e Hoseok num restaurante em Seul, acompanhados por Mr. Lee, managers e staff. Quando sasaengs invadem a sala e tentam agarrar e filmar os membros sem consentimento, as três intervêm: protegem outros clientes, colaboram com a segurança e desviam a atenção dos invasores durante a retirada dos artistas.
 

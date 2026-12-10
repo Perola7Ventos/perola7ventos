@@ -202,7 +202,7 @@
       "title": "Uma Mesa para Três",
       "category": "fanfics",
       "path": "one-shots/fanfics/uma-mesa-para-tres.md",
-      "status": "pending_author_review",
+      "status": "approved_publication_committed",
       "words": 4878,
       "revision": 2,
       "batch": "003",
@@ -211,7 +211,12 @@
       "earlier_rejected_title": "A Mala que Chegou a Busan",
       "editorial_note": "Revisão integral segundo a autora: três portuguesas, narradora sem nome, Maria e Mariana; intrusão efectiva, contacto físico não consentido, empurrões, danos no restaurante, intervenção activa e coordenada com a segurança, desvio de atenção durante a retirada dos membros, polícia e testemunhos. Humor e desfecho construtivo.",
       "previous_title": "Uma Mesa para Seis",
-      "previous_revision": "c1d17e42f4d974e66b0cf4fdf9d22b08c4367813"
+      "previous_revision": "c1d17e42f4d974e66b0cf4fdf9d22b08c4367813",
+      "approval_date": "2026-12-10",
+      "publication_commit": "a7c8f46c9ad495e04157424340139737ff4cff07",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/one-shots/fanfics/uma-mesa-para-tres/",
+      "published_revision": 2,
+      "published_source_blob_sha": "6ca2e6aba977e81ed3ac3fdec824d4c94a83742a"
     }
   ],
   "longfics": [
