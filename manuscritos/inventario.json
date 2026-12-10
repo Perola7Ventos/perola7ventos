@@ -130,5 +130,24 @@
       "published_source_blob_sha": "d75000e7e693fa1c568948a2c3aaf80a3b3a0bd3"
     }
   ],
-  "longfics": []
+  "longfics": [
+    {
+      "title": "A Lenda da Pérola dos Sete Ventos",
+      "subtitle": "Crónicas de um mundo que aprendeu a sentir outra vez",
+      "category": "fusionfics",
+      "path": "obras-originais/a-lenda-da-perola-dos-sete-ventos.md",
+      "status": "approved_publication_committed",
+      "words": 6651,
+      "chapter_count": 9,
+      "prologue": true,
+      "epilogue": true,
+      "complete": true,
+      "original_blob_sha": "a14326b46ec4daa204337b3b6c1b069957c3acb2",
+      "origin": "arquivo-historias-2026-12-07",
+      "approval_date": "2026-12-10",
+      "publication_commit": "6c240de26f56ca7a0dcf0bb37c7fe8cce7fd1398",
+      "publication_url": "https://perola7ventos.github.io/perola7ventos/echos-of-ink/ink-fiction/longfics/fusionfics/a-lenda-da-perola-dos-sete-ventos/",
+      "editorial_exception": "Obra fundadora publicada integralmente com 9 capítulos, prólogo e epílogo, por classificação explícita da autora. Não se aplica o mínimo de 20 capítulos a esta obra recuperada."
+    }
+  ]
 }
