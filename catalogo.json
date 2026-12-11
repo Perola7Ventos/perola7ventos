@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "oneshots": [
     {
       "title": "Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?",
@@ -136,6 +136,270 @@
       "status": "published",
       "revision": 2,
       "source_blob_sha": "6ca2e6aba977e81ed3ac3fdec824d4c94a83742a"
+    },
+    {
+      "title": "O Lugar que Ficou por Ocupar",
+      "category": "fanfics",
+      "slug": "o-lugar-que-ficou-por-ocupar",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/o-lugar-que-ficou-por-ocupar/",
+      "synopsis": "Uma cadeira a mais abre espaço para um jantar inesperado.",
+      "status": "published"
+    },
+    {
+      "title": "A Fotografia que Não Tirámos",
+      "category": "fanfics",
+      "slug": "a-fotografia-que-nao-tiramos",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/a-fotografia-que-nao-tiramos/",
+      "synopsis": "Uma ARMY portuguesa descobre que a melhor recordação de uma viagem pode ser precisamente aquela que não guarda no telemóvel.",
+      "status": "published"
+    },
+    {
+      "title": "A Última Nota Antes do Amanhecer",
+      "category": "genfics",
+      "slug": "a-ultima-nota-antes-do-amanhecer",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/a-ultima-nota-antes-do-amanhecer/",
+      "synopsis": "Durante uma noite de ensaios, os sete descobrem uma gravação que nenhum deles se lembra de ter feito.",
+      "status": "published"
+    },
+    {
+      "title": "O Clube das Cartas Sem Destinatário",
+      "category": "genfics",
+      "slug": "o-clube-das-cartas-sem-destinatario",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/o-clube-das-cartas-sem-destinatario/",
+      "synopsis": "Seis estranhos encontram uma caixa de cartas anónimas e tornam-se amigos sem saber quem escreveu a primeira.",
+      "status": "published"
+    },
+    {
+      "title": "Arquivo das Vozes na Bancada",
+      "category": "genfics",
+      "slug": "arquivo-das-vozes-na-bancada",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/arquivo-das-vozes-na-bancada/",
+      "synopsis": "Um microfone antigo leva a equipa a distinguir memórias de gravações autorizadas.",
+      "status": "published"
+    },
+    {
+      "title": "A Oitava Corrente",
+      "category": "genfics",
+      "slug": "a-oitava-corrente",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/a-oitava-corrente/",
+      "synopsis": "Uma corrente marítima inesperada aproxima ciência e imaginação.",
+      "status": "published"
+    },
+    {
+      "title": "A Última Luz da Sala C",
+      "category": "genfics",
+      "slug": "a-ultima-luz-da-sala-c",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/a-ultima-luz-da-sala-c/",
+      "synopsis": "O último piano de um estúdio guarda a história de quem cuidou dele.",
+      "status": "published"
+    },
+    {
+      "title": "O Trilho Fora do Mapa",
+      "category": "genfics",
+      "slug": "o-trilho-fora-do-mapa",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/o-trilho-fora-do-mapa/",
+      "synopsis": "Uma caminhada ensina o valor de respeitar um caminho que a natureza reclama.",
+      "status": "published"
+    },
+    {
+      "title": "O Último Plano da Noite",
+      "category": "genfics",
+      "slug": "o-ultimo-plano-da-noite",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/o-ultimo-plano-da-noite/",
+      "synopsis": "Os sete membros dos BTS aceitam filmar um pequeno filme num antigo cinema antes de este fechar para obras. Uma falha no mecanismo do palco e a descoberta de uma sala desconhecida transformam um simples desafio de realização numa aventura cinematográfica.",
+      "status": "published"
+    },
+    {
+      "title": "A Auditoria Internacional das Plantas de Plástico",
+      "category": "cracfics",
+      "slug": "a-auditoria-internacional-das-plantas-de-plastico",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/a-auditoria-internacional-das-plantas-de-plastico/",
+      "synopsis": "Um escritório descobre que as plantas artificiais precisam de certificados de fotossíntese. A administração leva a norma demasiado a sério.",
+      "status": "published"
+    },
+    {
+      "title": "O Protocolo das 03:17",
+      "category": "cracfics",
+      "slug": "o-protocolo-das-03-17",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-protocolo-das-03-17/",
+      "synopsis": "O estúdio descobre um procedimento antigo que ninguém se lembrou de revogar.",
+      "status": "published"
+    },
+    {
+      "title": "O Dia em que Ninguém Reconheceu o Sol",
+      "category": "cracfics",
+      "slug": "o-dia-em-que-ninguem-reconheceu-o-sol",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-dia-em-que-ninguem-reconheceu-o-sol/",
+      "synopsis": "O Sol apresenta uma reclamação contra Hoseok e exige a sua identidade de volta.",
+      "status": "published"
+    },
+    {
+      "title": "A Greve Geral dos Guarda-Chuvas",
+      "category": "cracfics",
+      "slug": "a-greve-geral-dos-guarda-chuvas",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/a-greve-geral-dos-guarda-chuvas/",
+      "synopsis": "Os guarda-chuvas entram em greve e a cidade tem de negociar.",
+      "status": "published"
+    },
+    {
+      "title": "Ata Zero: O Dia em Falta",
+      "category": "cracfics",
+      "slug": "ata-zero-o-dia-em-falta",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/ata-zero-o-dia-em-falta/",
+      "synopsis": "Um dia desaparece do calendário e o almoço de Jin torna-se prova documental.",
+      "status": "published"
+    },
+    {
+      "title": "O Elevador que Parava em 1592",
+      "category": "fusionfics",
+      "slug": "o-elevador-que-parava-em-1592",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-elevador-que-parava-em-1592/",
+      "synopsis": "Uma arquivista descobre que o elevador do edifício liga uma Seul contemporânea a uma oficina de mapas de Joseon.",
+      "status": "published"
+    },
+    {
+      "title": "A Livraria das Estações Perdidas",
+      "category": "fusionfics",
+      "slug": "a-livraria-das-estacoes-perdidas",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/a-livraria-das-estacoes-perdidas/",
+      "synopsis": "Uma livraria guarda estações que os leitores julgavam ter perdido.",
+      "status": "published"
+    },
+    {
+      "title": "O Peso Exato de Uma Despedida",
+      "category": "fusionfics",
+      "slug": "o-peso-exato-de-uma-despedida",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-peso-exato-de-uma-despedida/",
+      "synopsis": "Uma balança impossível revela o peso das despedidas que não cabem numa mala.",
+      "status": "published"
+    },
+    {
+      "title": "O Carteiro de 1899",
+      "category": "fusionfics",
+      "slug": "o-carteiro-de-1899",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-carteiro-de-1899/",
+      "synopsis": "Um carteiro chega ao presente com uma carta atrasada mais de um século.",
+      "status": "published"
+    },
+    {
+      "title": "O Relógio da Livraria Impossível",
+      "category": "fusionfics",
+      "slug": "o-relogio-da-livraria-impossivel",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-relogio-da-livraria-impossivel/",
+      "synopsis": "Uma livraria possui um relógio que mede páginas em vez de horas.",
+      "status": "published"
+    },
+    {
+      "title": "O Museu das Coisas que Ainda Não Aconteceram",
+      "category": "fusionfics",
+      "slug": "o-museu-das-coisas-que-ainda-nao-aconteceram",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-museu-das-coisas-que-ainda-nao-aconteceram/",
+      "synopsis": "Numa cidade onde um museu conserva objectos de futuros possíveis, sete funcionários descobrem que uma peça aparentemente insignificante está a desaparecer de todas as versões do amanhã. Para salvar um futuro que nunca existiu, têm de descobrir quem o está a comprar.",
+      "status": "published"
+    },
+    {
+      "title": "Manual de Instruções para uma Segunda-Feira",
+      "category": "hybridfics",
+      "slug": "manual-de-instrucoes-para-uma-segunda-feira",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/manual-de-instrucoes-para-uma-segunda-feira/",
+      "synopsis": "Uma técnica recebe um manual escrito pelo futuro, uma reclamação do passado e uma segunda-feira que insiste em repetir-se.",
+      "status": "published"
+    },
+    {
+      "title": "Relatório de Incidente: Tempo 7",
+      "category": "hybridfics",
+      "slug": "relatorio-de-incidente-tempo-7",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/relatorio-de-incidente-tempo-7/",
+      "synopsis": "Sete híbridos descobrem que o tempo não pode ser igual para todos.",
+      "status": "published"
+    },
+    {
+      "title": "A Última Lanterna de Seul",
+      "category": "hybridfics",
+      "slug": "a-ultima-lanterna-de-seul",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/a-ultima-lanterna-de-seul/",
+      "synopsis": "Durante uma prova nocturna de orientação numa cidade de humanos e híbridos, os sete competem para encontrar uma lanterna que não aparece em nenhum mapa. A vantagem de cada espécie revela-se tão útil como a capacidade de suportar os hábitos das outras.",
+      "status": "published"
+    },
+    {
+      "title": "Quando a Livraria Encontrou o Mapa",
+      "category": "crossovers",
+      "slug": "quando-a-livraria-encontrou-o-mapa",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/quando-a-livraria-encontrou-o-mapa/",
+      "synopsis": "A Livraria das Estações Perdidas cruza-se com o bairro desaparecido de O Ponto Cego do Mapa.",
+      "status": "published"
+    },
+    {
+      "title": "Piratas das Caraíbas: O Infortúnio do Anjo Caído",
+      "category": "crossovers",
+      "slug": "piratas-das-caraibas-o-infortunio-do-anjo-caido",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/piratas-das-caraibas-o-infortunio-do-anjo-caido/",
+      "synopsis": "Jimin cai do Céu e Jack Sparrow descobre que até a eternidade tem problemas administrativos.",
+      "status": "published"
+    },
+    {
+      "title": "O Inventário das Horas Esquecidas",
+      "category": "crossovers",
+      "slug": "o-inventario-das-horas-esquecidas",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/o-inventario-das-horas-esquecidas/",
+      "synopsis": "O Doutor e os sete encontram no arquivo as horas que o calendário esqueceu.",
+      "status": "published"
+    },
+    {
+      "title": "A Costura do Lado de Dentro",
+      "category": "hybridfics",
+      "slug": "a-costura-do-lado-de-dentro",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/a-costura-do-lado-de-dentro/",
+      "synopsis": "Uma modista especializada em clientes híbridos recebe uma proposta comercial que a obrigaria a esconder as particularidades dos corpos para os quais trabalha. Um casaco de Inverno encomendado por Jimin acaba por mudar o rumo da oficina.",
+      "publication_date": "2026-12-11",
+      "status": "published"
+    },
+    {
+      "title": "A Segunda Tiragem",
+      "category": "fanfics",
+      "slug": "a-segunda-tiragem",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/a-segunda-tiragem/",
+      "synopsis": "Uma ARMY portuguesa organiza uma pequena edição de arte para ajudar uma associação de bairro. Quando a primeira tiragem sai com um defeito e o prazo aperta, descobre que manter uma promessa nem sempre significa entregar o objecto prometido.",
+      "publication_date": "2026-12-11",
+      "status": "published"
+    },
+    {
+      "title": "O Meridiano que Faltava",
+      "category": "crossovers",
+      "slug": "o-meridiano-que-faltava",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/o-meridiano-que-faltava/",
+      "synopsis": "Uma abertura residual no espaço de Nerea deixa passar o Nautilus do capitão Nemo. Para devolver o submarino ao seu oceano de origem, os exploradores da Estação Sete e o capitão terão de encontrar uma referência comum entre dois mundos que não partilham o mesmo céu.",
+      "note": "Crossover independente entre o universo original de A Estação das Marés Invertidas e Vinte Mil Léguas Submarinas, de Júlio Verne. Física e tecnologia especulativas.",
+      "publication_date": "2026-12-11",
+      "status": "published"
+    },
+    {
+      "title": "O Campeonato Nacional de Nuvens",
+      "category": "cracfics",
+      "slug": "o-campeonato-nacional-de-nuvens",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-campeonato-nacional-de-nuvens/",
+      "synopsis": "Uma competição de escultura culinária acaba com Jin a defender uma interpretação muito pessoal da palavra nuvem. Os sete descobrem que construir um doce monumental é mais fácil do que transportá-lo por um corredor estreito.",
+      "publication_date": "2026-12-11",
+      "status": "published"
+    },
+    {
+      "title": "O Lado Esquerdo da Mesa",
+      "category": "genfics",
+      "slug": "o-lado-esquerdo-da-mesa",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/o-lado-esquerdo-da-mesa/",
+      "synopsis": "Jungkook aceita participar num torneio amador de ténis de mesa e descobre que o seu parceiro tem uma ambição muito diferente da sua. Ganhar um jogo exige que ambos aprendam a construir um plano que queiram realmente executar.",
+      "publication_date": "2026-12-11",
+      "status": "published"
+    },
+    {
+      "title": "A Praça Sem Céu",
+      "category": "fusionfics",
+      "slug": "a-praca-sem-ceu",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/a-praca-sem-ceu/",
+      "synopsis": "Numa cidade orbital, um antigo átrio com vista para a Terra vai ser convertido num espaço comercial. Taehyung, responsável pelo desenho da nova praça, dispõe de um orçamento curto e de apenas uma janela que não pode multiplicar.",
+      "note": "Universo de ficção científica original, com infra-estruturas orbitais e tecnologias especulativas.",
+      "publication_date": "2026-12-11",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -197,6 +461,558 @@
       ],
       "original_blob_sha": "a14326b46ec4daa204337b3b6c1b069957c3acb2",
       "editorial_exception": "Obra original preservada; 9 capítulos, prólogo e epílogo, por classificação explícita da autora."
+    },
+    {
+      "title": "Antes do Resgate",
+      "category": "fanfics",
+      "slug": "antes-do-resgate",
+      "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/",
+      "synopsis": "Uma mulher descobre a verdade por trás do seu cativeiro e reclama o direito de reconstruir a própria vida.",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "Capítulo 1 A rua",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-1"
+        },
+        {
+          "title": "Capítulo 2 O telemóvel",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-2"
+        },
+        {
+          "title": "Capítulo 3 Sem rede",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-3"
+        },
+        {
+          "title": "Capítulo 4 O que ele sabia",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-4"
+        },
+        {
+          "title": "Capítulo 5 O sol",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-5"
+        },
+        {
+          "title": "Capítulo 6 O quarto",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-6"
+        },
+        {
+          "title": "Capítulo 7 As escolhas",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-7"
+        },
+        {
+          "title": "Capítulo 8 — A palavra errada",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-8"
+        },
+        {
+          "title": "Capítulo 9 — Sete mulheres",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-9"
+        },
+        {
+          "title": "Capítulo 10 — A mesa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-10"
+        },
+        {
+          "title": "Capítulo 11 — A primeira voz",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-11"
+        },
+        {
+          "title": "Capítulo 12 — O que não cabe numa desculpa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-12"
+        },
+        {
+          "title": "Capítulo 13 — O encontro que não aconteceu",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-13"
+        },
+        {
+          "title": "Capítulo 14 — Sem despedidas ensaiadas",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-14"
+        },
+        {
+          "title": "Capítulo 15 — A viagem de regresso",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-15"
+        },
+        {
+          "title": "Capítulo 16 — A vida não espera",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-16"
+        },
+        {
+          "title": "Capítulo 17 — O comunicado",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-17"
+        },
+        {
+          "title": "Capítulo 18 — Uma carta sem prazo",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-18"
+        },
+        {
+          "title": "Capítulo 19 — Sete lugares",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-19"
+        },
+        {
+          "title": "Capítulo 20 — Depois do resgate",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/antes-do-resgate/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "O Ponto Cego do Mapa",
+      "category": "genfics",
+      "slug": "o-ponto-cego-do-mapa",
+      "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/",
+      "synopsis": "Um bairro apagado dos mapas luta por reconhecimento sem abdicar da sua privacidade.",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "CAPÍTULO 01 / 20 — A rua sem número",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-1"
+        },
+        {
+          "title": "CAPÍTULO 02 / 20 — Uma linha sobre a água",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-2"
+        },
+        {
+          "title": "CAPÍTULO 03 / 20 — O endereço de Dona Celeste",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-3"
+        },
+        {
+          "title": "CAPÍTULO 04 / 20 — As pessoas entre as linhas",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-4"
+        },
+        {
+          "title": "CAPÍTULO 05 / 20 — O homem da chave mestra",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-5"
+        },
+        {
+          "title": "CAPÍTULO 06 / 20 — A fotografia incompleta",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-6"
+        },
+        {
+          "title": "CAPÍTULO 07 / 20 — Uma viagem de cinco minutos",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-7"
+        },
+        {
+          "title": "CAPÍTULO 08 / 20 — O silêncio do cadastro",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-8"
+        },
+        {
+          "title": "CAPÍTULO 09 / 20 — O lugar que não queria ser encontrado",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-9"
+        },
+        {
+          "title": "CAPÍTULO 10 / 20 — O muro de papel",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-10"
+        },
+        {
+          "title": "CAPÍTULO 11 / 20 — O mapa das manhãs",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-11"
+        },
+        {
+          "title": "CAPÍTULO 12 / 20 — A visita do investidor",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-12"
+        },
+        {
+          "title": "CAPÍTULO 13 / 20 — O debate da praça",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-13"
+        },
+        {
+          "title": "CAPÍTULO 14 / 20 — O erro no papel certo",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-14"
+        },
+        {
+          "title": "CAPÍTULO 15 / 20 — Uma carta que chegou",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-15"
+        },
+        {
+          "title": "CAPÍTULO 16 / 20 — A placa e a passagem",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-16"
+        },
+        {
+          "title": "CAPÍTULO 17 / 20 — O que fica fora",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-17"
+        },
+        {
+          "title": "CAPÍTULO 18 / 20 — A noite das janelas",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-18"
+        },
+        {
+          "title": "CAPÍTULO 19 / 20 — O compromisso de manutenção",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-19"
+        },
+        {
+          "title": "CAPÍTULO 20 / 20 — O ponto que escolheu ficar",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-ponto-cego-do-mapa/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "Sete Dias em Frequência Aberta",
+      "category": "genfics",
+      "slug": "sete-dias-em-frequencia-aberta",
+      "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/",
+      "synopsis": "Os BTS aceitam dirigir durante uma semana uma pequena rádio de bairro em Seul, sem utilizar a fama do grupo como atalho. Quando um concurso entre rádios independentes ameaça transformar a experiência numa disputa de audiências, os sete descobrem que fazer rádio significa muito mais do que escolher música. Entre telefonemas inesperados, reportagens de rua, rivalidades, programas nocturnos e um festival transmitido em directo, cada um terá de encontrar a sua própria voz.",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. Uma proposta sem câmaras",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-1"
+        },
+        {
+          "title": "2. O primeiro minuto",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-2"
+        },
+        {
+          "title": "3. A cidade que telefonou",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-3"
+        },
+        {
+          "title": "4. O proprietário das três panelas",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-4"
+        },
+        {
+          "title": "5. A guerra dos trinta segundos",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-5"
+        },
+        {
+          "title": "6. A voz do décimo andar",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-6"
+        },
+        {
+          "title": "7. O programa que não tinha música",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-7"
+        },
+        {
+          "title": "8. Jungkook contra o relógio",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-8"
+        },
+        {
+          "title": "9. As regras de Hoseok",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-9"
+        },
+        {
+          "title": "10. O convidado que trouxe quarenta pessoas",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-10"
+        },
+        {
+          "title": "11. A entrevista que mudou de assunto",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-11"
+        },
+        {
+          "title": "12. O mapa das coisas que se ouvem",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-12"
+        },
+        {
+          "title": "13. O patrocinador e a cláusula",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-13"
+        },
+        {
+          "title": "14. Uma estação contra outra",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-14"
+        },
+        {
+          "title": "15. A noite dos auscultadores",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-15"
+        },
+        {
+          "title": "16. O festival impossível",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-16"
+        },
+        {
+          "title": "17. Sete microfones, nenhum protagonista",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-17"
+        },
+        {
+          "title": "18. O minuto que faltava",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-18"
+        },
+        {
+          "title": "19. Em directo",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-19"
+        },
+        {
+          "title": "20. A frequência fica aberta",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/sete-dias-em-frequencia-aberta/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "Departamento de Autorizações Impossíveis",
+      "category": "cracfics",
+      "slug": "departamento-de-autorizacoes-impossiveis",
+      "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/",
+      "synopsis": "Sete requerentes, um departamento impossível e a burocracia que perdeu o juízo.",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "CAPÍTULO 01 / 20 — O formulário inicial",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-1"
+        },
+        {
+          "title": "CAPÍTULO 02 / 20 — O Piso Que Não Existe",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-2"
+        },
+        {
+          "title": "CAPÍTULO 03 / 20 — Audiência com o Original",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-3"
+        },
+        {
+          "title": "CAPÍTULO 04 / 20 — A Cláusula dos Sete",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-4"
+        },
+        {
+          "title": "CAPÍTULO 05 / 20 — O almoço condicionado",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-5"
+        },
+        {
+          "title": "CAPÍTULO 06 / 20 — A sala de espera da espera",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-6"
+        },
+        {
+          "title": "CAPÍTULO 07 / 20 — O requerimento de silêncio",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-7"
+        },
+        {
+          "title": "CAPÍTULO 08 / 20 — Arquivo morto, literalmente",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-8"
+        },
+        {
+          "title": "CAPÍTULO 09 / 20 — Um pedido sem quadrícula",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-9"
+        },
+        {
+          "title": "CAPÍTULO 10 / 20 — O balcão dos precedentes",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-10"
+        },
+        {
+          "title": "CAPÍTULO 11 / 20 — A comissão de uma pessoa",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-11"
+        },
+        {
+          "title": "CAPÍTULO 12 / 20 — O prazo que envelhecia",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-12"
+        },
+        {
+          "title": "CAPÍTULO 13 / 20 — O sindicato dos carimbos",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-13"
+        },
+        {
+          "title": "CAPÍTULO 14 / 20 — A auditoria do absurdo",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-14"
+        },
+        {
+          "title": "CAPÍTULO 15 / 20 — A saída provisória",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-15"
+        },
+        {
+          "title": "CAPÍTULO 16 / 20 — O original do Original",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-16"
+        },
+        {
+          "title": "CAPÍTULO 17 / 20 — A votação que não obrigava",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-17"
+        },
+        {
+          "title": "CAPÍTULO 18 / 20 — O último pedido impossível",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-18"
+        },
+        {
+          "title": "CAPÍTULO 19 / 20 — Sete assinaturas diferentes",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-19"
+        },
+        {
+          "title": "CAPÍTULO 20 / 20 — Sem autorização",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/departamento-de-autorizacoes-impossiveis/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "A Rua das Duas Horas",
+      "category": "fusionfics",
+      "slug": "a-rua-das-duas-horas",
+      "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/",
+      "synopsis": "Uma passagem liga duas ruas e sete homens ajudam a encontrar o caminho de regresso.",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "CAPÍTULO 01 / 20 — O minuto que se repetiu",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-1"
+        },
+        {
+          "title": "CAPÍTULO 02 / 20 — O cilindro sem inscrição",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-2"
+        },
+        {
+          "title": "CAPÍTULO 03 / 20 — Eun-seo",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-3"
+        },
+        {
+          "title": "CAPÍTULO 04 / 20 — A escada entre as imagens",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-4"
+        },
+        {
+          "title": "CAPÍTULO 05 / 20 — A partitura incompleta",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-5"
+        },
+        {
+          "title": "CAPÍTULO 06 / 20 — O Homem que Media a Chuva",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-6"
+        },
+        {
+          "title": "CAPÍTULO 07 / 20 — Sete Marcas na Pedra",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-7"
+        },
+        {
+          "title": "CAPÍTULO 08 / 20 — O Sino Antes do Som",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-8"
+        },
+        {
+          "title": "CAPÍTULO 09 / 20 — A Assembleia das Lanternas",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-9"
+        },
+        {
+          "title": "CAPÍTULO 10 / 20 — O Arquivo dos Dois Relógios",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-10"
+        },
+        {
+          "title": "CAPÍTULO 11 / 20 — Uma Carta que Atravessou Sem Corpo",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-11"
+        },
+        {
+          "title": "CAPÍTULO 12 / 20 — A Experiência que Não Fizeram",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-12"
+        },
+        {
+          "title": "CAPÍTULO 13 / 20 — A Mulher que Guardava o Segundo Caminho",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-13"
+        },
+        {
+          "title": "CAPÍTULO 14 / 20 — A Canção Falsa",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-14"
+        },
+        {
+          "title": "CAPÍTULO 15 / 20 — O Direito de Voltar",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-15"
+        },
+        {
+          "title": "CAPÍTULO 16 / 20 — A Corrente Debaixo do Chão",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-16"
+        },
+        {
+          "title": "CAPÍTULO 17 / 20 — O Compasso Vazio",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-17"
+        },
+        {
+          "title": "CAPÍTULO 18 / 20 — A Última Travessia",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-18"
+        },
+        {
+          "title": "CAPÍTULO 19 / 20 — A Carta que Ficou na Janela",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-19"
+        },
+        {
+          "title": "CAPÍTULO 20 / 20 — O Minuto Seguinte",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-rua-das-duas-horas/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "A Cidade que Desaprendeu a Dizer Não",
+      "category": "fusionfics",
+      "slug": "a-cidade-que-desaprendeu-a-dizer-nao",
+      "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/",
+      "synopsis": "Uma cidade que confunde concordância com felicidade reaprende o direito de escolher.",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "CAPÍTULO 01 / 20 — Uma resposta obrigatória",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-1"
+        },
+        {
+          "title": "CAPÍTULO 02 / 20 — O Dicionário das Páginas Vazias",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-2"
+        },
+        {
+          "title": "CAPÍTULO 03 / 20 — A Praça dos Quadrados",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-3"
+        },
+        {
+          "title": "CAPÍTULO 04 / 20 — O Formulário do Consentimento",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-4"
+        },
+        {
+          "title": "CAPÍTULO 05 / 20 — O Vocabulário do Silêncio",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-5"
+        },
+        {
+          "title": "CAPÍTULO 06 / 20 — A Biblioteca Não Catalogada",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-6"
+        },
+        {
+          "title": "CAPÍTULO 07 / 20 — O Técnico da Positividade",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-7"
+        },
+        {
+          "title": "CAPÍTULO 08 / 20 — A Música do Intervalo",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-8"
+        },
+        {
+          "title": "CAPÍTULO 09 / 20 — A Porta que Ninguém Queria Abrir",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-9"
+        },
+        {
+          "title": "CAPÍTULO 10 / 20 — O Tribunal do Quadrado",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-10"
+        },
+        {
+          "title": "CAPÍTULO 11 / 20 — As Memórias Inconvenientes",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-11"
+        },
+        {
+          "title": "CAPÍTULO 12 / 20 — A Palavra no Rio",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-12"
+        },
+        {
+          "title": "CAPÍTULO 13 / 20 — O Código das Sete Linhas",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-13"
+        },
+        {
+          "title": "CAPÍTULO 14 / 20 — A Noite do Nunca",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-14"
+        },
+        {
+          "title": "CAPÍTULO 15 / 20 — O Conselho da Comunicação Positiva",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-15"
+        },
+        {
+          "title": "CAPÍTULO 16 / 20 — A Corrente de Vozes",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-16"
+        },
+        {
+          "title": "CAPÍTULO 17 / 20 — O dia dos resultados",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-17"
+        },
+        {
+          "title": "CAPÍTULO 18 / 20 — O concerto das escolhas",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-18"
+        },
+        {
+          "title": "CAPÍTULO 19 / 20 — Aprender de novo",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-19"
+        },
+        {
+          "title": "CAPÍTULO 20 / 20 — Uma cidade de respostas",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-cidade-que-desaprendeu-a-dizer-nao/#capitulo-20"
+        }
+      ]
     }
   ],
   "categories": [
