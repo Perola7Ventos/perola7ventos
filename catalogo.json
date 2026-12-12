@@ -1244,6 +1244,66 @@
       "note": "Acontecimentos e espaços inteiramente ficcionais; não descreve residências ou situações reais dos artistas.",
       "publication_date": "2026-12-12",
       "status": "published"
+    },
+    {
+      "title": "O Baralho que Não Tinha Trunfos",
+      "category": "genfics",
+      "slug": "o-baralho-que-nao-tinha-trunfos",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/o-baralho-que-nao-tinha-trunfos/",
+      "synopsis": "Jin e Jungkook recebem um convite para assistir a uma pequena sessão de teatro de ilusão, organizada por um amigo que trabalha como intérprete. Quando este lhes propõe experimentar uma apresentação com cartas, descobrem que o mais interessante da atividade talvez não seja conseguir explicar um truque, mas encontrar uma maneira de partilhar com o público a surpresa de uma história breve.",
+      "note": "História ficcional independente; apresenta ilusionismo como arte cénica e não ensina técnicas enganosas.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Caderno de Sexta-Feira",
+      "category": "crossovers",
+      "slug": "o-caderno-de-sexta-feira",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/o-caderno-de-sexta-feira/",
+      "synopsis": "Numa continuação literária independente de Robinson Crusoé, sete músicos viajantes encontram Robinson e Sexta-Feira alguns anos depois das viagens. Um livreiro deseja publicar uma pequena narrativa acerca da vida dos dois homens. Sexta-Feira gostaria de contar algumas coisas que nunca tinham feito parte da versão de Robinson, e os viajantes ajudam o livreiro a encontrar espaço para as duas vozes sem transformar nenhuma delas numa simples confirmação da outra.",
+      "note": "Crossover ficcional inspirado no universo literário de Robinson Crusoé, de Daniel Defoe; enredo original, sem reprodução da obra e com personagens adultas.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Colar que Não Tocava na Pele",
+      "category": "hybridfics",
+      "slug": "o-colar-que-nao-tocava-na-pele",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/o-colar-que-nao-tocava-na-pele/",
+      "synopsis": "Numa cidade habitada por humanos e híbridos, Beatriz, uma restauradora híbrida de serpente, deseja escolher uma peça de joalharia para comemorar o primeiro ano de atividade da sua oficina. A joalheira Sara apresenta-lhe várias possibilidades, mas a primeira proposta não corresponde à forma como Beatriz gostaria de utilizar o objeto. Taehyung ajuda as duas a imaginar uma peça que possa mudar de função conforme a vontade da pessoa que a escolheu.",
+      "note": "Universo híbrido independente, inteiramente ficcional; as características dos híbridos pertencem ao mundo narrativo.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Concurso de Frases que Ninguém Disse",
+      "category": "cracfics",
+      "slug": "o-concurso-de-frases-que-ninguem-disse",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-concurso-de-frases-que-ninguem-disse/",
+      "synopsis": "Durante uma tarde de espera, os sete amigos recebem um conjunto de frases inventadas para uma atividade humorística. O desafio consiste em atribuir a cada frase o contexto mais inesperado possível, sem fingir que alguma pessoa real a pronunciou. Jin descobre que uma declaração aparentemente profunda pode ter sido escrita acerca de um garfo perdido.",
+      "note": "Todas as frases são invenções dos personagens desta história; não são citações reais, letras de músicas ou afirmações atribuídas a pessoas reais.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Vidro que Escolhia a Luz",
+      "category": "fusionfics",
+      "slug": "o-vidro-que-escolhia-a-luz",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-vidro-que-escolhia-a-luz/",
+      "synopsis": "Numa cidade de um futuro alternativo, os apartamentos de um edifício são separados da rua por vidros cuja aparência pode mudar conforme as condições previstas pelos habitantes. Namjoon, que colabora numa iniciativa cultural do bairro, recebe um pedido para utilizar algumas das janelas como parte de uma apresentação noturna. A moradora Sofia gostaria de participar, mas tem uma ideia diferente acerca daquilo que o público poderá observar.",
+      "note": "Universo de ficção científica independente e inteiramente ficcional; a tecnologia é um elemento narrativo, sem procedimentos de alteração de sistemas reais.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "Um Refrão em Mãos",
+      "category": "fanfics",
+      "slug": "um-refrao-em-maos",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/um-refrao-em-maos/",
+      "synopsis": "Mónica, uma ARMY surda que vive em Portugal, é convidada a colaborar numa pequena atividade de dança e língua gestual preparada por um grupo de fãs. A primeira proposta apresenta-a como convidada especial, mas Mónica prefere desenvolver uma parte do programa em conjunto com outras pessoas surdas e ouvintes. O resultado não é uma tradução de uma canção: é uma atividade original que todos podem escolher acompanhar.",
+      "note": "História ficcional independente. Não reproduz letras, coreografias oficiais ou sinais específicos de língua gestual portuguesa.",
+      "publication_date": "2026-12-12",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -3077,6 +3137,100 @@
         {
           "title": "20. O pão que ficava em casa",
           "path": "echos-of-ink/ink-fiction/longfics/fanfics/a-hora-em-que-o-pao-arrefece/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "A Casa que Não Tinha de Ficar na Família",
+      "category": "genfics",
+      "slug": "a-casa-que-nao-tinha-de-ficar-na-familia",
+      "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/",
+      "synopsis": "Teresa e Luís, dois irmãos adultos, herdam a pequena casa onde passaram vários verões da juventude. Ela imagina voltar a viver ali, enquanto ele prefere vendê-la para não assumir um encargo que não escolheu. Namjoon e os restantes amigos acompanham-nos durante três semanas de inventário, memórias divergentes e conversas difíceis. A decisão final terá de preservar a relação entre os irmãos, sem obrigar nenhum deles a transformar a casa numa promessa feita ao passado.",
+      "note": "Universo ficcional independente, com personagens adultas e situações inteiramente inventadas. Não constitui aconselhamento jurídico ou financeiro.",
+      "publication_date": "2026-12-12",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. Duas chaves sobre a mesa",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-1"
+        },
+        {
+          "title": "2. Uma biblioteca com três versões do mesmo livro",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-2"
+        },
+        {
+          "title": "3. O verão da janela fechada",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-3"
+        },
+        {
+          "title": "4. A casa vista por alguém que não conhecia a tia",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-4"
+        },
+        {
+          "title": "5. As duas filhas de Luís",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-5"
+        },
+        {
+          "title": "6. A folha que Maria nunca acabara",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-6"
+        },
+        {
+          "title": "7. O quarto que nenhum dos dois tinha escolhido",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-7"
+        },
+        {
+          "title": "8. Uma manhã de segunda-feira em agosto",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-8"
+        },
+        {
+          "title": "9. O relatório tinha uma quarta página",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-9"
+        },
+        {
+          "title": "10. A proposta de duas casas",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-10"
+        },
+        {
+          "title": "11. O caminho de regresso ao trabalho",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-11"
+        },
+        {
+          "title": "12. O plano que Luís não tinha contado",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-12"
+        },
+        {
+          "title": "13. Uma carta que não era uma instrução",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-13"
+        },
+        {
+          "title": "14. A mesa do quintal",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-14"
+        },
+        {
+          "title": "15. Uma manhã sem desenhos",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-15"
+        },
+        {
+          "title": "16. Os livros do corredor tornam-se seis caixas",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-16"
+        },
+        {
+          "title": "17. A fotografia da sala vazia",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-17"
+        },
+        {
+          "title": "18. A pessoa que perguntou pelo quintal",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-18"
+        },
+        {
+          "title": "19. O dia das duas chaves",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-19"
+        },
+        {
+          "title": "20. O verão seguinte",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/a-casa-que-nao-tinha-de-ficar-na-familia/#capitulo-20"
         }
       ]
     }
