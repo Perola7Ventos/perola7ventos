@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "oneshots": [
     {
       "title": "Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?",
@@ -558,6 +558,15 @@
       "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/o-carteiro-que-nao-tinha-asas/",
       "synopsis": "Numa cidade construída sobre vários níveis, uma parte importante do correio é entregue por carteiros híbridos capazes de voar. Duarte, um carteiro humano, e Hoseok, um híbrido de esquilo-voador, recebem uma rota que parece simples no papel. Uma encomenda com uma morada antiga obriga-os a conhecer a cidade que existe entre dois mapas.",
       "publication_date": "2026-12-11",
+      "status": "published"
+    },
+    {
+      "title": "O Aniversário que Começava Ontem",
+      "category": "hybridfics",
+      "slug": "o-aniversario-que-comecava-ontem",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/o-aniversario-que-comecava-ontem/",
+      "synopsis": "Numa cidade onde humanos e híbridos vivem segundo ritmos muito diferentes, Jiyun, uma revisora híbrida de coruja, convida sete amigos para celebrar o aniversário. A palavra «amanhã» acaba por produzir três combinações de jantar, dois bolos e uma investigação sobre aquilo que realmente significa começar um dia.",
+      "publication_date": "2026-12-12",
       "status": "published"
     }
   ],
@@ -1358,6 +1367,100 @@
         {
           "title": "20. A escola tem um horário",
           "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-escola-de-queens-lane/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "Entre Duas Margens de Papel",
+      "category": "fanfics",
+      "slug": "entre-duas-margens-de-papel",
+      "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/",
+      "synopsis": "Joana, artista portuguesa e ARMY, é seleccionada para uma residência de artes contemporâneas em Seul. Tem de criar, em dezoito dias, uma obra com uma designer coreana que pensa de maneira quase oposta à sua. Entre protótipos que falham, oficinas públicas com os BTS, uma mesa que se torna paisagem e duas cidades separadas por milhares de quilómetros, descobre que uma viagem importante pode continuar depois de regressar a casa.",
+      "note": "Residência artística, organização, programação e participação dos artistas inteiramente ficcionais. A história não representa acontecimentos, compromissos ou declarações reais dos BTS.",
+      "publication_date": "2026-12-12",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. A carta que não trazia sete nomes",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-1"
+        },
+        {
+          "title": "2. As coisas que não eram indispensáveis",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-2"
+        },
+        {
+          "title": "3. Dezoito dias e uma mesa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-3"
+        },
+        {
+          "title": "4. Duas obras em cima da mesma mesa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-4"
+        },
+        {
+          "title": "5. A loja que vendia cores",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-5"
+        },
+        {
+          "title": "6. A primeira coisa que caiu",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-6"
+        },
+        {
+          "title": "7. Não éramos uma coreografia",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-7"
+        },
+        {
+          "title": "8. A distância de uma mão",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-8"
+        },
+        {
+          "title": "9. O almoço de quem ficou de fora",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-9"
+        },
+        {
+          "title": "10. O tamanho de uma boa ideia",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-10"
+        },
+        {
+          "title": "11. Três visitantes que não sabiam nada",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-11"
+        },
+        {
+          "title": "12. O desenho do lado de trás",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-12"
+        },
+        {
+          "title": "13. A cor que não havia na loja",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-13"
+        },
+        {
+          "title": "14. Quando ninguém toca",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-14"
+        },
+        {
+          "title": "15. Duas assinaturas e uma terceira língua",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-15"
+        },
+        {
+          "title": "16. O dia em que a mesa ficou vazia",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-16"
+        },
+        {
+          "title": "17. A primeira pessoa que não me perguntou nada",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-17"
+        },
+        {
+          "title": "18. Uma obra não cabe necessariamente numa caixa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-18"
+        },
+        {
+          "title": "19. A última noite não tinha um programa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-19"
+        },
+        {
+          "title": "20. A outra margem",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-20"
         }
       ]
     }
