@@ -690,6 +690,16 @@
       "note": "Universo alternativo de ficção científica, inteiramente ficcional.",
       "publication_date": "2026-12-12",
       "status": "published"
+    },
+    {
+      "title": "O Cesto que Não Queria Ser Novo",
+      "category": "hybridfics",
+      "slug": "o-cesto-que-nao-queria-ser-novo",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/o-cesto-que-nao-queria-ser-novo/",
+      "synopsis": "Numa vila habitada por humanos e híbridos, Taehyung acompanha uma vizinha à oficina de Júlia, uma cesteira híbrida que acaba de receber uma encomenda aparentemente simples: reparar um cesto antigo sem lhe tirar o aspecto de cesto antigo. Entre uma asa torcida e a opinião muito firme de um cliente habitual, descobre que conservar uma coisa não é necessariamente obrigá-la a permanecer igual.",
+      "note": "Universo híbrido independente, inteiramente ficcional.",
+      "publication_date": "2026-12-12",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -1677,6 +1687,100 @@
         {
           "title": "20. Oito sem manual",
           "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "O Monumento ao Parafuso Desaparecido",
+      "category": "cracfics",
+      "slug": "o-monumento-ao-parafuso-desaparecido",
+      "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/",
+      "synopsis": "Num festival de estátuas vivas em Vila do Poente, os sete amigos descobrem que a sua inscrição passou a corresponder a uma única obra coletiva. Em vez de representar sete heróis de mármore, decidem criar um monumento a uma das maiores proezas da vida adulta: montar um armário com instruções duvidosas. Têm seis dias, uma carpinteira demasiado sensata, um pedestal emprestado e adversários que sabem estar quietos. O parafuso, evidentemente, não colabora.",
+      "note": "Universo ficcional independente. Todas as circunstâncias, personagens secundárias e instituições narradas são inventadas.",
+      "publication_date": "2026-12-12",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. Sete pessoas, uma estátua",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-1"
+        },
+        {
+          "title": "2. O homem que era uma gaveta",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-2"
+        },
+        {
+          "title": "3. A disputa pelo papel principal",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-3"
+        },
+        {
+          "title": "4. O cinzento n.º 4",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-4"
+        },
+        {
+          "title": "5. A concorrência dispõe de duas âncoras",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-5"
+        },
+        {
+          "title": "6. A construção de um desastre estável",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-6"
+        },
+        {
+          "title": "7. A senhora que procurava o preço",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-7"
+        },
+        {
+          "title": "8. O intervalo entre duas impossibilidades",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-8"
+        },
+        {
+          "title": "9. O primeiro monumento da rotunda",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-9"
+        },
+        {
+          "title": "10. A arte de não responder",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-10"
+        },
+        {
+          "title": "11. Um rosto cor de betão",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-11"
+        },
+        {
+          "title": "12. A lista das sete coisas que não se fazem",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-12"
+        },
+        {
+          "title": "13. A inauguração do lugar catorze",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-13"
+        },
+        {
+          "title": "14. Quinze minutos de silêncio internacional",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-14"
+        },
+        {
+          "title": "15. Uma sobremesa fora do regulamento",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-15"
+        },
+        {
+          "title": "16. O público muda de lado",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-16"
+        },
+        {
+          "title": "17. O lugar onde cabia outra pessoa",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-17"
+        },
+        {
+          "title": "18. A entrega de um objeto inesperado",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-18"
+        },
+        {
+          "title": "19. A verdadeira história do armário",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-19"
+        },
+        {
+          "title": "20. O monumento que coube numa prateleira",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-monumento-ao-parafuso-desaparecido/#capitulo-20"
         }
       ]
     }
