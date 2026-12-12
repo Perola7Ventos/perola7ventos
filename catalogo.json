@@ -1124,6 +1124,66 @@
       "note": "Crossover literário ficcional com o universo de As Viagens de Gulliver, de Jonathan Swift; enredo original, sem reprodução do texto da obra.",
       "publication_date": "2026-12-12",
       "status": "published"
+    },
+    {
+      "title": "A Cidade em Quatro Recibos",
+      "category": "genfics",
+      "slug": "a-cidade-em-quatro-recibos",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/a-cidade-em-quatro-recibos/",
+      "synopsis": "Jimin recebe a visita de um amigo que vive há vários anos fora de Seul e propõe passar um dia a descobrir lugares que este ainda não conhece. O amigo traz um itinerário excessivamente ambicioso. No fim do passeio, os quatro recibos que conservaram acabam por contar uma história bastante mais interessante do que a lista de destinos inicialmente preparada.",
+      "note": "História ficcional independente; as situações e os locais específicos são imaginários.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "A Sala das Duas Temperaturas",
+      "category": "hybridfics",
+      "slug": "a-sala-das-duas-temperaturas",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/a-sala-das-duas-temperaturas/",
+      "synopsis": "Numa cidade onde vivem humanos e híbridos, a ilustradora Alice, híbrida de lagartixa, aceita partilhar um espaço de trabalho com Nuno, um designer híbrido de raposa-do-ártico. Jimin e os amigos ajudam a organizar a primeira tarde de trabalho conjunto. A experiência revela que algumas diferenças são físicas, outras são pessoais e nenhuma obriga os dois profissionais a escolher quem deverá passar o dia inteiro desconfortável.",
+      "note": "Universo híbrido independente, inteiramente ficcional.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Anúncio que Não Podia Ter Superlativos",
+      "category": "cracfics",
+      "slug": "o-anuncio-que-nao-podia-ter-superlativos",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-anuncio-que-nao-podia-ter-superlativos/",
+      "synopsis": "Sete amigos aceitam participar numa oficina de publicidade humorística em que cada equipa deve apresentar um objeto banal sem utilizar superlativos nem prometer capacidades imaginárias. A equipa de Jin recebe uma mola de prender roupa. O desafio será convencer o público de que uma mola que apenas prende roupa pode protagonizar uma campanha memorável.",
+      "note": "História humorística inteiramente ficcional; a oficina não vende produtos nem utiliza anúncios reais.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Concerto do Senhor Jourdain",
+      "category": "crossovers",
+      "slug": "o-concerto-do-senhor-jourdain",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/o-concerto-do-senhor-jourdain/",
+      "synopsis": "Numa aventura independente no universo de O Burguês Gentil-Homem, de Molière, sete músicos recebem um convite do senhor Jourdain para preparar uma pequena sessão musical diante de convidados. O anfitrião pretende demonstrar que adquiriu um gosto artístico extremamente refinado. A senhora Jourdain, que gostaria simplesmente de ouvir música, propõe uma alteração bastante simples ao programa.",
+      "note": "Crossover literário ficcional com o universo de O Burguês Gentil-Homem, de Molière; enredo original, sem reprodução do texto ou do enredo da peça.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Lado B do Domingo",
+      "category": "fanfics",
+      "slug": "o-lado-b-do-domingo",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/o-lado-b-do-domingo/",
+      "synopsis": "Marta, tradutora portuguesa e ARMY, visita uma pequena loja de discos durante uma estadia ficcional em Seul. Ao escolher um álbum usado para ouvir na mesa de escuta, encontra Yoongi, que chega ao mesmo lugar com uma pergunta acerca da segunda face do disco. A conversa começa entre duas pessoas que conhecem muito bem maneiras diferentes de gostar da música e deixa em aberto uma possibilidade que ambos podem escolher.",
+      "note": "Romance ficcional não explícito e inteiramente inventado, sem ligação à vida privada real dos artistas ou ao universo de Catorze sob o Mesmo Teto.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Relógio de Turno do Androide Nove",
+      "category": "fusionfics",
+      "slug": "o-relogio-de-turno-do-androide-nove",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-relogio-de-turno-do-androide-nove/",
+      "synopsis": "Numa cidade onde os androides autónomos dispõem de direitos laborais, Nove termina o contrato que o ligava ao arquivo central da rede de transportes. Namjoon, um dos seus antigos colegas, acompanha-o durante a primeira tarde livre. Nove possui uma lista de atividades que sabe executar, mas gostaria de descobrir um lugar onde uma pessoa não precise de escolher imediatamente aquilo que será capaz de produzir.",
+      "note": "Universo de ficção especulativa independente e inteiramente ficcional; não descreve sistemas reais de inteligência artificial.",
+      "publication_date": "2026-12-12",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -2769,6 +2829,100 @@
         {
           "title": "20. O segundo destino",
           "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "A Casa que Escutava o Gelo",
+      "category": "fusionfics",
+      "slug": "a-casa-que-escutava-o-gelo",
+      "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/",
+      "synopsis": "Numa estação científica construída na superfície gelada da lua fictícia de Náris, Célia Mendes descobre uma sequência invulgar de vibrações nos registos de um instrumento. Uma equipa de sete colegas ajuda-a a investigar aquilo que a própria estação pode estar a acrescentar ao fenómeno. Entre previsões de maré, registos incompletos e o pedido de uma apresentação pública, o grupo terá de distinguir uma descoberta real da história que todos gostariam de poder contar.",
+      "note": "Universo de ficção científica independente. Náris, a estação, as personagens e os acontecimentos são ficcionais; os procedimentos são elementos narrativos, não instruções técnicas.",
+      "publication_date": "2026-12-12",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. A madrugada sem Sol",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-1"
+        },
+        {
+          "title": "2. Cinco marcas e nenhuma resposta",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-2"
+        },
+        {
+          "title": "3. A linha que parecia música",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-3"
+        },
+        {
+          "title": "4. O telhado da estação também existia",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-4"
+        },
+        {
+          "title": "5. Três imagens da mesma paisagem",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-5"
+        },
+        {
+          "title": "6. O planeta do outro lado da parede",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-6"
+        },
+        {
+          "title": "7. As horas que não coincidiam",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-7"
+        },
+        {
+          "title": "8. A primeira visita à região afastada",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-8"
+        },
+        {
+          "title": "9. A previsão que não prometia nada",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-9"
+        },
+        {
+          "title": "10. A quinta marca desapareceu",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-10"
+        },
+        {
+          "title": "11. O quadro de cinco barras",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-11"
+        },
+        {
+          "title": "12. Uma madrugada com menos cadeiras",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-12"
+        },
+        {
+          "title": "13. A assinatura de uma coisa demasiado próxima",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-13"
+        },
+        {
+          "title": "14. Uma carta da estação de Íria",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-14"
+        },
+        {
+          "title": "15. Doze períodos e três perguntas",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-15"
+        },
+        {
+          "title": "16. A data de regresso",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-16"
+        },
+        {
+          "title": "17. A observação que ficou no quadro",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-17"
+        },
+        {
+          "title": "18. A casa que escutava o gelo",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-18"
+        },
+        {
+          "title": "19. Uma nota com demasiados nomes para uma pessoa",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-19"
+        },
+        {
+          "title": "20. O mar do outro lado da viagem",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/a-casa-que-escutava-o-gelo/#capitulo-20"
         }
       ]
     }
