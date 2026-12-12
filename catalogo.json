@@ -624,6 +624,16 @@
       "note": "Crossover literário independente inspirado em O Homem Invisível, de H. G. Wells, com personagens em situações, acontecimentos e diálogos originais, numa cronologia ficcional alternativa.",
       "publication_date": "2026-12-12",
       "status": "published"
+    },
+    {
+      "title": "A Data que Não Estava à Venda",
+      "category": "fanfics",
+      "slug": "a-data-que-nao-estava-a-venda",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/a-data-que-nao-estava-a-venda/",
+      "synopsis": "Uma ARMY portuguesa descobre que a data de um concerto que deseja ver coincide com o lançamento do primeiro livro de uma amiga. Tem dinheiro reservado, uma inscrição para a pré-venda e uma promessa feita meses antes. O problema não é escolher entre duas pessoas, mas descobrir o que cada escolha significa para ela.",
+      "note": "Programação de concertos, datas, eventos e acontecimentos inteiramente ficcionais.",
+      "publication_date": "2026-12-12",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -1517,6 +1527,100 @@
         {
           "title": "20. A outra margem",
           "path": "echos-of-ink/ink-fiction/longfics/fanfics/entre-duas-margens-de-papel/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "A Taça do Vale Comprido",
+      "category": "hybridfics",
+      "slug": "a-taca-do-vale-comprido",
+      "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/",
+      "synopsis": "Iara, uma antiga voluntária de um encontro desportivo para humanos e híbridos, decide participar pela primeira vez como competidora. Junta-se aos sete amigos e inscreve a equipa numa prova de três dias, composta por cinco desafios onde a rapidez, a precisão e a coordenação têm valores diferentes. Enfrentam adversários excelentes, escolhas tácticas inesperadas e a possibilidade de conquistar uma taça que nenhum dos oito conseguirá ganhar sozinho.",
+      "note": "Universo híbrido independente; competição, localidades, regulamento, percursos e acontecimentos inteiramente ficcionais.",
+      "publication_date": "2026-12-12",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. Desta vez não levo a prancheta",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-1"
+        },
+        {
+          "title": "2. Oito competências e demasiadas certezas",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-2"
+        },
+        {
+          "title": "3. A actividade que não contava para nada",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-3"
+        },
+        {
+          "title": "4. O nome que quase perdeu antes da partida",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-4"
+        },
+        {
+          "title": "5. A equipa do outro lado",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-5"
+        },
+        {
+          "title": "6. Os painéis do primeiro desafio",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-6"
+        },
+        {
+          "title": "7. Uma linha virada do avesso",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-7"
+        },
+        {
+          "title": "8. Dezassete não é uma catástrofe",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-8"
+        },
+        {
+          "title": "9. O mercado onde ninguém comprava nada",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-9"
+        },
+        {
+          "title": "10. A peça que parecia inútil",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-10"
+        },
+        {
+          "title": "11. O banco que não precisava de ninguém",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-11"
+        },
+        {
+          "title": "12. A sala onde nem tudo se ouvia",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-12"
+        },
+        {
+          "title": "13. A quarta posição que não existia",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-13"
+        },
+        {
+          "title": "14. A bacia das duas margens",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-14"
+        },
+        {
+          "title": "15. Setenta e quatro",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-15"
+        },
+        {
+          "title": "16. O caminho que não era o mais curto",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-16"
+        },
+        {
+          "title": "17. A peça junto do último sinal",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-17"
+        },
+        {
+          "title": "18. O número que não cabia na expressão de Jungkook",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-18"
+        },
+        {
+          "title": "19. A mesa dos segundos lugares",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-19"
+        },
+        {
+          "title": "20. Oito sem manual",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-taca-do-vale-comprido/#capitulo-20"
         }
       ]
     }
