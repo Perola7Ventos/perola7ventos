@@ -823,6 +823,16 @@
       "note": "Universo híbrido independente, inteiramente ficcional.",
       "publication_date": "2026-12-12",
       "status": "published"
+    },
+    {
+      "title": "Uma Noite no Mesmo Parque",
+      "category": "hybridfics",
+      "slug": "uma-noite-no-mesmo-parque",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/uma-noite-no-mesmo-parque/",
+      "synopsis": "Sete amigos híbridos decidem passar um fim de semana num parque de campismo, juntamente com Inês, uma amiga híbrida de lagartixa. Jin acredita que uma experiência coletiva exige que todos durmam em tendas. Inês tem uma opinião diferente: a experiência coletiva pode começar de manhã, depois de cada pessoa ter dormido onde prefere.",
+      "note": "Universo híbrido independente, inteiramente ficcional.",
+      "publication_date": "2026-12-12",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -1998,6 +2008,100 @@
         {
           "title": "20. O horário das peras",
           "path": "echos-of-ink/ink-fiction/longfics/crossovers/o-fantasma-que-pediu-folga/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "Os Discos da Última Montra",
+      "category": "fanfics",
+      "slug": "os-discos-da-ultima-montra",
+      "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/",
+      "synopsis": "Inês, uma ARMY portuguesa que há anos compra música numa pequena loja independente, encontra um aviso de encerramento definitivo. Rosa, a proprietária, quer reformar-se e tem seis semanas para fechar a loja. Em vez de tentar salvar um negócio que a dona já decidiu terminar, Inês oferece-se para ajudar na despedida e começa a desenhar um projeto musical muito mais pequeno, inteiramente seu. Entre discos de segunda mão, clientes habituais e caixas sem fundo aparente, as duas descobrem que nem todas as continuidades exigem conservar a mesma porta aberta.",
+      "note": "Narrativa ficcional independente, com personagens, estabelecimentos e acontecimentos inventados.",
+      "publication_date": "2026-12-12",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. A última coisa escrita na montra",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-1"
+        },
+        {
+          "title": "2. O negócio que não estava à venda",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-2"
+        },
+        {
+          "title": "3. A primeira caixa tinha outra caixa dentro",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-3"
+        },
+        {
+          "title": "4. O disco que custava menos por uma razão",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-4"
+        },
+        {
+          "title": "5. A prateleira dos pedidos impossíveis",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-5"
+        },
+        {
+          "title": "6. Um disco para levar para casa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-6"
+        },
+        {
+          "title": "7. O senhor que vinha buscar a parede",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-7"
+        },
+        {
+          "title": "8. Uma mesa por um sábado",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-8"
+        },
+        {
+          "title": "9. O orçamento daquilo que ainda não era um negócio",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-9"
+        },
+        {
+          "title": "10. Nove discos e um recibo",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-10"
+        },
+        {
+          "title": "11. Uma palavra não é uma herança",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-11"
+        },
+        {
+          "title": "12. A edição que não estava identificada",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-12"
+        },
+        {
+          "title": "13. O primeiro disco que não vendi",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-13"
+        },
+        {
+          "title": "14. O senhor que procurava uma coisa completamente diferente",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-14"
+        },
+        {
+          "title": "15. O resultado depois de fechar a caixa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-15"
+        },
+        {
+          "title": "16. O caderno das pessoas que ainda vinham",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-16"
+        },
+        {
+          "title": "17. O bolo entre duas últimas vendas",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-17"
+        },
+        {
+          "title": "18. Uma rua sem a mesma montra",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-18"
+        },
+        {
+          "title": "19. A cliente que sabia demasiado",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-19"
+        },
+        {
+          "title": "20. Uma mesa que não precisava de crescer",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/os-discos-da-ultima-montra/#capitulo-20"
         }
       ]
     }
