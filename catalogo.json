@@ -1024,6 +1024,46 @@
       "note": "Universo alternativo de ficção especulativa, inteiramente ficcional.",
       "publication_date": "2026-12-12",
       "status": "published"
+    },
+    {
+      "title": "A Curva de Um Domingo",
+      "category": "fanfics",
+      "slug": "a-curva-de-um-domingo",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/a-curva-de-um-domingo/",
+      "synopsis": "Madalena, uma ARMY portuguesa que vive no Porto, decidiu voltar a conduzir depois de vários anos a depender dos transportes públicos. O primeiro destino que escolhe para uma viagem de domingo não é um concerto nem uma grande aventura: é uma praia que aprendeu a visitar quando tinha vinte anos. Entre uma aula, uma playlist e uma conversa inesperada, encontra uma maneira de recuperar uma pequena parte da liberdade que desejava.",
+      "note": "História ficcional independente; a música dos BTS enquadra o percurso da protagonista, sem reprodução de letras.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "A Nota que Chegava Antes da Frase",
+      "category": "genfics",
+      "slug": "a-nota-que-chegava-antes-da-frase",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/a-nota-que-chegava-antes-da-frase/",
+      "synopsis": "Yoongi inscreve-se num pequeno curso de estenografia destinado a adultos que gostam de escrever à mão. Está convencido de que aprenderá uma maneira rápida de registar ideias que lhe surgem durante o trabalho. Uma antiga secretária judicial, um professor reformado e um exercício em que ninguém consegue ler os próprios apontamentos dão-lhe uma perspetiva inesperada acerca daquilo que escreve para si.",
+      "note": "História ficcional independente; não pretende ensinar ou reproduzir um sistema real de estenografia.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "A Ponte que Não Era um Salto",
+      "category": "hybridfics",
+      "slug": "a-ponte-que-nao-era-um-salto",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/a-ponte-que-nao-era-um-salto/",
+      "synopsis": "Em Serra Alta, uma vila de humanos e híbridos, Dália, guia turística e híbrida de cabra-montesa, aceita acompanhar os sete amigos numa visita a um antigo bairro construído junto de uma ravina. Pedem-lhe repetidamente demonstrações de agilidade que não fazem parte do percurso. Entre as memórias das duas margens e a história de uma antiga passagem pedonal, Dália encontra a forma de apresentar a paisagem que escolheu estudar, sem ter de representar uma espécie inteira.",
+      "note": "Universo híbrido independente e inteiramente ficcional.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "A Primeira Colheita de Eos",
+      "category": "fusionfics",
+      "slug": "a-primeira-colheita-de-eos",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/a-primeira-colheita-de-eos/",
+      "synopsis": "Na pequena colónia de Eos, a primeira horta comunitária começa finalmente a produzir tomates suficientes para uma refeição coletiva. Jin, cozinheiro da estação, recebe a encomenda de preparar um prato que recorde as melhores colheitas da Terra. Contudo, a responsável pela horta, Mara, gostaria que aquela refeição representasse também um lugar onde nunca houve um verão terrestre.",
+      "note": "Universo de ficção científica independente, inteiramente ficcional; os acontecimentos e a colónia são originais.",
+      "publication_date": "2026-12-12",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -2481,6 +2521,100 @@
         {
           "title": "20. A cadeira que continuava livre",
           "path": "echos-of-ink/ink-fiction/longfics/hybridfics/as-duas-chavenas-do-domingo/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "A Última Marioneta de Geppetto",
+      "category": "crossovers",
+      "slug": "a-ultima-marioneta-de-geppetto",
+      "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/",
+      "synopsis": "Num verão em que a velha oficina de Geppetto tem de mudar de instalações, o filho já adulto, Pinóquio, encontra um teatro de marionetas desmontado e uma figura por terminar. Sete músicos de passagem pela vila juntam-se a uma companhia local para preparar um espetáculo novo. Enquanto reconstroem o palco, inventam uma história que não confunde fios com obediência e descobrem o que fazer com um legado que não deve decidir, sozinho, o futuro de quem o recebe.",
+      "note": "Crossover literário ficcional independente a partir do universo de As Aventuras de Pinóquio, de Carlo Collodi, com enredo original e personagens adultas. Não reproduz o texto da obra original.",
+      "publication_date": "2026-12-12",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. A renda de julho",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-1"
+        },
+        {
+          "title": "2. Uma caixa no meio da praça",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-2"
+        },
+        {
+          "title": "3. Um homem de madeira não é um argumento",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-3"
+        },
+        {
+          "title": "4. A mulher que sabia onde estavam os fios",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-4"
+        },
+        {
+          "title": "5. O rosto de Mar",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-5"
+        },
+        {
+          "title": "6. Música para um barco que não se vê",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-6"
+        },
+        {
+          "title": "7. A oferta de dois lugares na primeira fila",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-7"
+        },
+        {
+          "title": "8. O cais visto da última fila",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-8"
+        },
+        {
+          "title": "9. Uma fotografia sem autorização",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-9"
+        },
+        {
+          "title": "10. O ensaio em que o vento se enganou",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-10"
+        },
+        {
+          "title": "11. A compradora que pediu a história",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-11"
+        },
+        {
+          "title": "12. A mala do viajante",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-12"
+        },
+        {
+          "title": "13. A oficina que coube numa carroça",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-13"
+        },
+        {
+          "title": "14. Um barco com duas possibilidades",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-14"
+        },
+        {
+          "title": "15. A ilha não se vai embora",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-15"
+        },
+        {
+          "title": "16. Quarenta minutos e uma cadeira emprestada",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-16"
+        },
+        {
+          "title": "17. O domingo de Mar",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-17"
+        },
+        {
+          "title": "18. A última pergunta da primeira apresentação",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-18"
+        },
+        {
+          "title": "19. O preço de uma caixa vermelha",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-19"
+        },
+        {
+          "title": "20. A cortina verde",
+          "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-20"
         }
       ]
     }
