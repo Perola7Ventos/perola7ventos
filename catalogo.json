@@ -1484,6 +1484,66 @@
       "note": "História ficcional independente. Os trabalhos mecânicos são realizados por profissionais da oficina; a narrativa não é um manual de reparação.",
       "publication_date": "2026-12-12",
       "status": "published"
+    },
+    {
+      "title": "A Última Volta da Taça de Madeira",
+      "category": "genfics",
+      "slug": "a-ultima-volta-da-taca-de-madeira",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/a-ultima-volta-da-taca-de-madeira/",
+      "synopsis": "Yoongi aceita acompanhar um amigo, Miguel, que deseja experimentar uma oficina de tornearia artística. Miguel conserva há muitos anos um pedaço de madeira que pertencera à bancada de trabalho do avô. A ideia de a transformar num objeto útil começa a mudar quando compreende as possibilidades e limitações do material.",
+      "note": "História ficcional independente. As atividades na oficina decorrem sob orientação profissional; não são fornecidas instruções de utilização de máquinas.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Arquivo de Toque da Estação Sal",
+      "category": "fusionfics",
+      "slug": "o-arquivo-de-toque-da-estacao-sal",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-arquivo-de-toque-da-estacao-sal/",
+      "synopsis": "Num futuro em que sondas de investigação conseguem recolher dados sobre a textura de superfícies planetárias sem retirar amostras, a engenheira Lídia prepara uma exposição tátil de uma região remota. Namjoon, convidado para colaborar na apresentação, propõe uma mudança que distingue a experiência de tocar numa representação da ideia de tocar no próprio lugar.",
+      "note": "Ficção científica independente. A estação, a tecnologia e a região planetária são inventadas.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Cisne que Saiu Elefante",
+      "category": "cracfics",
+      "slug": "o-cisne-que-saiu-elefante",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-cisne-que-saiu-elefante/",
+      "synopsis": "Os sete amigos participam numa atividade de origami organizada por uma artesã. A primeira figura proposta é um cisne, mas Jin encontra-se inesperadamente a defender as qualidades de um animal muito diferente. A tentativa de criar uma paisagem em papel obriga cada um a reconhecer as próprias contribuições para uma espécie de zoológico que não estava previsto.",
+      "note": "História de humor inteiramente ficcional.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Mistério do Bolo que Não Desapareceu",
+      "category": "hybridfics",
+      "slug": "o-misterio-do-bolo-que-nao-desapareceu",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/o-misterio-do-bolo-que-nao-desapareceu/",
+      "synopsis": "Marina, uma escritora híbrida de raposa, é convidada a participar numa tarde de leitura de histórias policiais. Quando um bolo anunciado para acompanhar a sessão parece ter desaparecido, Jin deseja transformar a situação numa investigação. Marina prefere começar pelas perguntas que qualquer pessoa poderia fazer.",
+      "note": "Universo híbrido ficcional independente. A investigação é um pequeno equívoco doméstico e não envolve vigilância nem acesso a informação privada.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Plano de Mesa de Emma Woodhouse",
+      "category": "crossovers",
+      "slug": "o-plano-de-mesa-de-emma-woodhouse",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/o-plano-de-mesa-de-emma-woodhouse/",
+      "synopsis": "Já adulta e casada, Emma Woodhouse aceita organizar um almoço que antecede a atuação de sete músicos convidados para uma festa local. A disposição dos lugares parece oferecer uma excelente oportunidade para as suas capacidades de observação social. Quando os convidados começam a manifestar preferências bastante diferentes das que ela antecipara, Emma descobre uma forma mais eficaz — e inesperadamente divertida — de preparar a mesa.",
+      "note": "Crossover literário independente com personagens adultas de Emma, de Jane Austen. Enredo e diálogos originais.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Último Lugar no Coro",
+      "category": "fanfics",
+      "slug": "o-ultimo-lugar-no-coro",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/o-ultimo-lugar-no-coro/",
+      "synopsis": "Sílvia, uma ARMY portuguesa que nunca estudou canto, inscreve-se num coro amador do bairro. Inspirada pelas vozes que admira, deseja aprender a contribuir para uma interpretação coletiva, mas descobre que o lugar que imaginava querer ocupar pode não ser aquele em que se sente mais à vontade.",
+      "note": "História ficcional independente, sem utilização de letras de canções existentes.",
+      "publication_date": "2026-12-12",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -3693,6 +3753,100 @@
         {
           "title": "20. A primeira nota do próximo filme",
           "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-filme-em-que-a-porta-tinha-sete-vozes/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "Duas Viagens no Mesmo Bilhete",
+      "category": "fanfics",
+      "slug": "duas-viagens-no-mesmo-bilhete",
+      "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/",
+      "synopsis": "Marta, uma ARMY portuguesa de trinta e oito anos, consegue finalmente organizar férias em Seul. Teresa, a mãe, reformada de uma profissão ligada à cartografia, propõe acompanhá-la — mas não para percorrer os lugares que a filha sonha conhecer. Entre a preparação, um encontro musical previamente anunciado, interesses diferentes e uma cidade que nenhuma das duas conhece, mãe e filha descobrem uma forma de viajar juntas sem precisarem de viver a mesma viagem.",
+      "note": "Ficção independente. As personagens privadas, os eventos musicais, os espaços específicos de atividades e os encontros narrados são inventados; não constituem um roteiro de viagem nem descrevem a agenda real dos BTS.",
+      "publication_date": "2026-12-12",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. A pergunta antes do segundo bilhete",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-1"
+        },
+        {
+          "title": "2. O mapa que não cabia no ecrã",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-2"
+        },
+        {
+          "title": "3. A aula em que Teresa aprendeu a dizer não",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-3"
+        },
+        {
+          "title": "4. Uma mala que pesava menos do que o plano",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-4"
+        },
+        {
+          "title": "5. O primeiro dia sem heroínas",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-5"
+        },
+        {
+          "title": "6. O mercado das perguntas pequenas",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-6"
+        },
+        {
+          "title": "7. A fotografia que Eunha trouxe",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-7"
+        },
+        {
+          "title": "8. Uma mulher que sabia ler o chão",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-8"
+        },
+        {
+          "title": "9. A pequena loja que não tinha tudo",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-9"
+        },
+        {
+          "title": "10. A tarde em que choveram planos",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-10"
+        },
+        {
+          "title": "11. A rua em três desenhos",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-11"
+        },
+        {
+          "title": "12. Quando a música abre a porta",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-12"
+        },
+        {
+          "title": "13. O lugar que Teresa escolheu",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-13"
+        },
+        {
+          "title": "14. O primeiro silêncio antes dos aplausos",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-14"
+        },
+        {
+          "title": "15. Duas histórias à mesma mesa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-15"
+        },
+        {
+          "title": "16. A história que não vinha no álbum",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-16"
+        },
+        {
+          "title": "17. Um rio que não pertencia ao itinerário",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-17"
+        },
+        {
+          "title": "18. O último disco e o primeiro caderno",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-18"
+        },
+        {
+          "title": "19. Um mapa de cozinha",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-19"
+        },
+        {
+          "title": "20. A porta que ficara aberta",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-20"
         }
       ]
     }
