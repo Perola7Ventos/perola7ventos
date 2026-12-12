@@ -1064,6 +1064,66 @@
       "note": "Universo de ficção científica independente, inteiramente ficcional; os acontecimentos e a colónia são originais.",
       "publication_date": "2026-12-12",
       "status": "published"
+    },
+    {
+      "title": "A Coleção do Corvo que Não Colecionava Ouro",
+      "category": "hybridfics",
+      "slug": "a-colecao-do-corvo-que-nao-colecionava-ouro",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/a-colecao-do-corvo-que-nao-colecionava-ouro/",
+      "synopsis": "Em Ribeira do Vidro, onde humanos e híbridos partilham o mesmo quotidiano, Tomás, um restaurador híbrido de corvo, recolhe peças de objetos que deixaram de poder ser utilizados. Quando Taehyung lhe propõe preparar uma pequena exposição com a coleção, o bairro imagina encontrar tesouros brilhantes. Tomás tem, porém, uma preferência inteiramente diferente: gosta de objetos cuja história seja possível compreender através das marcas que conservam.",
+      "note": "Universo híbrido independente e inteiramente ficcional.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "A Voz da Cabina Quatro",
+      "category": "fanfics",
+      "slug": "a-voz-da-cabina-quatro",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/a-voz-da-cabina-quatro/",
+      "synopsis": "Teresa, intérprete portuguesa e ARMY, aceita trabalhar numa sessão cultural imaginária em Busan, onde os BTS são alguns dos convidados. A dificuldade não é traduzir aquilo que os participantes dizem, mas encontrar uma maneira de fazer chegar ao público português o humor de uma conversa sem ocupar o lugar de quem a está a ter.",
+      "note": "Evento e acontecimentos inteiramente ficcionais; as falas são originais e não reproduzem intervenções reais dos artistas.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Leilão dos Quadros ao Contrário",
+      "category": "cracfics",
+      "slug": "o-leilao-dos-quadros-ao-contrario",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-leilao-dos-quadros-ao-contrario/",
+      "synopsis": "Num pequeno encontro artístico, os sete amigos recebem a missão de organizar um leilão humorístico de pinturas abstratas que não têm uma orientação definida. Jin decide tornar-se especialista na parte superior dos quadros; Taehyung tenta ajudá-lo a reconhecer a diferença entre uma interpretação e uma instrução. O resultado é uma exposição em que até a gravidade parece ter opiniões pessoais.",
+      "note": "História humorística inteiramente ficcional; o leilão é uma atividade simulada, sem transações comerciais reais.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Primeiro Acordo de Nerial",
+      "category": "fusionfics",
+      "slug": "o-primeiro-acordo-de-nerial",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-primeiro-acordo-de-nerial/",
+      "synopsis": "Num planeta habitado por duas espécies inteligentes com formas de comunicação muito diferentes, Namjoon colabora numa pequena exposição preparada por uma comunidade de Nerial. Ada, uma intérprete local, propõe apresentar ao público uma peça musical construída a partir de vibrações que uma parte dos habitantes percebe pelo contacto com o chão. A colaboração revela uma forma de partilhar uma experiência sem exigir que todos a sintam da mesma maneira.",
+      "note": "Mundo e espécies inteiramente ficcionais, sem ligação a acontecimentos reais ou a outros universos do catálogo.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Segundo Par de Óculos",
+      "category": "genfics",
+      "slug": "o-segundo-par-de-oculos",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/o-segundo-par-de-oculos/",
+      "synopsis": "Namjoon aceita acompanhar um amigo, Daniel, à procura dos primeiros óculos que este vai utilizar regularmente. Daniel está convencido de que só lhe interessa conseguir ler. Entre várias armações, uma fotografia pouco esclarecedora e a descoberta de hábitos antigos, ambos percebem que uma escolha bastante prática pode conter uma parte inesperada da maneira como uma pessoa quer apresentar-se.",
+      "note": "História ficcional independente; não contém aconselhamento clínico.",
+      "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "O Sino que Laputa Não Precisava de Tocar",
+      "category": "crossovers",
+      "slug": "o-sino-que-laputa-nao-precisava-de-tocar",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/o-sino-que-laputa-nao-precisava-de-tocar/",
+      "synopsis": "Numa aventura independente inspirada em As Viagens de Gulliver, sete músicos visitam Laputa a convite de uma professora de música e encontram um aparelho extraordinariamente complexo destinado a determinar o momento exato em que um sino deve tocar. A visita transforma-se numa experiência musical em que os estudiosos precisam de explicar primeiro por que razão desejam tocar o sino.",
+      "note": "Crossover literário ficcional com o universo de As Viagens de Gulliver, de Jonathan Swift; enredo original, sem reprodução do texto da obra.",
+      "publication_date": "2026-12-12",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -2615,6 +2675,100 @@
         {
           "title": "20. A cortina verde",
           "path": "echos-of-ink/ink-fiction/longfics/crossovers/a-ultima-marioneta-de-geppetto/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "O Rali dos Zero Quilómetros",
+      "category": "cracfics",
+      "slug": "o-rali-dos-zero-quilometros",
+      "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/",
+      "synopsis": "Jin recebe um convite para participar no primeiro rali de Santo Amaro, um concurso onde os veículos devem permanecer rigorosamente estacionados. Os sete amigos reúnem-se em torno de uma carroçaria velha e inventam uma viagem inteira para os passageiros, com cenários, um mapa e um navegador que se leva demasiado a sério. A competição aproxima-se, a concorrência apresenta projetos completamente diferentes e Jin descobre que ganhar sem percorrer um único quilómetro exige uma quantidade extraordinária de imaginação.",
+      "note": "Universo humorístico independente e inteiramente ficcional, narrado por Jin. A competição é inventada e não constitui uma prova de condução.",
+      "publication_date": "2026-12-12",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. O primeiro prémio não inclui combustível",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-1"
+        },
+        {
+          "title": "2. Um automóvel em estado de descanso",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-2"
+        },
+        {
+          "title": "3. O mapa tinha cento e treze centímetros",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-3"
+        },
+        {
+          "title": "4. A concorrência vinha de elevador",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-4"
+        },
+        {
+          "title": "5. O passageiro que não tinha de responder",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-5"
+        },
+        {
+          "title": "6. O orçamento para uma buzina",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-6"
+        },
+        {
+          "title": "7. A pastelaria entra em cena",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-7"
+        },
+        {
+          "title": "8. O volante não tinha opinião",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-8"
+        },
+        {
+          "title": "9. Uma visita ao quarto andar",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-9"
+        },
+        {
+          "title": "10. O navegador muda de cadeira",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-10"
+        },
+        {
+          "title": "11. Cinco janelas à espera de uma paisagem",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-11"
+        },
+        {
+          "title": "12. A banda sonora de um motor que não trabalhava",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-12"
+        },
+        {
+          "title": "13. A viagem demorou mais do que a distância",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-13"
+        },
+        {
+          "title": "14. O passageiro pediu uma baleia",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-14"
+        },
+        {
+          "title": "15. Um cartaz com um carro demasiado convincente",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-15"
+        },
+        {
+          "title": "16. Ensaio para quatro pessoas e uma cadeira vazia",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-16"
+        },
+        {
+          "title": "17. A partida da praça",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-17"
+        },
+        {
+          "title": "18. Uma sardinha com vista para o mar",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-18"
+        },
+        {
+          "title": "19. A taça que não tinha rodas",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-19"
+        },
+        {
+          "title": "20. O segundo destino",
+          "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-rali-dos-zero-quilometros/#capitulo-20"
         }
       ]
     }
