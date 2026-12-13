@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "oneshots": [
     {
       "title": "Reunião Pré-Tour: Dragões, Raízes, Ramen e… Pinguins?",
@@ -1543,6 +1543,46 @@
       "synopsis": "Sílvia, uma ARMY portuguesa que nunca estudou canto, inscreve-se num coro amador do bairro. Inspirada pelas vozes que admira, deseja aprender a contribuir para uma interpretação coletiva, mas descobre que o lugar que imaginava querer ocupar pode não ser aquele em que se sente mais à vontade.",
       "note": "História ficcional independente, sem utilização de letras de canções existentes.",
       "publication_date": "2026-12-12",
+      "status": "published"
+    },
+    {
+      "title": "A Janela de Uma Girafa",
+      "category": "hybridfics",
+      "slug": "a-janela-de-uma-girafa",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/a-janela-de-uma-girafa/",
+      "synopsis": "Leonor, uma ilustradora híbrida de girafa, recebe a encomenda de desenhar uma montra para uma pequena livraria. Habituada a ver a cidade de uma altura diferente da maioria dos clientes, descobre que o trabalho exige mais do que colocar as imagens onde ela própria gosta de as observar.",
+      "note": "Universo híbrido independente e ficcional. As características físicas das personagens pertencem ao mundo narrativo.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "A Peça que Não Veio de Terra",
+      "category": "fusionfics",
+      "slug": "a-peca-que-nao-veio-de-terra",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/a-peca-que-nao-veio-de-terra/",
+      "synopsis": "Na colónia de Orfeu, a engenheira Helena recebe uma caixa de materiais para concluir um instrumento musical destinado à primeira celebração do novo centro cultural. A peça que esperava receber da Terra não chegou naquele transporte, e Yoongi propõe que avaliem uma solução musical diferente em vez de tentar reproduzir, a qualquer preço, o som imaginado.",
+      "note": "Ficção científica independente. A colónia, os materiais e a tecnologia são inventados.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "A Última Página de Scheherazade",
+      "category": "crossovers",
+      "slug": "a-ultima-pagina-de-scheherazade",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/a-ultima-pagina-de-scheherazade/",
+      "synopsis": "Depois dos acontecimentos que a tradição literária associa às suas mil e uma noites, Scheherazade é convidada a preparar uma sessão de histórias acompanhadas pelos sete músicos viajantes. Um dos convidados espera ouvir um relato que nunca chegue ao fim. A narradora prefere apresentar uma história que tenha o direito de terminar.",
+      "note": "Crossover literário independente inspirado na personagem da tradição narrativa das Mil e Uma Noites. Situação, histórias e diálogos originais.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Espantalho que Gostava de Companhia",
+      "category": "cracfics",
+      "slug": "o-espantalho-que-gostava-de-companhia",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-espantalho-que-gostava-de-companhia/",
+      "synopsis": "Os sete amigos aceitam ajudar a preparar uma atividade numa horta comunitária. Jin decide fazer um espantalho tão elegante que acaba por lhe atribuir uma profissão completamente diferente da prevista. Quando os moradores começam a usar a figura de papel como ponto de encontro, a equipa descobre que talvez tenha criado uma receção de jardim.",
+      "note": "História de humor inteiramente ficcional. A figura é decorativa; não constitui um método de afastamento de animais.",
+      "publication_date": "2026-12-13",
       "status": "published"
     }
   ],
@@ -3847,6 +3887,100 @@
         {
           "title": "20. A porta que ficara aberta",
           "path": "echos-of-ink/ink-fiction/longfics/fanfics/duas-viagens-no-mesmo-bilhete/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "O Golo que Não Apareceu na Fotografia",
+      "category": "genfics",
+      "slug": "o-golo-que-nao-apareceu-na-fotografia",
+      "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/",
+      "synopsis": "Nuno, um contabilista de quarenta e dois anos, inscreve-se com amigos numa liga amadora de futebol de cinco. Tem experiência na baliza, mas gostaria de voltar a experimentar o jogo de campo. Jungkook, Hoseok e os restantes companheiros descobrem que montar uma equipa de adultos com horários, aptidões e objetivos diferentes é uma tarefa mais interessante do que escolher os cinco que parecem jogar melhor. Ao longo de oito fins de semana, os jogos, as derrotas e uma decisão inesperada de Nuno alteram a maneira como todos olham para o resultado.",
+      "note": "Genfic independente, inteiramente ficcional. A liga, os clubes, as personagens privadas e os resultados são inventados.",
+      "publication_date": "2026-12-13",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. Cinco contra a agenda",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-1"
+        },
+        {
+          "title": "2. O treino dos dois relógios",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-2"
+        },
+        {
+          "title": "3. A primeira folha de convocados",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-3"
+        },
+        {
+          "title": "4. A equipa das passagens demasiado bonitas",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-4"
+        },
+        {
+          "title": "5. O primeiro sábado",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-5"
+        },
+        {
+          "title": "6. O jogo que se perdeu em dois metros",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-6"
+        },
+        {
+          "title": "7. Uma bola junto da linha",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-7"
+        },
+        {
+          "title": "8. O sábado que já tinha sido prometido",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-8"
+        },
+        {
+          "title": "9. A defesa que começou no banco",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-9"
+        },
+        {
+          "title": "10. A primeira vitória e o quarto pão",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-10"
+        },
+        {
+          "title": "11. A proposta do antigo colega",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-11"
+        },
+        {
+          "title": "12. O guarda-redes que saiu da moldura",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-12"
+        },
+        {
+          "title": "13. A reunião sobre o futuro que ainda não chegara",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-13"
+        },
+        {
+          "title": "14. Quando um passe se transforma numa pergunta",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-14"
+        },
+        {
+          "title": "15. O primeiro golo que era mesmo seu",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-15"
+        },
+        {
+          "title": "16. O sábado em que os outros marcaram",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-16"
+        },
+        {
+          "title": "17. O adversário que queria acabar a meio da tabela",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-17"
+        },
+        {
+          "title": "18. O golo de que ninguém tirou fotografia",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-18"
+        },
+        {
+          "title": "19. O onze que cabia numa folha",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-19"
+        },
+        {
+          "title": "20. A primeira bola do próximo sábado",
+          "path": "echos-of-ink/ink-fiction/longfics/genfics/o-golo-que-nao-apareceu-na-fotografia/#capitulo-20"
         }
       ]
     }
