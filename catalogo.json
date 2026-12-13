@@ -1844,6 +1844,63 @@
       "note": "Ficção científica independente. Os materiais e os processos descritos são imaginados.",
       "publication_date": "2026-12-13",
       "status": "published"
+    },
+    {
+      "title": "Abaixo das Bóias",
+      "category": "hybridfics",
+      "slug": "abaixo-das-boias",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/abaixo-das-boias/",
+      "synopsis": "Mariana, uma híbrida de lontra, investiga com uma pequena equipa o desaparecimento de um instrumento de medição de um viveiro marinho. A descoberta altera o modo como a empresa interpreta os resultados de uma experiência que todos julgavam conhecer bem.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "Falstaff e Sancho à Mesa",
+      "category": "crossovers",
+      "slug": "falstaff-e-sancho-a-mesa",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/falstaff-e-sancho-a-mesa/",
+      "synopsis": "Num encontro literário independente entre as figuras clássicas de Shakespeare e Cervantes, uma estalajadeira desafia Sir John Falstaff e Sancho Pança a construírem a melhor refeição possível com um conjunto limitado de ingredientes. Sete músicos de passagem ficam encarregados de provar o resultado.",
+      "note": "Reinterpretação ficcional de personagens literárias clássicas, com enredo e diálogo inéditos.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Assoalho de Abril",
+      "category": "genfics",
+      "slug": "o-assoalho-de-abril",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/o-assoalho-de-abril/",
+      "synopsis": "Hoseok e o amigo Duarte encontram sinais de uma antiga dança num salão que vai voltar a ser utilizado como sala de concertos. Uma fotografia da década de 1970 permite-lhes descobrir a história de uma noite que Duarte nunca poderia ter testemunhado.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Farol dos Doze Minutos",
+      "category": "fusionfics",
+      "slug": "o-farol-dos-doze-minutos",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-farol-dos-doze-minutos/",
+      "synopsis": "Numa cidade orbital construída em redor de um enorme colector de luz solar, a técnica de manutenção Joana investiga o aparecimento de um intervalo de escuridão que não consta do modelo energético. O músico Yoongi ajuda-a a distinguir dois fenómenos que o aparelho de observação confundira.",
+      "note": "Estação e tecnologias inteiramente ficcionais.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Sofá Numerado",
+      "category": "cracfics",
+      "slug": "o-sofa-numerado",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-sofa-numerado/",
+      "synopsis": "Os sete amigos compram um sofá usado para uma sala que partilham ocasionalmente. A desmontagem parece simples, até descobrirem que alguém numerou todas as peças com o mesmo número.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "Quinta-Feira, às Sete",
+      "category": "fanfics",
+      "slug": "quinta-feira-as-sete",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/quinta-feira-as-sete/",
+      "synopsis": "Numa realidade ficcional, Leonor e Jimin namoram há vários meses, apesar de viverem em cidades diferentes. Uma visita a Lisboa coincide com uma oportunidade de trabalho que Leonor deseja explorar. Durante uma tarde sem agenda, ambos precisam de decidir o que realmente significa marcar tempo para a relação.",
+      "note": "Situação e relação inteiramente ficcionais.",
+      "publication_date": "2026-12-13",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -4617,6 +4674,100 @@
         {
           "title": "20. O sábado posterior à última notícia",
           "path": "echos-of-ink/ink-fiction/longfics/cracfics/o-jornal-que-nao-tinha-noticias-urgentes/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "Negativo de Mercúrio",
+      "category": "fusionfics",
+      "slug": "negativo-de-mercurio",
+      "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/",
+      "synopsis": "Num Porto de Véspera alternativo, em 1928, uma tecnologia de fotografia de demora conserva instantes sucessivos em placas sensíveis. Quando desaparece a matriz de uma válvula industrial, uma imagem parece incriminar a gravadora Rosa Vale. A perita Amália Seabra, os técnicos que a acompanham e a própria Rosa terão de reconstruir uma tarde que ninguém registou por inteiro, antes que uma oficina independente perca um contrato decisivo.",
+      "note": "Universo ficcional alternativo de investigação e ficção científica; as tecnologias, instituições e acontecimentos são inventados.",
+      "publication_date": "2026-12-13",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. O coração da válvula",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-1"
+        },
+        {
+          "title": "2. A perita e o impossível",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-2"
+        },
+        {
+          "title": "3. Uma mulher às dezoito e dez",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-3"
+        },
+        {
+          "title": "4. O bloco número quatro",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-4"
+        },
+        {
+          "title": "5. A sombra do relógio",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-5"
+        },
+        {
+          "title": "6. Cobre de outra família",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-6"
+        },
+        {
+          "title": "7. As letras do pai",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-7"
+        },
+        {
+          "title": "8. Uma oferta muito razoável",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-8"
+        },
+        {
+          "title": "9. O homem de duas caixas",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-9"
+        },
+        {
+          "title": "10. O banco de trás",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-10"
+        },
+        {
+          "title": "11. A oficina das caixas",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-11"
+        },
+        {
+          "title": "12. O preço da licença",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-12"
+        },
+        {
+          "title": "13. Domingo de inventário",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-13"
+        },
+        {
+          "title": "14. O destinatário estrangeiro",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-14"
+        },
+        {
+          "title": "15. A segunda-feira",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-15"
+        },
+        {
+          "title": "16. A caixa do Mercúrio",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-16"
+        },
+        {
+          "title": "17. A versão do engenheiro",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-17"
+        },
+        {
+          "title": "18. A entrega sob selo",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-18"
+        },
+        {
+          "title": "19. Correcções no negativo",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-19"
+        },
+        {
+          "title": "20. A oficina de Março",
+          "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-20"
         }
       ]
     }
