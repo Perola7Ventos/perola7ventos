@@ -1634,6 +1634,46 @@
       "note": "Crossover independente inspirado em personagens adultas de A Tempestade, de William Shakespeare. Enredo e diálogos originais; não utiliza magia como solução narrativa.",
       "publication_date": "2026-12-13",
       "status": "published"
+    },
+    {
+      "title": "A Notícia que Ficou na Gaveta",
+      "category": "fanfics",
+      "slug": "a-noticia-que-ficou-na-gaveta",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/a-noticia-que-ficou-na-gaveta/",
+      "synopsis": "Vera, uma ARMY portuguesa que escreve para um pequeno boletim de fãs, recebe uma informação não confirmada acerca de um artista. Tem pouco tempo para preparar a edição semanal e precisa de decidir se prefere publicar uma notícia que poderá atrair muita atenção ou desenvolver uma história menos espetacular cuja origem consegue verificar.",
+      "note": "História ficcional independente. O boletim, a situação e as pessoas privadas são inventados.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "A Tenda que Não Tinha Varanda",
+      "category": "genfics",
+      "slug": "a-tenda-que-nao-tinha-varanda",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/a-tenda-que-nao-tinha-varanda/",
+      "synopsis": "Jin, Jungkook e o amigo António organizam uma primeira noite num parque de campismo onde António nunca esteve. A ideia de experimentar uma atividade nova transforma-se quando descobrem que cada um imaginava uma forma completamente diferente de passar a tarde ao ar livre.",
+      "note": "História ficcional independente. A montagem e utilização do equipamento seguem as indicações dos responsáveis e dos fabricantes; não são dadas instruções de campismo.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Aroma que Não Tinha Nome",
+      "category": "fusionfics",
+      "slug": "o-aroma-que-nao-tinha-nome",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/o-aroma-que-nao-tinha-nome/",
+      "synopsis": "Num futuro em que uma tecnologia experimental permite construir representações de aromas a partir de descrições sensoriais, Jin colabora com a investigadora Sara. Uma visitante pretende recuperar a memória de um cheiro da infância, mas a primeira experiência demonstra que o mesmo aroma pode despertar recordações muito diferentes.",
+      "note": "Ficção científica independente; o dispositivo descrito é inventado e as experiências não constituem práticas científicas reais.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Tapete Vermelho do Terceiro Andar",
+      "category": "cracfics",
+      "slug": "o-tapete-vermelho-do-terceiro-andar",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-tapete-vermelho-do-terceiro-andar/",
+      "synopsis": "Os sete amigos visitam uma exposição organizada num edifício onde se realizam várias atividades. Um tapete vermelho destinado a uma sessão de fotografia chega primeiro ao piso onde Jin está a preparar uma pausa para café. Antes de o devolverem, decidem descobrir quem teria interesse numa cerimónia de entrada para pessoas que apenas querem tomar uma bebida.",
+      "note": "História de humor inteiramente ficcional.",
+      "publication_date": "2026-12-13",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -4125,6 +4165,100 @@
         {
           "title": "20. O segundo endereço",
           "path": "echos-of-ink/ink-fiction/longfics/fusionfics/o-segundo-endereco-da-nave-limiar/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "A Casa dos Dois Despertares",
+      "category": "hybridfics",
+      "slug": "a-casa-dos-dois-despertares",
+      "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/",
+      "synopsis": "Diana, ilustradora híbrida de coruja, arrenda temporariamente um quarto enquanto o seu apartamento é renovado. O outro ocupante da casa, Hoseok, professor de dança híbrido de cotovia, começa o dia precisamente quando Diana termina o seu. Seis semanas de convivência revelam mais do que dois horários incompatíveis: uma amizade improvável, um pato de borracha que muda de residência e a descoberta de que algumas das melhores conversas podem acontecer entre um pequeno-almoço e um jantar.",
+      "note": "Universo híbrido independente e ficcional; narrativa autónoma, sem relação com Catorze sob o Mesmo Teto.",
+      "publication_date": "2026-12-13",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. O senhor que alugava horas de silêncio",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-1"
+        },
+        {
+          "title": "2. O pato da prateleira de cima",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-2"
+        },
+        {
+          "title": "3. O primeiro despertador sem proprietário",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-3"
+        },
+        {
+          "title": "4. A noite que começava depois do jantar",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-4"
+        },
+        {
+          "title": "5. O vizinho que fazia perguntas às quatro",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-5"
+        },
+        {
+          "title": "6. A feira dos quadrados inutilizáveis",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-6"
+        },
+        {
+          "title": "7. O dia em que o chá se confundiu com o jantar",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-7"
+        },
+        {
+          "title": "8. O postal da janela errada",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-8"
+        },
+        {
+          "title": "9. O domingo da chave que estava no outro bolso",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-9"
+        },
+        {
+          "title": "10. Um ensaio às cinco e três",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-10"
+        },
+        {
+          "title": "11. A coruja que recebeu um convite para as nove",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-11"
+        },
+        {
+          "title": "12. A dança que não precisava de chegar à parede",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-12"
+        },
+        {
+          "title": "13. O frio que não era uma discussão",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-13"
+        },
+        {
+          "title": "14. O livro que finalmente saiu da secretária",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-14"
+        },
+        {
+          "title": "15. A caixa do apartamento antigo",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-15"
+        },
+        {
+          "title": "16. A última refeição sem denominação",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-16"
+        },
+        {
+          "title": "17. O retrato oficial de um pato",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-17"
+        },
+        {
+          "title": "18. O quarto voltou a ser um quarto",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-18"
+        },
+        {
+          "title": "19. A primeira chávena fora da casa",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-19"
+        },
+        {
+          "title": "20. A casa que ainda existia no papel",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-casa-dos-dois-despertares/#capitulo-20"
         }
       ]
     }
