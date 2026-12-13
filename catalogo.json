@@ -1958,6 +1958,63 @@
       "synopsis": "Jin e Jungkook visitam uma barbearia de bairro onde um amigo de infância do proprietário voltou a aparecer passados muitos anos. A presença dos dois revela a história de um corte de cabelo que nunca fora terminado.",
       "publication_date": "2026-12-13",
       "status": "published"
+    },
+    {
+      "title": "A Semente de Setecentos Anos",
+      "category": "fusionfics",
+      "slug": "a-semente-de-setecentos-anos",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/a-semente-de-setecentos-anos/",
+      "synopsis": "Numa sociedade futura onde algumas variedades vegetais puderam ser preservadas em instalações de conservação ao longo de séculos, a botânica Clara investiga uma amostra identificada como a última semente de uma antiga variedade de leguminosa. A história do objecto revela-se mais interessante do que a possibilidade de o cultivar.",
+      "note": "Ficção científica; instalação, variedade vegetal, métodos e cronologia inventados.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Café de Holmes e Dorian",
+      "category": "crossovers",
+      "slug": "o-cafe-de-holmes-e-dorian",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/o-cafe-de-holmes-e-dorian/",
+      "synopsis": "Num encontro literário independente, Sherlock Holmes e Dorian Gray visitam uma galeria onde um quadro é apresentado com uma atribuição duvidosa. Sete músicos de passagem ajudam a organizar um recital enquanto os dois homens descobrem que a questão mais interessante não é a aparência da pintura.",
+      "note": "Reinterpretação ficcional de personagens literárias clássicas, com enredo e diálogos inéditos.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Fio de Prata de Manuela",
+      "category": "hybridfics",
+      "slug": "o-fio-de-prata-de-manuela",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/o-fio-de-prata-de-manuela/",
+      "synopsis": "Manuela, híbrida de ouriço-cacheiro, é uma profissional de restauro de livros que recebe um caderno com duas capas diferentes e um fio metálico aparentemente deslocado. Uma investigação paciente permite-lhe compreender uma decisão tomada pela anterior proprietária do objecto.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Grande Congresso das Meias",
+      "category": "cracfics",
+      "slug": "o-grande-congresso-das-meias",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/o-grande-congresso-das-meias/",
+      "synopsis": "Sete amigos descobrem que um serviço de lavandaria confundiu duas encomendas de roupa. A tentativa de reunir os pares de meias transforma uma pequena ocorrência doméstica num congresso com delegados, propostas e uma surpreendente solução diplomática.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Lápis Verde de António",
+      "category": "genfics",
+      "slug": "o-lapis-verde-de-antonio",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/o-lapis-verde-de-antonio/",
+      "synopsis": "Namjoon acompanha o amigo António durante a organização de uma pequena exposição de desenhos científicos feitos à mão. Uma folha que António não tinha intenção de mostrar torna-se o ponto de partida para apresentar um ofício que exercera durante várias décadas.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Segundo Brinde",
+      "category": "fanfics",
+      "slug": "o-segundo-brinde",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/o-segundo-brinde/",
+      "synopsis": "Numa realidade ficcional, Jin e a sua mulher, Marta, celebram o quinto aniversário de casamento. O jantar que tinham imaginado preparar para duas pessoas transforma-se num almoço com amigos e numa descoberta divertida acerca da forma como ambos guardam recordações.",
+      "note": "Relação, circunstâncias e acontecimentos inteiramente ficcionais, independentes de Catorze sob o Mesmo Teto.",
+      "publication_date": "2026-12-13",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -4919,6 +4976,100 @@
         {
           "title": "20. O primeiro ano da sombra",
           "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "A Travessia de Barro Vermelho",
+      "category": "hybridfics",
+      "slug": "a-travessia-de-barro-vermelho",
+      "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/",
+      "synopsis": "Numa região onde humanos e híbridos partilham antigas estradas comerciais, a transportadora Lídia Ramos, híbrida de dromedário, aceita levar sete grandes painéis cerâmicos da Serra Rubra até à cidade de Calmar. Uma passagem interditada obriga-a a reconstruir o itinerário, enquanto a ceramista Júlia precisa de decidir como reagir quando o seu trabalho se torna demasiado pesado para o caminho imaginado. Uma viagem de nove dias que testa dois ofícios, uma pequena empresa e a possibilidade de fazer uma entrega sem sacrificar quem a torna possível.",
+      "note": "Universo híbrido original, de aventura e drama profissional, inteiramente ficcional.",
+      "publication_date": "2026-12-13",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. Sete caixas vermelhas",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-1"
+        },
+        {
+          "title": "2. O mapa corrigido",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-2"
+        },
+        {
+          "title": "3. A primeira madrugada",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-3"
+        },
+        {
+          "title": "4. O barro que tinha outra cor",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-4"
+        },
+        {
+          "title": "5. Uma curva antes da aldeia",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-5"
+        },
+        {
+          "title": "6. O preço de uma estrada curta",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-6"
+        },
+        {
+          "title": "7. O armazém dos jarros",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-7"
+        },
+        {
+          "title": "8. A margem de Orelha",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-8"
+        },
+        {
+          "title": "9. A embarcação das nove",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-9"
+        },
+        {
+          "title": "10. As duas metades do percurso",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-10"
+        },
+        {
+          "title": "11. Uma frente de madeira",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-11"
+        },
+        {
+          "title": "12. A visita de Salomé",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-12"
+        },
+        {
+          "title": "13. A estrada de água doce",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-13"
+        },
+        {
+          "title": "14. A entrada de Calmar",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-14"
+        },
+        {
+          "title": "15. As sete paredes",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-15"
+        },
+        {
+          "title": "16. O nome de Dona Rosalina",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-16"
+        },
+        {
+          "title": "17. A conta que regressou primeiro",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-17"
+        },
+        {
+          "title": "18. Uma encomenda para cada mês",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-18"
+        },
+        {
+          "title": "19. A abertura da casa de banhos",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-19"
+        },
+        {
+          "title": "20. Um jarro para Avelar",
+          "path": "echos-of-ink/ink-fiction/longfics/hybridfics/a-travessia-de-barro-vermelho/#capitulo-20"
         }
       ]
     }
