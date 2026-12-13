@@ -1901,6 +1901,63 @@
       "note": "Situação e relação inteiramente ficcionais.",
       "publication_date": "2026-12-13",
       "status": "published"
+    },
+    {
+      "title": "A Delegação dos Pombos",
+      "category": "cracfics",
+      "slug": "a-delegacao-dos-pombos",
+      "path": "echos-of-ink/ink-fiction/one-shots/cracfics/a-delegacao-dos-pombos/",
+      "synopsis": "Numa cidade onde os pombos constituíram uma delegação sindical extraordinariamente organizada, sete amigos são convidados a acompanhar a primeira inspeção oficial de um largo público. A missão produz uma avaliação pouco favorável da capacidade humana para utilizar bancos de jardim.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "A Janela do Hotel",
+      "category": "fanfics",
+      "slug": "a-janela-do-hotel",
+      "path": "echos-of-ink/ink-fiction/one-shots/fanfics/a-janela-do-hotel/",
+      "synopsis": "Durante uma estadia ficcional no Porto, Hoseok encontra Amélia, uma antiga amiga portuguesa que conheceu através de uma colaboração artística. Entre uma chuvada e uma viagem que nenhum dos dois precisa de fazer imediatamente, uma amizade antiga encontra uma possibilidade nova.",
+      "note": "Encontro, relação, circunstâncias e locais inteiramente ficcionais.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "A Raposa do Relógio de Sol",
+      "category": "hybridfics",
+      "slug": "a-raposa-do-relogio-de-sol",
+      "path": "echos-of-ink/ink-fiction/one-shots/hybridfics/a-raposa-do-relogio-de-sol/",
+      "synopsis": "Elisa, uma híbrida de raposa, trabalha na organização de visitas a um antigo palácio. Quando um conjunto de inscrições no pátio parece contradizer a indicação de um relógio de sol, ela decide reconstruir a sequência de utilização do edifício antes de alterar a visita guiada.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "A Última Volta de Argila",
+      "category": "fusionfics",
+      "slug": "a-ultima-volta-de-argila",
+      "path": "echos-of-ink/ink-fiction/one-shots/fusionfics/a-ultima-volta-de-argila/",
+      "synopsis": "Na colónia construída no interior de Argila, um asteróide fictício transformado em espaço habitável, Jungkook inscreve-se numa corrida que utiliza sectores de gravidade artificial diferentes. A preparação e a competição permitem-lhe descobrir um objectivo inesperado.",
+      "note": "Universo de ficção científica inteiramente inventado.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "As Duas Annes",
+      "category": "crossovers",
+      "slug": "as-duas-annes",
+      "path": "echos-of-ink/ink-fiction/one-shots/crossovers/as-duas-annes/",
+      "synopsis": "Num encontro independente entre Anne Shirley, de L. M. Montgomery, e Anne Elliot, de Jane Austen, uma carta de convite destinada a uma delas chega às mãos da outra. Sete músicos visitantes e uma livreira tentam preparar um recital enquanto as duas Annes descobrem a identidade da destinatária.",
+      "note": "Enredo e diálogos inéditos numa reinterpretação de universos literários clássicos.",
+      "publication_date": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "title": "O Espelho de um Cabeleireiro",
+      "category": "genfics",
+      "slug": "o-espelho-de-um-cabeleireiro",
+      "path": "echos-of-ink/ink-fiction/one-shots/genfics/o-espelho-de-um-cabeleireiro/",
+      "synopsis": "Jin e Jungkook visitam uma barbearia de bairro onde um amigo de infância do proprietário voltou a aparecer passados muitos anos. A presença dos dois revela a história de um corte de cabelo que nunca fora terminado.",
+      "publication_date": "2026-12-13",
+      "status": "published"
     }
   ],
   "longfics": [
@@ -4768,6 +4825,100 @@
         {
           "title": "20. A oficina de Março",
           "path": "echos-of-ink/ink-fiction/longfics/fusionfics/negativo-de-mercurio/#capitulo-20"
+        }
+      ]
+    },
+    {
+      "title": "O Jardim de Betão",
+      "category": "fanfics",
+      "slug": "o-jardim-de-betao",
+      "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/",
+      "synopsis": "Catarina, arquitecta paisagista portuguesa, é contratada para converter os espaços exteriores de uma antiga tipografia de Seul num jardim de bairro. O desenho que apresentou não pode ser construído no local previsto, e a solução alternativa obriga-a a abandonar quase tudo o que tornara a proposta vencedora. Namjoon, um dos utilizadores do edifício, torna-se uma presença inesperada na sua vida, enquanto ela tenta fazer crescer um projecto que resista aos interesses de quem o financia, aos desejos do bairro e às estações.",
+      "note": "Romance contemporâneo inteiramente ficcional; espaços, instituições, relações e acontecimentos inventados. Universo independente de Catorze sob o Mesmo Teto.",
+      "publication_date": "2026-12-13",
+      "status": "published",
+      "complete": true,
+      "chapter_count": 20,
+      "sections": [
+        {
+          "title": "1. A fotografia que ganhou o concurso",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-1"
+        },
+        {
+          "title": "2. A espessura do chão",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-2"
+        },
+        {
+          "title": "3. O turno da encadernadora",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-3"
+        },
+        {
+          "title": "4. Debaixo da figueira",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-4"
+        },
+        {
+          "title": "5. As coisas que a sombra faz",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-5"
+        },
+        {
+          "title": "6. O jardim que cabia no papel",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-6"
+        },
+        {
+          "title": "7. Uma mesa para duas perguntas",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-7"
+        },
+        {
+          "title": "8. As mãos de quem abre a porta",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-8"
+        },
+        {
+          "title": "9. O nome na parede",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-9"
+        },
+        {
+          "title": "10. O orçamento de uma árvore",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-10"
+        },
+        {
+          "title": "11. Um sábado sem plantas",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-11"
+        },
+        {
+          "title": "12. A planta aprovada",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-12"
+        },
+        {
+          "title": "13. Do outro lado do portão",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-13"
+        },
+        {
+          "title": "14. Um domingo de molduras",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-14"
+        },
+        {
+          "title": "15. A segunda mala de Rita",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-15"
+        },
+        {
+          "title": "16. A chegada da árvore",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-16"
+        },
+        {
+          "title": "17. Trinta minutos no pátio",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-17"
+        },
+        {
+          "title": "18. A inauguração sem fita",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-18"
+        },
+        {
+          "title": "19. A mala que voltou a Lisboa",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-19"
+        },
+        {
+          "title": "20. O primeiro ano da sombra",
+          "path": "echos-of-ink/ink-fiction/longfics/fanfics/o-jardim-de-betao/#capitulo-20"
         }
       ]
     }
